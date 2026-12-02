@@ -9,19 +9,41 @@ import PEqualNP.Outside.L_meta_567
 
 namespace PEqualNP.Outside.L_lib_7482_aux
 
+section CircuitConstruction
+
 -- Normalize the circuit and schedule only the wires needed for its output.
 namespace RetainedNormalize3393
 
-open Classical in
-inductive Prog {α : Type} (start : Finset (α → Bool)) :
-    Nat → Nat → Finset (α → Bool) → Prop where
-  | base : Prog start 0 0 start
-  | neg {b u S a} (h : Prog start b u S) (ha : a ∈ S) :
-      Prog start b (u+1) (insert (fun x => !(a x)) S)
-  | conj {b u S a d} (h : Prog start b u S) (ha : a ∈ S) (hd : d ∈ S) (ne : a ≠ d) :
-      Prog start (b+1) u (insert (fun x => a x && d x) S)
-  | disj {b u S a d} (h : Prog start b u S) (ha : a ∈ S) (hd : d ∈ S) (ne : a ≠ d) :
-      Prog start (b+1) u (insert (fun x => a x || d x) S)
+section Programs
+
+open Classical
+
+variable {α : Type} {start S : Finset (α → Bool)} {b u : Nat} {a d : α → Bool}
+
+def Prog (start : Finset (α → Bool)) (b u : Nat) (S : Finset (α → Bool)) : Prop :=
+  ∀ P : Nat → Nat → Finset (α → Bool) → Prop,
+    P 0 0 start →
+    (∀ {b u S a}, P b u S → a ∈ S → P b (u+1) (insert (fun x => !(a x)) S)) →
+    (∀ {b u S a d}, P b u S → a ∈ S → d ∈ S → a ≠ d →
+      P (b+1) u (insert (fun x => a x && d x) S)) →
+    (∀ {b u S a d}, P b u S → a ∈ S → d ∈ S → a ≠ d →
+      P (b+1) u (insert (fun x => a x || d x) S)) → P b u S
+
+theorem Prog.base : Prog start 0 0 start := fun _ base _ _ _ => base
+
+theorem Prog.neg (h : Prog start b u S) (ha : a ∈ S) :
+    Prog start b (u+1) (insert (fun x => !(a x)) S) :=
+  fun P base neg conj disj => neg (h P base neg conj disj) ha
+
+theorem Prog.conj (h : Prog start b u S) (ha : a ∈ S) (hd : d ∈ S) (ne : a ≠ d) :
+    Prog start (b+1) u (insert (fun x => a x && d x) S) :=
+  fun P base neg conj disj => conj (h P base neg conj disj) ha hd ne
+
+theorem Prog.disj (h : Prog start b u S) (ha : a ∈ S) (hd : d ∈ S) (ne : a ≠ d) :
+    Prog start (b+1) u (insert (fun x => a x || d x) S) :=
+  fun P base neg conj disj => disj (h P base neg conj disj) ha hd ne
+
+end Programs
 
 noncomputable def inputs (n : Nat) : Finset ((Fin n → Bool) → Bool) :=
   open Classical in Finset.univ.image (fun (i : Fin n) (x : Fin n → Bool) => x i)
@@ -253,23 +275,41 @@ def cost (k : Bool) : ℕ := if k then 1 else 0
 def pair (o : Bool) (a d : Fn α) : Fn α :=
   fun x => if o then a x || d x else a x && d x
 
-inductive Run {α : Type} (I : Multiset (Fn α)) :
-    ℕ → ℕ → ℕ → Multiset (Fn α) → Prop where
-  | base : Run I 0 0 0 I
-  | neg {i j r s a} (k : Bool) (h : Run I i j r (s+{a})) :
-      Run I i (j+1) (r+cost k) (s+keep k a+{fun x => !(a x)})
-  | bin {i j r s a d} (k l o : Bool) (h : Run I i j r (s+{a,d})) :
-      Run I (i+1) j (r+cost k+cost l) (s+keep k a+keep l d+{pair o a d})
+section Runs
+
+variable {α : Type} {I s : Multiset (Fn α)} {i j r : Nat} {a d : Fn α}
+
+def Run (I : Multiset (Fn α)) (i j r : Nat) (S : Multiset (Fn α)) : Prop :=
+  ∀ R : Nat → Nat → Nat → Multiset (Fn α) → Prop,
+    R 0 0 0 I →
+    (∀ {i j r s a} (k : Bool), R i j r (s+{a}) →
+      R i (j+1) (r+cost k) (s+keep k a+{fun x => !(a x)})) →
+    (∀ {i j r s a d} (k l o : Bool), R i j r (s+{a,d}) →
+      R (i+1) j (r+cost k+cost l) (s+keep k a+keep l d+{pair o a d})) → R i j r S
+
+theorem Run.base : Run I 0 0 0 I := fun _ base _ _ => base
+
+theorem Run.neg (k : Bool) (h : Run I i j r (s+{a})) :
+    Run I i (j+1) (r+cost k) (s+keep k a+{fun x => !(a x)}) :=
+  fun R base neg bin => neg k (h R base neg bin)
+
+theorem Run.bin (k l o : Bool) (h : Run I i j r (s+{a,d})) :
+    Run I (i+1) j (r+cost k+cost l) (s+keep k a+keep l d+{pair o a d}) :=
+  fun R base neg bin => bin k l o (h R base neg bin)
+
+end Runs
 
 theorem keep_card (k : Bool) (a : β) : (keep k a).card = cost k := by
   cases k <;> simp [keep, cost]
 
 theorem count {I : Multiset (Fn α)} {i j r S} (h : Run I i j r S) :
     S.card + i = I.card + r := by
-  induction h with
-  | base => simp
-  | neg k _ ih => simp [keep_card] at ih ⊢; omega
-  | bin k l o _ ih => simp [keep_card] at ih ⊢; omega
+  apply h (fun i _ r S => S.card + i = I.card + r)
+  · simp
+  · intro i j r s a k ih
+    simp [keep_card] at ih ⊢; omega
+  · intro i j r s a d k l o ih
+    simp [keep_card] at ih ⊢; omega
 
 theorem liftRun {I : Multiset (Fn α)} {b u r S} (h : Run I b u r S)
     (R : ℕ → ℕ → ℕ → Multiset (Fn α) → Prop)
@@ -280,10 +320,9 @@ theorem liftRun {I : Multiset (Fn α)} {b u r S} (h : Run I b u r S)
       R (i+1) j (r+cost k+cost l) (s+keep k a+keep l d+{fun x => a x && d x}) ∧
       R (i+1) j (r+cost k+cost l) (s+keep k a+keep l d+{fun x => a x || d x})) :
     R b u r S := by
-  induction h with
-  | base => exact base
-  | neg k _ ih => exact neg _ _ _ _ _ k ih
-  | bin k l o _ ih =>
+  apply h R base
+  · exact fun k ih => neg _ _ _ _ _ k ih
+  · intro i j r s a d k l o ih
     cases o
     · exact (bin _ _ _ _ _ _ k l ih).1
     · exact (bin _ _ _ _ _ _ k l ih).2
@@ -397,13 +436,12 @@ private theorem binary {start S : Finset (Fn α)} {b u} {a d : Fn α}
 
 theorem schedule {start S : Finset (Fn α)} {b u} (p : Prog start b u S) :
     ∀ K ⊆ S, Alloc start b u K := by
-  induction p with
-  | base =>
-    intro K hK
+  apply p (fun b u S => ∀ K ⊆ S, Alloc start b u K)
+  · intro K hK
     exact ⟨K,hK,fun _ _ h => h,0,le_rfl,0,le_rfl,0,Run.base⟩
-  | neg h ha ih => exact unary ha ih
-  | conj h ha hd ne ih => exact binary ha hd ne false ih
-  | disj h ha hd ne ih => exact binary ha hd ne true ih
+  · exact fun ih ha => unary ha ih
+  · exact fun ih ha hd ne => binary ha hd ne false ih
+  · exact fun ih ha hd ne => binary ha hd ne true ih
 
 end RetainedSchedule3393
 
@@ -1779,62 +1817,74 @@ theorem outputBuilt {n b s : ℕ} {f : (Fin n → Bool) → Bool}
   obtain ⟨t, _, ev⟩ := known f (by simp)
   exact ⟨⟨gs, t⟩, legal, size.trans bound, ev⟩
 
-end PEqualNP.Outside.L_lib_7482_aux
+end CircuitConstruction
 
-namespace PEqualNP.Outside.L_lib_7482_aux
+section FormulaNormalization
 
 -- Pins toggle together. A frozen leaf carries the value of a shared subtree.
-inductive Formula (ι : Type) where
-  | var (i : ι)
-  | pin
-  | fixed
-  | gate (o : Bool) (l r : Formula ι)
+-- The first two leaf indices read the pin and the frozen value.
+abbrev Formula (n : Nat) := ReadOnceFormula.Formula (n+2)
 
 namespace Formula
-variable {ι : Type}
 
-def vars : Formula ι → Multiset ι
-  | .var i => {i}
-  | .pin | .fixed => 0
-  | .gate _ l r => l.vars + r.vars
+variable {n : Nat}
 
-def pins : Formula ι → Nat
-  | .pin => 1
-  | .var _ | .fixed => 0
-  | .gate _ l r => l.pins + r.pins
+theorem cases_one {α : Sort _} (a : α) (f : Fin (n+1) → α) :
+    Fin.cases (motive := fun _ => α) a f (1 : Fin (n+2)) = f 0 := rfl
 
-def unfrozen : Formula ι → Prop
-  | .fixed => False
-  | .gate _ l r => l.unfrozen ∧ r.unfrozen
-  | _ => True
+abbrev pin : Formula n := .leaf 0
+abbrev fixed : Formula n := .leaf (0 : Fin (n+1)).succ
+abbrev var (i : Fin n) : Formula n := .leaf i.succ.succ
+abbrev gate (o : ReadOnceFormula.Op) (l r : Formula n) : Formula n := .node o l r
 
-def val (x : ι → Bool) (p t : Bool) : Formula ι → Bool
-  | .var i => x i
-  | .pin => p
-  | .fixed => t
-  | .gate o l r => bop o (l.val x p t) (r.val x p t)
+def isOr : ReadOnceFormula.Op → Bool
+  | .and => false
+  | .or => true
 
-theorem congr_val (e : Formula ι) {x y : ι → Bool} (h : ∀ i ∈ e.vars, x i = y i)
-    (p t : Bool) : e.val x p t = e.val y p t := by
+theorem inductionOnLeaves {P : Formula n → Prop} (e : Formula n)
+    (var : ∀ i, P (Formula.var i)) (pin : P Formula.pin) (fixed : P Formula.fixed)
+    (gate : ∀ o l r, P l → P r → P (Formula.gate o l r)) : P e := by
   induction e with
+  | leaf i => exact Fin.cases pin (Fin.cases fixed var) i
+  | node o l r hl hr => exact gate o l r hl hr
+
+def vars : Formula n → Multiset (Fin n)
+  | .leaf i => Fin.cases 0 (Fin.cases 0 fun j => {j}) i
+  | .node _ l r => vars l + vars r
+
+def pins : Formula n → Nat
+  | .leaf i => Fin.cases 1 (fun _ => 0) i
+  | .node _ l r => pins l + pins r
+
+def unfrozen : Formula n → Prop
+  | .leaf i => Fin.cases True (Fin.cases False fun _ => True) i
+  | .node _ l r => unfrozen l ∧ unfrozen r
+
+def val (x : Fin n → Bool) (p t : Bool) : Formula n → Bool
+  | .leaf i => Fin.cases p (Fin.cases t x) i
+  | .node o l r => bop (isOr o) (val x p t l) (val x p t r)
+
+theorem congr_val (e : Formula n) {x y : Fin n → Bool} (h : ∀ i ∈ e.vars, x i = y i)
+    (p t : Bool) : e.val x p t = e.val y p t := by
+  induction e using Formula.inductionOnLeaves with
   | var i => exact h i (by simp [vars])
   | pin | fixed => rfl
   | gate o l r hl hr =>
     simp only [val, hl (fun i hi => h i (Multiset.mem_add.mpr (.inl hi))),
       hr (fun i hi => h i (Multiset.mem_add.mpr (.inr hi)))]
 
-theorem noPin (e : Formula ι) (h : e.pins = 0) (x : ι → Bool) (p t : Bool) :
+theorem noPin (e : Formula n) (h : e.pins = 0) (x : Fin n → Bool) (p t : Bool) :
     e.val x p t = e.val x false t := by
-  induction e with
+  induction e using Formula.inductionOnLeaves with
   | pin => simp [pins] at h
   | var | fixed => rfl
   | gate o l r hl hr =>
     simp only [pins, Nat.add_eq_zero_iff] at h
     simp only [val, hl h.1, hr h.2]
 
-theorem val_mono (e : Formula ι) {x y : ι → Bool} (h : ∀ i ∈ e.vars, x i ≤ y i)
+theorem val_mono (e : Formula n) {x y : Fin n → Bool} (h : ∀ i ∈ e.vars, x i ≤ y i)
     {p q t v : Bool} (hp : p ≤ q) (ht : t ≤ v) : e.val x p t ≤ e.val y q v := by
-  induction e with
+  induction e using Formula.inductionOnLeaves with
   | var i => exact h i (by simp [vars])
   | pin => exact hp
   | fixed => exact ht
@@ -1845,9 +1895,9 @@ theorem val_mono (e : Formula ι) {x y : ι → Bool} (h : ∀ i ∈ e.vars, x i
       generalize l.val y q v = b <;> generalize r.val x p t = c <;>
       generalize r.val y q v = d <;> decide +revert
 
-theorem uniform (e : Formula ι) (h : e.unfrozen) (hp : e.pins = 0)
-    (x : ι → Bool) (a p t : Bool) (hx : ∀ i ∈ e.vars, x i = a) : e.val x p t = a := by
-  induction e with
+theorem uniform (e : Formula n) (h : e.unfrozen) (hp : e.pins = 0)
+    (x : Fin n → Bool) (a p t : Bool) (hx : ∀ i ∈ e.vars, x i = a) : e.val x p t = a := by
+  induction e using Formula.inductionOnLeaves with
   | var i => exact hx i (by simp [vars])
   | pin => simp [pins] at hp
   | fixed => exact h.elim
@@ -1861,43 +1911,49 @@ end Formula
 
 abbrev Comp {ι : Type} (x y : ι → Bool) := x ≤ y ∨ y ≤ x
 
-inductive Walk {ι : Type} (P : (ι → Bool) → Prop) : (ι → Bool) → (ι → Bool) → Prop where
-  | stay {x} : P x → Walk P x x
-  | edge {x y} : P x → P y → Comp x y → Walk P x y
-  | join {x y z} : Walk P x y → Walk P y z → Walk P x z
+section Walks
 
-theorem Walk.imp {ι : Type} {P Q : (ι → Bool) → Prop} {x y} (w : Walk P x y)
-    (h : ∀ x, P x → Q x) : Walk Q x y := by
+variable {ι : Type} {P Q : (ι → Bool) → Prop} {x y z : ι → Bool}
+
+def Walk (P : (ι → Bool) → Prop) :=
+  Relation.TransGen (fun x y => P x ∧ P y ∧ Comp x y)
+
+theorem Walk.edge (hx : P x) (hy : P y) (c : Comp x y) : Walk P x y :=
+  .single ⟨hx, hy, c⟩
+
+theorem Walk.stay (hx : P x) : Walk P x x := Walk.edge hx hx (.inl le_rfl)
+
+theorem Walk.join (w : Walk P x y) (v : Walk P y z) : Walk P x z := w.trans v
+
+theorem Walk.imp (w : Walk P x y) (h : ∀ x, P x → Q x) : Walk Q x y :=
+  Relation.TransGen.mono (fun _ _ e => ⟨h _ e.1, h _ e.2.1, e.2.2⟩) _ _ w
+
+theorem Walk.last (w : Walk P x y) : P y := by
+  cases w with
+  | single e | tail _ e => exact e.2.1
+
+theorem Walk.color (w : Walk P x y) (h : (ι → Bool) → Bool)
+    (hc : ∀ x y, P x → P y → x ≤ y → h x = h y) : h x = h y := by
+  have edge {a b} (e : P a ∧ P b ∧ Comp a b) : h a = h b :=
+    e.2.2.elim (hc _ _ e.1 e.2.1) (fun d => (hc _ _ e.2.1 e.1 d).symm)
   induction w with
-  | stay hp => exact .stay (h _ hp)
-  | edge hp hq c => exact .edge (h _ hp) (h _ hq) c
-  | join _ _ a b => exact .join a b
+  | single e => exact edge e
+  | tail _ e ih => exact ih.trans (edge e)
 
-theorem Walk.last {ι : Type} {P : (ι → Bool) → Prop} {x y} (w : Walk P x y) : P y := by
-  induction w with
-  | stay h => exact h
-  | edge _ h _ => exact h
-  | join _ _ _ h => exact h
+end Walks
 
-theorem Walk.color {ι : Type} {P : (ι → Bool) → Prop} {x y} (w : Walk P x y)
-    (h : (ι → Bool) → Bool) (hc : ∀ x y, P x → P y → x ≤ y → h x = h y) : h x = h y := by
-  induction w with
-  | stay => rfl
-  | edge a b c => exact c.elim (hc _ _ a b) (fun d => (hc _ _ b a d).symm)
-  | join _ _ a b => exact a.trans b
-
-variable {ι : Type}
+variable {ι : Type} {n : Nat}
 
 def OffVars (s : Multiset ι) (x y : ι → Bool) := ∀ i, i ∉ s → y i = x i
 def Inside (s : Multiset ι) (x y : ι → Bool) := ∀ i ∈ s, y i = x i
 
-def Wide (e : Formula ι) (t : Bool) (x y : ι → Bool) :=
+def Wide (e : Formula n) (t : Bool) (x y : Fin n → Bool) :=
   e.val y false t ≤ e.val x false t ∧ e.val x true t ≤ e.val y true t
 
-def Piv (e : Formula ι) (t : Bool) (x : ι → Bool) :=
+def Piv (e : Formula n) (t : Bool) (x : Fin n → Bool) :=
   e.val x false t = false ∧ e.val x true t = true
 
-theorem piv_wide {e : Formula ι} {t : Bool} {x y : ι → Bool} (hx : Piv e t x) :
+theorem piv_wide {e : Formula n} {t : Bool} {x y : Fin n → Bool} (hx : Piv e t x) :
     Wide e t x y ↔ Piv e t y := by
   simp only [Wide, Piv, hx.1, hx.2]
   cases e.val y false t <;> cases e.val y true t <;> decide
@@ -1909,7 +1965,7 @@ theorem gateWide {o a b c d a' b' c' d' : Bool} (h1 : a' ≤ a ∧ b ≤ b')
 theorem gatePiv {o a b c : Bool} (h : bop o a c = false ∧ bop o b c = true) :
     a = false ∧ b = true ∧ c = !o := by decide +revert
 
-theorem neutral_side {e : Formula ι} (hp : e.pins = 0) {x y : ι → Bool} (o t : Bool)
+theorem neutral_side {e : Formula n} (hp : e.pins = 0) {x y : Fin n → Bool} (o t : Bool)
     (hy : Inside e.vars (fun _ => !o) y) (hx : e.val x false t = !o) :
     ∀ p, e.val y p t = !o := by
   intro p
@@ -1924,8 +1980,8 @@ theorem neutral_side {e : Formula ι} (hp : e.pins = 0) {x y : ι → Bool} (o t
 
 -- A normalization changes only private coordinates. A tree with one pin
 -- starts pivotal; a tree without frozen leaves can also start constant.
-def Normal (e : Formula ι) : Prop :=
-  ∃ canon : ι → Bool, ∀ (x : ι → Bool) (t : Bool),
+def Normal (e : Formula n) : Prop :=
+  ∃ canon : Fin n → Bool, ∀ (x : Fin n → Bool) (t : Bool),
     (e.unfrozen ∨ (e.pins ≤ 1 ∧ Piv e t x)) →
     ∃ y, Inside e.vars canon y ∧ Piv e t y ∧
       Walk (fun w => OffVars e.vars x w ∧ Wide e t x w) x y
@@ -1948,10 +2004,10 @@ theorem fill (s : Multiset ι) (x : ι → Bool) (c : Bool) :
 
 theorem bop_comm' (o a b : Bool) : bop o a b = bop o b a := by decide +revert
 
-theorem activeLeft {l r : Formula ι} {o : Bool} (_hl : 0 < l.pins) (hr : r.pins = 0)
+theorem activeLeft {l r : Formula n} {o : ReadOnceFormula.Op} (_hl : 0 < l.pins) (hr : r.pins = 0)
     (dis : Disjoint l.vars r.vars) (norm : Normal l) : Normal (.gate o l r) := by
   obtain ⟨cl, norm⟩ := norm
-  obtain ⟨c, ca, cb⟩ := joinData dis cl (fun _ => !o)
+  obtain ⟨c, ca, cb⟩ := joinData dis cl (fun _ => !(Formula.isOr o))
   refine ⟨c, fun x t hyp => ?_⟩
   have side := r.noPin hr x true t
   have cond : l.unfrozen ∨ (l.pins ≤ 1 ∧ Piv l t x) := by
@@ -1966,14 +2022,14 @@ theorem activeLeft {l r : Formula ι} {o : Bool} (_hl : 0 < l.pins) (hr : r.pins
   have upath : Walk (fun w => OffVars (l.vars+r.vars) x w ∧ Wide (.gate o l r) t x w) x u :=
     path.imp (fun w h => ⟨fun i hi => h.1 i (fun hm => hi (Multiset.mem_add.mpr (.inl hm))),
       gateWide h.2 ⟨(stayR h.1 false).le, (stayR h.1 true).symm.le⟩⟩)
-  obtain ⟨y, iy, oy, comp⟩ := fill r.vars u (!o)
+  obtain ⟨y, iy, oy, comp⟩ := fill r.vars u (!(Formula.isOr o))
   have ly (p : Bool) : l.val y p t = l.val u p t :=
     l.congr_val (fun i hi => oy i (Multiset.disjoint_left.mp dis hi)) p t
-  have ry : ∀ p, r.val y p t = !o := by
+  have ry : ∀ p, r.val y p t = !(Formula.isOr o) := by
     rcases hyp with h | ⟨_, a, b⟩
-    · exact fun p => r.uniform h.2 hr y (!o) p t iy
+    · exact fun p => r.uniform h.2 hr y (!(Formula.isOr o)) p t iy
     · rw [Formula.val, side] at b
-      exact neutral_side hr o t iy (gatePiv ⟨a,b⟩).2.2
+      exact neutral_side hr (Formula.isOr o) t iy (gatePiv ⟨a,b⟩).2.2
   have py : Piv (.gate o l r) t y := by
     simp only [Piv, Formula.val, ly, ry, pu.1, pu.2]; cases o <;> decide
   have outside : OffVars (l.vars+r.vars) x y := by
@@ -1987,15 +2043,15 @@ theorem activeLeft {l r : Formula ι} {o : Bool} (_hl : 0 < l.pins) (hr : r.pins
   · rw [oy i (Multiset.disjoint_left.mp dis h), iu i h, ca i h]
   · rw [iy i h, cb i h]
 
-theorem swapNormal {o : Bool} {l r : Formula ι} (h : Normal (.gate o r l)) :
+theorem swapNormal {o : ReadOnceFormula.Op} {l r : Formula n} (h : Normal (.gate o r l)) :
     Normal (.gate o l r) := by
-  have swap (x : ι → Bool) (p t : Bool) :
-      (.gate o l r : Formula ι).val x p t = (.gate o r l : Formula ι).val x p t :=
+  have swap (x : Fin n → Bool) (p t : Bool) :
+      (.gate o l r : Formula n).val x p t = (.gate o r l : Formula n).val x p t :=
     bop_comm' _ _ _
   simpa only [Normal, Formula.vars, Formula.pins, Formula.unfrozen, (@and_comm l.unfrozen r.unfrozen),
-    add_comm l.pins, add_comm l.vars, Piv, Wide, swap] using h
+    Nat.add_comm l.pins, add_comm l.vars, Piv, Wide, swap] using h
 
-theorem bothActive {o : Bool} {l r : Formula ι} (hl : 0 < l.pins) (hr : 0 < r.pins)
+theorem bothActive {o : ReadOnceFormula.Op} {l r : Formula n} (hl : 0 < l.pins) (hr : 0 < r.pins)
     (dis : Disjoint l.vars r.vars) (nl : Normal l) (nr : Normal r) : Normal (.gate o l r) := by
   obtain ⟨cl, nl⟩ := nl
   obtain ⟨cr, nr⟩ := nr
@@ -2024,9 +2080,9 @@ theorem bothActive {o : Bool} {l r : Formula ι} (hl : 0 < l.pins) (hr : 0 < r.p
     · simp [L h.1, pu.1, pu.2]
     · simpa [Wide, R lw.last.1] using h.2
 
-theorem formulaNormal (e : Formula ι) (h : e.vars.Nodup) (hp : 0 < e.pins) : Normal e := by
-  induction e with
-  | var | fixed => simp [Formula.pins] at hp
+theorem formulaNormal (e : Formula n) (h : e.vars.Nodup) (hp : 0 < e.pins) : Normal e := by
+  induction e using Formula.inductionOnLeaves with
+  | var | fixed => simp [Formula.pins, Formula.cases_one] at hp
   | pin =>
     exact ⟨fun _ => false, fun x t _ => ⟨x, by simp [Inside, Formula.vars],
       ⟨rfl, rfl⟩, .stay ⟨fun _ _ => rfl, le_rfl, le_rfl⟩⟩⟩
@@ -2040,11 +2096,11 @@ theorem formulaNormal (e : Formula ι) (h : e.vars.Nodup) (hp : 0 < e.pins) : No
     · have b : 0 < r.pins := by omega
       exact swapNormal (activeLeft b (by omega) dis.symm (ihr hr b))
 
-end PEqualNP.Outside.L_lib_7482_aux
+end FormulaNormalization
 
-namespace PEqualNP.Outside.L_lib_7482_aux
+section Connectivity
 
-variable {ι : Type}
+variable {ι : Type} {n : Nat}
 
 def Connected (P : (ι → Bool) → Prop) : Prop :=
   ∀ h : (ι → Bool) → Bool, (∀ x y, P x → P y → x ≤ y → h x = h y) →
@@ -2060,11 +2116,11 @@ theorem compColor {P : (ι → Bool) → Prop} {h : (ι → Bool) → Bool}
     (c : Comp x y) : h x = h y :=
   c.elim (hc _ _ hx hy) (fun d => (hc _ _ hy hx d).symm)
 
-theorem agreePiv {e : Formula ι} {x y : ι → Bool} {t : Bool} (h : Inside e.vars x y) :
+theorem agreePiv {e : Formula n} {x y : Fin n → Bool} {t : Bool} (h : Inside e.vars x y) :
     Piv e t x ↔ Piv e t y := by
   simp only [Piv, e.congr_val (x := y) (y := x) h]
 
-theorem connectedPair (l r : Formula ι) (nd : (l.vars+r.vars).Nodup)
+theorem connectedPair (l r : Formula n) (nd : (l.vars+r.vars).Nodup)
     (ul : l.unfrozen) (ur : r.unfrozen) (pl : 0 < l.pins) (pr' : 0 < r.pins) :
     Connected (fun x => Piv l false x ∧ Piv r false x) := by
   classical
@@ -2072,9 +2128,9 @@ theorem connectedPair (l r : Formula ι) (nd : (l.vars+r.vars).Nodup)
   obtain ⟨cl, nl⟩ := formulaNormal l ndl pl
   obtain ⟨cr, nr⟩ := formulaNormal r ndr pr'
   obtain ⟨c, ca, cb⟩ := joinData dis cl cr
-  let target : ι → Bool := fun i => if i ∈ l.vars + r.vars then c i else false
+  let target : Fin n → Bool := fun i => if i ∈ l.vars + r.vars then c i else false
   intro h hc
-  have key (x : ι → Bool) (px : Piv l false x ∧ Piv r false x) : h x = h target := by
+  have key (x : Fin n → Bool) (px : Piv l false x ∧ Piv r false x) : h x = h target := by
     obtain ⟨u, iu, pu, lw⟩ := nl x false (.inl ul)
     have leftpath := lw.imp (Q := fun w => Piv l false w ∧ Piv r false w) (fun w hw =>
       ⟨(piv_wide px.1).mp hw.2, (agreePiv (fun i hi =>
@@ -2102,12 +2158,12 @@ theorem connectedPair (l r : Formula ι) (nd : (l.vars+r.vars).Nodup)
 
 -- With one pin, each frozen value has a canonical pivotal assignment.
 -- The representatives for false and true are comparable.
-theorem connectedFrozen (e b : Formula ι) (nd : e.vars.Nodup) (dis : Disjoint e.vars b.vars)
+theorem connectedFrozen (e b : Formula n) (nd : e.vars.Nodup) (dis : Disjoint e.vars b.vars)
     (one : e.pins = 1) (ub : b.unfrozen) (pb : b.pins = 0) :
     Connected (fun x => Piv e (b.val x false false) x) := by
   classical
   obtain ⟨c, norm⟩ := formulaNormal e nd (by omega)
-  let target (t : Bool) : ι → Bool := fun i => if i ∈ e.vars then c i else t
+  let target (t : Bool) : Fin n → Bool := fun i => if i ∈ e.vars then c i else t
   have bt (t : Bool) : b.val (target t) false false = t :=
     b.uniform ub pb _ t _ _ (fun i hi => by
       have hn : i ∉ e.vars := fun hs => Multiset.disjoint_left.mp dis hs hi
@@ -2115,7 +2171,7 @@ theorem connectedFrozen (e b : Formula ι) (nd : e.vars.Nodup) (dis : Disjoint e
   let P := fun x => Piv e (b.val x false false) x
   change Connected P
   intro h hc
-  have key (x : ι → Bool) (px : P x) : h x = h (target (b.val x false false)) ∧ P (target (b.val x false false)) := by
+  have key (x : Fin n → Bool) (px : P x) : h x = h (target (b.val x false false)) ∧ P (target (b.val x false false)) := by
     let t := b.val x false false
     obtain ⟨y, iy, py, path⟩ := norm x t (.inr ⟨one.le, px⟩)
     have w := path.imp (Q := P) (fun z hz => by
@@ -2145,25 +2201,25 @@ theorem connectedFrozen (e b : Formula ι) (nd : e.vars.Nodup) (dis : Disjoint e
   have mono : Monotone target := fun a b hab i => by by_cases hi : i ∈ e.vars <;> simp [target, hi, hab]
   exact (le_total (b.val x false false) (b.val y false false)).imp (fun h => mono h) (fun h => mono h)
 
-end PEqualNP.Outside.L_lib_7482_aux
+end Connectivity
 
-namespace PEqualNP.Outside.L_lib_7482_aux
+section TreeEncoding
 
 variable {n : Nat}
 abbrev Label (n : Nat) := Fin n ⊕ Bool
 
-def labelForm (z : Fin n) (share : Bool) : Label n → Formula (Fin n)
+def labelForm (z : Fin n) (share : Bool) : Label n → Formula n
   | .inl i => if i = z then .pin else .var i
   | .inr _ => if share then .pin else .fixed
 
 theorem encodeTree {W : Type} {B : Label n → W → Bool} {m : Multiset (Label n)} {g}
     (tree : PT B m g) (z : Fin n) (s : Bool) :
-    ∃ e : Formula (Fin n),
+    ∃ e : Formula n,
       (∀ i, e.vars.count i ≤ m.count (.inl i)) ∧
       e.pins = m.count (.inl z) + (if s then m.count (.inr false) + m.count (.inr true) else 0) ∧
       ((s = true ∨ (∀ b, Sum.inr b ∉ m)) → e.unfrozen) ∧
       ∀ y x p t, (∀ k ∈ m, B k y = (labelForm z s k).val x p t) → g y = e.val x p t := by
-  refine tree.ind (fun m g => ∃ e : Formula (Fin n),
+  refine tree.ind (fun m g => ∃ e : Formula n,
       (∀ i, e.vars.count i ≤ m.count (.inl i)) ∧
       e.pins = m.count (.inl z) + (if s then m.count (.inr false) + m.count (.inr true) else 0) ∧
       ((s = true ∨ (∀ b, Sum.inr b ∉ m)) → e.unfrozen) ∧
@@ -2173,11 +2229,11 @@ theorem encodeTree {W : Type} {B : Label n → W → Bool} {m : Multiset (Label 
     · intro i
       cases k with
       | inl j => by_cases h : j = z <;> simp [labelForm,h,Formula.vars,Multiset.count_singleton]
-      | inr b => cases s <;> simp [labelForm,Formula.vars]
+      | inr b => cases s <;> simp [labelForm,Formula.vars, Formula.cases_one]
     · cases k with
       | inl j => by_cases h : j = z <;> simp [labelForm,h,Formula.pins,Multiset.count_singleton, eq_comm]
                  exact Ne.symm h
-      | inr b => cases b <;> cases s <;> simp [labelForm,Formula.pins]
+      | inr b => cases b <;> cases s <;> simp [labelForm,Formula.pins, Formula.cases_one]
     · intro h
       cases k with
       | inl j => by_cases h : j = z <;> simp [labelForm,h,Formula.unfrozen]
@@ -2186,7 +2242,7 @@ theorem encodeTree {W : Type} {B : Label n → W → Bool} {m : Multiset (Label 
   · intro a b u v _ _ ihl ihr o
     obtain ⟨l,lc,lp,lu,lv⟩ := ihl
     obtain ⟨r,rc,rp,ru,rv⟩ := ihr
-    refine ⟨.gate o l r, fun i => ?_, ?_, fun h => ?_, fun y x p t h => ?_⟩
+    refine ⟨.gate (if o then .or else .and) l r, fun i => ?_, ?_, fun h => ?_, fun y x p t h => ?_⟩
     · simpa only [Formula.vars, Multiset.count_add] using add_le_add (lc i) (rc i)
     · simp only [Formula.pins, lp, rp, Multiset.count_add]
       split <;> omega
@@ -2194,6 +2250,7 @@ theorem encodeTree {W : Type} {B : Label n → W → Bool} {m : Multiset (Label 
         ru (h.imp_right (fun h b hb => h b (Multiset.mem_add.mpr (.inr hb))))⟩
     · dsimp only; rw [Formula.val, lv y x p t (fun k hk => h k (Multiset.mem_add.mpr (.inl hk))),
         rv y x p t (fun k hk => h k (Multiset.mem_add.mpr (.inr hk)))]
+      cases o <;> rfl
 
 def Pivot (g : (Fin n → Bool) → Bool) (z : Fin n) (x : Fin n → Bool) :=
   g (Function.update x z false) = false ∧ g (Function.update x z true) = true
@@ -2259,7 +2316,7 @@ theorem pivShared {g : (Fin n → Bool) → Bool} (form : Form2 g) (z : Fin n) :
       · simp [A1,labelForm,eq,Function.update_of_ne,Formula.val]
     | inr j =>
       change u (Function.update x z p) = _
-      rw [shared]; cases ht : tag <;> simp [labelForm,Formula.val]
+      rw [shared]; cases ht : tag <;> simp [labelForm,Formula.val, Formula.cases_one]
   change e.pins = (rest + {_} + {_}).count _ + _ at ep
   have iz (b : Bool) : rest.count (.inr b) = 0 := Multiset.count_eq_zero.mpr (ri b)
   by_cases pos : 0 < a.pins
@@ -2292,9 +2349,9 @@ theorem pivShared {g : (Fin n → Bool) → Bool} (form : Form2 g) (z : Fin n) :
     intro x
     simp only [Pivot, formula, Piv]
 
-end PEqualNP.Outside.L_lib_7482_aux
+end TreeEncoding
 
-namespace PEqualNP.Outside.L_lib_7482_aux
+section CircuitCut
 open PEqualNP.CircuitLowerBounds PEqualNP.MetaComplexity
 open PEqualNP.Outside.L_meta_567_aux.Helpers
 open RetainedNormalize3393
@@ -2382,9 +2439,10 @@ theorem posLegal {gs : List Gate} (h : PositiveList gs) : ∀ g ∈ gs, legalGat
 
 theorem prog_subset {α : Type} {I S : Finset (α → Bool)} {b u} (h : Prog I b u S) : I ⊆ S := by
   classical
-  induction h with
-  | base => exact Finset.Subset.rfl
-  | neg _ _ ih | conj _ _ _ _ ih | disj _ _ _ _ ih => exact ih.trans (Finset.subset_insert ..)
+  apply h (fun _ _ S => I ⊆ S) Finset.Subset.rfl
+  · exact fun ih _ => ih.trans (Finset.subset_insert ..)
+  · exact fun ih _ _ _ => ih.trans (Finset.subset_insert ..)
+  · exact fun ih _ _ _ => ih.trans (Finset.subset_insert ..)
 
 theorem cutProg (A B : List Gate) (o : Nat) (pa : PositiveList A) (pb : PositiveList B)
     (nc : ¬ ∃ c, cutPos (n:=n) A B o = fun _ => c) :
@@ -2415,9 +2473,9 @@ theorem cutProg (A B : List Gate) (o : Nat) (pa : PositiveList A) (pb : Positive
   have := List.length_filter_le (fun g : Gate => decide (g.op ≠ .not)) B
   exact ⟨bb,by omega,ub,T,done,result.resolve_right nc⟩
 
-end PEqualNP.Outside.L_lib_7482_aux
+end CircuitCut
 
-namespace PEqualNP.Outside.L_lib_7482_aux
+section OneNegation
 open PEqualNP.CircuitLowerBounds PEqualNP.MetaComplexity
 open RetainedNormalize3393
 
@@ -2538,6 +2596,8 @@ theorem oneNot {n : Nat} (f : (Fin n → Bool) → Bool)
   · rcases List.mem_cons.mp h with rfl | h
     · cases c <;> simp [constantGate]
     · exact pb a h
+
+end OneNegation
 
 end PEqualNP.Outside.L_lib_7482_aux
 
