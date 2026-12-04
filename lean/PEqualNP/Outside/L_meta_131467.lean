@@ -1,8 +1,8 @@
 import PEqualNP.Defs
 
-noncomputable section
+namespace PEqualNP.Outside.L_meta_131467
 
-namespace PEqualNP.Outside.L_meta_131467_aux
+noncomputable section Body
 
 -- Adapted from the merged coset fiber proof in L_lib_628.
 namespace Fiber
@@ -6917,11 +6917,11 @@ theorem solveRaw (hk : 0 < k) (site : Fin t → Fin k) (col : Fin t → Bool)
 
 end Solve
 
-end PEqualNP.Outside.L_meta_131467_aux
+end Body
 
-end
+end PEqualNP.Outside.L_meta_131467
 
-open PEqualNP.Outside.L_meta_131467_aux in
+open PEqualNP.Outside.L_meta_131467 in
 theorem PEqualNP.Outside.L_meta_131467 :
 ∀ (k m t r g h d : ℕ) (hk : 0 < k), h ≤ g → g ≤ min k m →
   let F := ZMod 2
