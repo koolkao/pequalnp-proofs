@@ -5937,125 +5937,69 @@ theorem Td {K m60 u:ℕ} {masks:List ℕ}
   rw [t];simpa [e6,b8,g1,k3] using h1
  have h:=List.all_eq_true.mp z0 ⟨0,0 - e6 l,l⟩ n;obtain ⟨m,hm,he⟩:=List.any_eq_true.mp h;have e:=beq_iff_eq.mp he;rw [e] at hp;exact Rb v (every m hm) zs hz hp
 
-abbrev QG:=34359738367
-abbrev QU:=8521760
-abbrev QY:=133152
-abbrev u_3:=1048575
-abbrev u_4:=68719476735
-abbrev u_5:=2233928386592
-abbrev u_6:=545392672
-abbrev u_7:=654473703
-abbrev u_8:=34905131040
-abbrev u_9:=903089525
-abbrev u_a:=208050
-abbrev u_b:=9439488
-abbrev u_c:=335544340
-abbrev u_d:=108186
-abbrev u_e:=630458688
-abbrev u_f:=201327360
-abbrev u_g:=436209306
-abbrev u_h:=889195893
-abbrev u_i:=139298
-abbrev u_j:=5068039
-abbrev u_k:=141474
-abbrev u_l:=142971416741920
-abbrev u_m:=15036112910
-abbrev u_n:=234938382
-abbrev u_o:=234881934
-abbrev u_p:=42530402343
-abbrev u_q:=14159286
-abbrev u_r:=167772170
-abbrev u_s:=503318430
-abbrev u_t:=83906880
-abbrev u_u:=23628088726
-abbrev u_v:=23991418902
-abbrev u_w:=9437220
-abbrev u_x:=664697280
-abbrev u_y:=749731884
-abbrev u_z:=620910949
+abbrev QG:=34905131040
+abbrev QR:=1090785345
+abbrev QT:=101974467
+abbrev QU:=258048
+abbrev QV:=16515072
+abbrev QW:=4363141380
+abbrev QX:=8726282760
+abbrev QY:=17452565520
+abbrev QZ:=34359738367
+abbrev u_9:=133152
+abbrev u_a:=67645734912
+abbrev u_b:=185078599
+abbrev u_c:=4744967
+abbrev u_d:=349113710
+abbrev u_e:=1056964608
+abbrev u_f:=2181570690
+abbrev u_g:=131600
+abbrev u_h:=654473703
+abbrev u_i:=39611268391
+abbrev u_j:=545392672
+abbrev u_k:=1048575
+abbrev u_l:=8521760
+abbrev u_m:=234881934
+abbrev u_n:=29158847872
+abbrev u_o:=208050
+abbrev u_p:=2233928386592
+abbrev u_q:=68719476735
+abbrev u_r:=238608398
+abbrev u_s:=218104653
+abbrev u_t:=10385895
+abbrev u_u:=1311040
+abbrev u_v:=42530402343
+abbrev u_w:=889195893
+abbrev u_x:=620910949
+abbrev u_y:=83906880
+abbrev u_z:=142971416741920
 abbrev u_A:=469763868
-abbrev u_B:=511182750
-abbrev u_C:=42540625959
+abbrev u_B:=201326604
+abbrev u_C:=134398213
 abbrev u_D:=40358903808
-abbrev u_E:=25081939415
-abbrev u_F:=22554084693
-abbrev u_G:=285213777
-abbrev u_H:=6444023808
-abbrev u_I:=22900901184
-abbrev u_J:=13897077
-abbrev u_K:=10119552
-abbrev u_L:=630610240
-abbrev u_M:=4294967295
-abbrev u_N:=889412981
-abbrev u_O:=14380470
-abbrev u_P:=605030512
-abbrev u_Q:=920128950
-abbrev u_R:=318768339
-abbrev u_S:=369100182
-abbrev u_T:=301989906
-abbrev u_U:=238608398
-abbrev u_V:=201326604
-abbrev u_W:=238551950
-abbrev u_X:=1864128
-abbrev u_Y:=7635468288
-abbrev u_Z:=5370019840
-abbrev Qbm:=5452595200
-abbrev Qbn:=23997186048
-abbrev Qbo:=822287473
-abbrev Qbp:=872631604
-abbrev Qbq:=839065650
-abbrev Qbr:=352322901
-abbrev Qbs:=385877463
-abbrev Qbt:=14176747533
-abbrev Qbu:=369188886
-abbrev Qbv:=238551936
-abbrev Qbw:=973319866
-abbrev Qbx:=704815146
-abbrev Qby:=58902405120
-abbrev Qbz:=2130423083463
-abbrev Qcj:=38664142848
-abbrev Qck:=38168309795
-abbrev Qcl:=25087967255
-abbrev Qcm:=9150170671482912
-abbrev Qcn:=12888047616
-abbrev Qco:=15270936590
-abbrev Qcp:=24702186967
-abbrev Qcq:=20401173715
-abbrev Qcr:=22900901205
-abbrev Qcs:=49085153325
-abbrev Qct:=1056964608
-abbrev Qcu:=67645734912
-abbrev Qcv:=279241048324
-abbrev Qcw:=1116964193296
-abbrev QcX:=25087968727
-abbrev QcY:=20719862995
-abbrev QcZ:=13086228480
-abbrev Qda:=15270936576
-abbrev Qdb:=23628177430
-abbrev Qdc:=24702185495
-abbrev Qdd:=23997276160
-abbrev Qde:=21480161280
-abbrev Qdf:=24702186944
-abbrev Qdg:=22554169365
-abbrev Qdh:=56720621568
-abbrev Qdi:=21810382080
-abbrev Qdj:=69810262081
-abbrev Qdk:=139620524162
-abbrev Qdl:=558482096648
-abbrev Qdm:=16361717775
-abbrev Qdn:=31625054045
-abbrev Qdo:=32220120990
-abbrev Qdp:=32723437440
-abbrev Qdq:=32220243840
-abbrev Qdr:=23628177408
-abbrev Qds:=549772328960
-abbrev Qdt:=2266668990464
-abbrev Qdu:=17452565520
-abbrev Qdv:=23991509014
-abbrev Qdw:=25081939392
-lemma QbU:Y.all (fun x=>(land x a9==x)&&(x != 0)&&(x != a9))=true:=by decide +kernel
-lemma Qdx:Y.Nodup:=by decide +kernel
-theorem Qrz {m u v k:Nat} (e:U [] m m (B u) (B v)=true) (h:O m (B v) k):O m (B u) k:=X e h
+abbrev u_E:=57797512565
+abbrev u_F:=630458688
+abbrev u_G:=49085153325
+abbrev u_H:=4294967295
+abbrev u_I:=855850227
+abbrev u_J:=664697319
+abbrev u_K:=23991418902
+abbrev u_L:=68719476799
+abbrev u_M:=137438957504
+abbrev u_N:=15267266574
+abbrev u_O:=55616683200
+abbrev u_P:=38664142848
+abbrev u_Q:=38168309795
+abbrev u_R:=57811402805
+abbrev u_S:=49073356845
+abbrev u_T:=56720621568
+abbrev u_U:=5370040320
+abbrev u_V:=1100568592384
+abbrev u_W:=1030795879310
+abbrev u_X:=2130423083463
+lemma QaZ:Y.all (fun x=>(land x a9==x)&&(x != 0)&&(x != a9))=true:=by decide +kernel
+lemma Qbx:Y.Nodup:=by decide +kernel
+theorem Qia {m u v k:Nat} (e:U [] m m (B u) (B v)=true) (h:O m (B v) k):O m (B u) k:=X e h
 structure zD where
  m : ℕ
  p : ℕ
@@ -6083,24 +6027,24 @@ theorem zP {m v k:ℕ} (u:ℕ) (h:O m (B v) k)
 theorem zM {m' v k:ℕ} (m p:ℕ) (s:List (ℕ×ℕ)) (h:O m' (B v) k)
  (ok:U s m m' (B p) (B v)=true := by decide +kernel):O m (B p) k:=X ok h
 theorem zR {m k p:ℕ} (h:O m (B p) k)
- (ok:f3 m k 14 (B p)=true := by decide +kernel):N a9 (B p) 14 (B p):=f9 QbU Qdx ok h
-def Qcx {α:Type} (l:List α) (f:α→Bool) : List ℕ → ℕ → Prop
+ (ok:f3 m k 14 (B p)=true := by decide +kernel):N a9 (B p) 14 (B p):=f9 QaZ Qbx ok h
+def Qbc {α:Type} (l:List α) (f:α→Bool) : List ℕ → ℕ → Prop
  | [],i=>(l.drop i).all f=true
- | n::ns,i=>(zS l i n).all f=true ∧ Qcx l f ns (i+n)
-theorem Qec {α:Type} (l:List α) (f:α→Bool) (ns:List ℕ) (i:ℕ)
- (h:Qcx l f ns i):(l.drop i).all f=true:=by
+ | n::ns,i=>(zS l i n).all f=true ∧ Qbc l f ns (i+n)
+theorem Qcq {α:Type} (l:List α) (f:α→Bool) (ns:List ℕ) (i:ℕ)
+ (h:Qbc l f ns i):(l.drop i).all f=true:=by
  induction ns generalizing i with
  | nil=>exact h
  | cons n ns ih=>exact l4 h.1 (ih (i+n) h.2)
-theorem Qc {α:Type} {l:List α} {f:α→Bool} (ns:List ℕ) (h:Qcx l f ns 0):l.all f=true:=Qec l f ns 0 h
+theorem Qj {α:Type} {l:List α} {f:α→Bool} (ns:List ℕ) (h:Qbc l f ns 0):l.all f=true:=Qcq l f ns 0 h
 theorem zJ (d:zD) (k:ℕ) (l:List (Bool×g6)) (h:(zG d (k+2) l).all (zF d (k+2))=true)
  (t:l.all (fun p=>!s5 d.t p.2.ws)=true := by decide +kernel):l.all (zF d (k+3))=true:=
  Ao d.m d.t d.n d.pair d.gd k l t h
-def Qfg (a:Nat) (ws:List J):List J:=(ws.zipIdx.filter (fun w=>a.testBit w.2)).map Prod.fst
-def QV (d:zD) (tags:List Nat):List (Bool×g6):=
+def Qdg (a:Nat) (ws:List J):List J:=(ws.zipIdx.filter (fun w=>a.testBit w.2)).map Prod.fst
+def Qbd (d:zD) (tags:List Nat):List (Bool×g6):=
  let w:=i8 d.m d.t d.ls (B d.p)
- tags.map fun i=>let s:=Qfg i w;(true,⟨0,d.bi-e6 s,s⟩)
-theorem Qj (d:zD) (r:List Nat) (s:List (Bool×g6))
+ tags.map fun i=>let s:=Qdg i w;(true,⟨0,d.bi-e6 s,s⟩)
+theorem Qar (d:zD) (r:List Nat) (s:List (Bool×g6))
  (h:s.all (zF d d.k)=true) (ok:zL d r=s := by decide +kernel):zH d r:=by
  unfold zH;rw [ok];exact h
 
@@ -6109,10 +6053,10 @@ def zqO (gT:Nat) (M:ℕ) (A:List ℕ) (k:ℕ):Prop :=
 def zqN (gT:Nat) (M:ℕ) (A:List ℕ) (K:ℕ) (req:List ℕ):Prop :=
  ∀ (zs:List ℕ) (S:Finset ℕ),zs.length <= K->S ⊆ j8 M A->(∀ r ∈ req,r&&&M ∈ S) ->
   ¬ l8 (e3 M) (e9 M) (gT&&&M) 1 0 zs S
-theorem QtB {gT:Nat} {M K:ℕ} {A:List ℕ} (h:zqN gT M A K []) :
+theorem Qkb {gT:Nat} {M K:ℕ} {A:List ℕ} (h:zqN gT M A K []) :
   zqO gT M A K:=by
  intro hb;obtain ⟨zs,f,S,hS,e⟩:=Sa hb;exact h zs S f hS (fun _ hr=>nomatch hr) e
-def QbA (gT:Nat) (M target f m60 h i K:ℕ) (lanes:List (ℕ×ℕ)) (e:List J)
+def QaR (gT:Nat) (M target f m60 h i K:ℕ) (lanes:List (ℕ×ℕ)) (e:List J)
   (A:List ℕ):Bool :=
  let pairs:=t0 M target (List.range i3)
  beq (land M a9) M &&
@@ -6129,7 +6073,7 @@ def QbA (gT:Nat) (M target f m60 h i K:ℕ) (lanes:List (ℕ×ℕ)) (e:List J)
  e.all (C3 M pairs lanes) &&
  A.all (fun x=>let y:=land x M;beq y 0||beq y M||(e.map J.tt).contains y) &&
  e.all (fun w=>(A.map (fun x=>land x M)).contains w.tt)
-def Qcy (gT:Nat) (M target e m60 f h K:ℕ) (lanes:List (ℕ×ℕ)):Bool :=
+def Qbe (gT:Nat) (M target e m60 f h K:ℕ) (lanes:List (ℕ×ℕ)):Bool :=
  let pairs:=t0 M target (List.range i3)
  beq (land M a9) M &&
  beq target (land gT M)&&!beq target 0&&!beq target M &&
@@ -6141,18 +6085,18 @@ def Qcy (gT:Nat) (M target e m60 f h K:ℕ) (lanes:List (ℕ×ℕ)):Bool :=
  lanes.all (fun p=>beq (land p.1 M) p.1 &&
   !beq (land gT p.1) 0&&!beq (land gT p.1) p.1 &&
   ble 1 p.2&&ble p.2 (16+K))
-theorem QtC {gT:Nat} (M target f m60 h i K:ℕ) (lanes:List (ℕ×ℕ)) (e:List J)
+theorem Qkc {gT:Nat} (M target f m60 h i K:ℕ) (lanes:List (ℕ×ℕ)) (e:List J)
   (A:List ℕ) :
-  QbA gT M target f m60 h i K lanes e A =
-   (Qcy gT M target f m60 h i K lanes &&
+  QaR gT M target f m60 h i K lanes e A =
+   (Qbe gT M target f m60 h i K lanes &&
    decide (e.map J.tt).Nodup &&
    e.all (C3 M (t0 M target (List.range i3)) lanes) &&
    A.all (fun x=>let y:=land x M;beq y 0||beq y M||(e.map J.tt).contains y) &&
    e.all (fun w=>(A.map (fun x=>land x M)).contains w.tt)):=rfl
-theorem QtD {gT:Nat} {M target e m60 f i K:ℕ} {lanes:List (ℕ×ℕ)} {A:List ℕ}
-  (h:Qcy gT M target e m60 f i K lanes=true) :
-  QbA gT M target e m60 f i K lanes (i8 M target lanes A) A=true:=by
- rw [QtC,h,ai];simp only [af,decide_eq_true_eq,List.all_eq_true];refine ⟨⟨⟨?_,?_⟩,?_⟩,?_⟩
+theorem Qkd {gT:Nat} {M target e m60 f i K:ℕ} {lanes:List (ℕ×ℕ)} {A:List ℕ}
+  (h:Qbe gT M target e m60 f i K lanes=true) :
+  QaR gT M target e m60 f i K lanes (i8 M target lanes A) A=true:=by
+ rw [Qkc,h,ai];simp only [af,decide_eq_true_eq,List.all_eq_true];refine ⟨⟨⟨?_,?_⟩,?_⟩,?_⟩
  . rw [Ca];exact Sh _ _ List.nodup_nil
  . intro w hw;obtain ⟨x,_,rfl,h0,h1⟩:=By hw;exact Tm (by rw [i2,i2,Nat.and_assoc,Nat.and_self]) h0 h1
  . intro x hx
@@ -6165,14 +6109,14 @@ theorem QtD {gT:Nat} {M target e m60 f i K:ℕ} {lanes:List (ℕ×ℕ)} {A:List 
      . simp
    . simp
  . intro w hw;obtain ⟨x,hx,rfl,_,_⟩:=By hw;exact List.contains_iff_mem.mpr (List.mem_map.mpr ⟨x,hx,rfl⟩)
-theorem QtE {gT:Nat} {M target xc m60 j k K:ℕ} {lanes:List (ℕ×ℕ)} {v:List J}
+theorem Qke {gT:Nat} {M target xc m60 j k K:ℕ} {lanes:List (ℕ×ℕ)} {v:List J}
   {A req:List ℕ}
-  (zp:QbA gT M target xc m60 j k K lanes v A=true)
+  (zp:QaR gT M target xc m60 j k K lanes v A=true)
   (hL:∀ p ∈ lanes,zqO gT p.1 A (p.2 - 1))
   (zz:∀ l ∈ v.sublists.filter (fun l=>F7 M req l&&u9 m60 j k K l),
    ∀ zs:List ℕ,zs.length <= K->¬ l8 (e3 M) (e9 M) target 1 0 zs (l.map J.tt).toFinset) :
   zqN gT M A K req:=by
- unfold QbA at zp
+ unfold QaR at zp
  simp only [af,Bool.not_eq_true',Nat.beq_eq,Nat.ble_eq,i2,q8,
   decide_eq_true_eq,List.all_eq_true,ad,List.contains_iff_mem] at zp
  obtain ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨zf,i⟩,xg⟩,xf⟩,hngoal⟩,xb⟩,zw⟩,zx⟩,hK15⟩,zg⟩,
@@ -6280,14 +6224,14 @@ theorem QtE {gT:Nat} {M target xc m60 j k K:ℕ} {lanes:List (ℕ×ℕ)} {v:List
  have zn:l ∈ v.sublists.filter (fun l=>F7 M req l&&u9 m60 j k K l) :=
   List.mem_filter.mpr ⟨zu,by simp [zr,yg]⟩
  exact zz l zn zs o hpor'
-theorem QtF {gT:Nat} {M target z m60 j f K:ℕ} {lanes:List (ℕ×ℕ)} {k:List J}
+theorem Qkf {gT:Nat} {M target z m60 j f K:ℕ} {lanes:List (ℕ×ℕ)} {k:List J}
   {A req:List ℕ}
-  (za:QbA gT M target z m60 j f K lanes k A=true)
+  (za:QaR gT M target z m60 j f K lanes k A=true)
   (hL:∀ p ∈ lanes,zqO gT p.1 A (p.2 - 1))
   (zn:(m4 m60 j f K req M k).all
    (fun s=>!i9 M target z m60 j K true s.ls s.pz s.ws)=true) :
   zqN gT M A K req:=by
- have zv:=za;unfold QbA at za
+ have zv:=za;unfold QaR at za
  simp only [af,Bool.not_eq_true',Nat.beq_eq,Nat.ble_eq,i2,q8,
   decide_eq_true_eq,List.all_eq_true,ad,List.contains_iff_mem] at za
  obtain ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨hM_sub,zq⟩,zt⟩,zr⟩,zl⟩,zf⟩,q⟩,r⟩,zz⟩,t⟩,
@@ -6306,7 +6250,7 @@ theorem QtF {gT:Nat} {M target z m60 j f K:ℕ} {lanes:List (ℕ×ℕ)} {k:List 
   . rw [o];intro he;simp [he] at zy
   . rw [o];intro he;simp [he] at zx
   . rw [o];exact hL p hp
- have h:∀ p ∈ lanes,1 <= p.2/\p.2 <= 16+K:=fun p hp=>⟨(t p hp).1.2,(t p hp).2⟩;have v:∀ w ∈ k,d0 M pairs lanes w:=fun w hw=>J7 (zb w hw);apply QtE zv hL;intro l hl zs zi hpor';obtain ⟨y,zh⟩:=List.mem_filter.mp hl;have i:l.Sublist k:=List.mem_sublists.mp y;obtain ⟨zj,zu⟩:=af _ _ ▸ zh
+ have h:∀ p ∈ lanes,1 <= p.2/\p.2 <= 16+K:=fun p hp=>⟨(t p hp).1.2,(t p hp).2⟩;have v:∀ w ∈ k,d0 M pairs lanes w:=fun w hw=>J7 (zb w hw);apply Qke zv hL;intro l hl zs zi hpor';obtain ⟨y,zh⟩:=List.mem_filter.mp hl;have i:l.Sublist k:=List.mem_sublists.mp y;obtain ⟨zj,zu⟩:=af _ _ ▸ zh
  have zc:(⟨0,f - e6 l,l⟩:g6) ∈ m4 m60 j f K req M k:=by
   unfold m4;rw [zf,q,r]
   have h1:=Ai zz h k [] l i
@@ -6339,22 +6283,22 @@ theorem QtF {gT:Nat} {M target z m60 j f K:ℕ} {lanes:List (ℕ×ℕ)} {k:List 
  have h1:=Bf (avM_fn:=fun M'=>j8 M' A) xc xb zk n K true 0
   (f - e6 l) zs l zg zd zm hpor' zi
  rw [<- zl,<- zf,<- q] at h1;have h2:=List.all_eq_true.mp zn ⟨0,f - e6 l,l⟩ zc;change !i9 M target z m60 j K true 0 (f - e6 l) l=true at h2;rw [h1] at h2;exact Bool.noConfusion h2
-theorem QtG {gT:Nat} {M target f m60 e h K:ℕ} {lanes:List (ℕ×ℕ)} {A req:List ℕ}
-  (j:Qcy gT M target f m60 e h K lanes=true)
+theorem Qkg {gT:Nat} {M target f m60 e h K:ℕ} {lanes:List (ℕ×ℕ)} {A req:List ℕ}
+  (j:Qbe gT M target f m60 e h K lanes=true)
   (hL:∀ p ∈ lanes,zqO gT p.1 A (p.2 - 1))
   (i:(m4 m60 e h K req M (i8 M target lanes A)).all
    (fun s=>!i9 M target f m60 e K true s.ls s.pz s.ws)=true) :
   zqN gT M A K req :=
- QtF (QtD j) hL i
-theorem QtH {gT:Nat} {M target f m60 e h K:ℕ} {lanes:List (ℕ×ℕ)} {A:List ℕ}
-  (j:Qcy gT M target f m60 e h K lanes=true)
+ Qkf (Qkd j) hL i
+theorem Qkh {gT:Nat} {M target f m60 e h K:ℕ} {lanes:List (ℕ×ℕ)} {A:List ℕ}
+  (j:Qbe gT M target f m60 e h K lanes=true)
   (hL:∀ p ∈ lanes,zqO gT p.1 A (p.2 - 1))
   (i:(m4 m60 e h K [] M (i8 M target lanes A)).all
    (fun s=>!i9 M target f m60 e K true s.ls s.pz s.ws)=true) :
   zqO gT M A K :=
- QtB (QtG j hL i)
+ Qkb (Qkg j hL i)
 
-theorem Qbk {m d p q k t:Nat} (s:List (Nat×Nat)) (h:O d (B q) k)
+theorem Qb {m d p q k t:Nat} (s:List (Nat×Nat)) (h:O d (B q) k)
  (v:k5 s m=d ∧ k5 s (t&&&m)=h9&&&d ∧ (K4 m (B p)).all (fun x=>(K4 d (B q)).contains (k5 s x))=true):
  zqO t m (B p) k:=by
  intro hb;obtain ⟨md,tt,av⟩:=v
@@ -6362,10 +6306,10 @@ theorem Qbk {m d p q k t:Nat} (s:List (Nat×Nat)) (h:O d (B q) k)
  rw [md,tt] at moved;apply h;apply B6 moved
  intro y hy;obtain ⟨x,hx,rfl⟩:=Finset.mem_image.mp hy
  exact Aj.mp (List.contains_iff_mem.mp (List.all_eq_true.mp av _ (Aj.mpr hx)))
-theorem Qed (d:zD) (hs:∀ x ∈ d.ls,zqO d.t x.1 (B d.p) (x.2-1))
- (w:zH d []) (v:Qcy d.t d.m d.t d.n d.pair d.gd d.bi d.k d.ls=true := by decide +kernel):
- zqO d.t d.m (B d.p) d.k:=QtH v hs (by simpa only [zH,zL,zF,List.all_map,Function.comp_def] using w)
-lemma Qee {m e z:Nat} (sub:m&&&e=m) (b:Bool) (a:Finset Nat)
+theorem Qk (d:zD) (hs:∀ x ∈ d.ls,zqO d.t x.1 (B d.p) (x.2-1))
+ (w:zH d []) (v:Qbe d.t d.m d.t d.n d.pair d.gd d.bi d.k d.ls=true := by decide +kernel):
+ zqO d.t d.m (B d.p) d.k:=Qkh v hs (by simpa only [zH,zL,zF,List.all_map,Function.comp_def] using w)
+lemma Qcr {m e z:Nat} (sub:m&&&e=m) (b:Bool) (a:Finset Nat)
  (f:Nat→Nat) (ok:∀ x∈a,f x&&&m=x) (h:Cj (e3 m) (e9 m) b a z):
  ∃ w,w&&&m=z ∧ Cj (e3 e) (e9 e) b (a.image f) w:=by
  have proper (w:Nat) (hw:w&&&m=z) (nz:z≠0 ∧ z≠m):w≠0 ∧ w≠e:=by
@@ -6393,12 +6337,12 @@ lemma Qee {m e z:Nat} (sub:m&&&e=m) (b:Bool) (a:Finset Nat)
   obtain ⟨hm,hp⟩:=Finset.mem_filter.mp hh
   have hw:(e^^^f x)&&&m=z:=by rw [E9 sub,hx,Finset.mem_singleton.mp hm]
   exact ⟨_,hw,f x,by simp,Finset.mem_filter.mpr ⟨by simp,proper _ hw hp⟩⟩
-lemma Qcz {m e z:Nat} (sub:m&&&e=m) (b:Bool) {s s':Finset Nat}
+lemma Qbf {m e z:Nat} (sub:m&&&e=m) (b:Bool) {s s':Finset Nat}
  (f:Nat→Nat) (ok:∀ x∈s,f x&&&m=x) (h:p9 (e3 m) (e9 m) b s z s'):
  ∃ w g,(∀ x∈s',g x&&&m=x) ∧ p9 (e3 e) (e9 e) b (s.image f) w (s'.image g):=by
  obtain ⟨a,r,hg,fresh,eq,rfl⟩:=h
  have hr:r⊆s:=by rw [eq];exact Finset.subset_union_right
- obtain ⟨w,hw,hs⟩:=Qee sub b a f (fun x hx=>ok x (eq ▸ Finset.mem_union_left _ hx)) hg
+ obtain ⟨w,hw,hs⟩:=Qcr sub b a f (fun x hx=>ok x (eq ▸ Finset.mem_union_left _ hx)) hg
  have hn:w∉s.image f:=by
   intro hh;obtain ⟨x,hx,he⟩:=Finset.mem_image.mp hh
   have ee:=ok x hx;rw [he,hw] at ee
@@ -6411,7 +6355,7 @@ lemma Qcz {m e z:Nat} (sub:m&&&e=m) (b:Bool) {s s':Finset Nat}
    · exact gz ▸ hw
    · rw [gr _ hh,ok _ (hr hh)]
  · rw [Finset.image_insert,gz,Finset.image_congr gr]
-lemma QdY {m e t:Nat} (sub:m&&&e=m) (zs:List Nat):
+lemma Qcl {m e t:Nat} (sub:m&&&e=m) (zs:List Nat):
  ∀ (nu:Nat) (s:Finset Nat) (f:Nat→Nat),i1 (e3 m) (e9 m) t nu zs s →
  (∀ x∈s,f x&&&m=x) →
  ∃ y vs,y&&&m=t ∧ vs.length=zs.length ∧ i1 (e3 e) (e9 e) y nu vs (s.image f):=by
@@ -6422,25 +6366,25 @@ lemma QdY {m e t:Nat} (sub:m&&&e=m) (zs:List Nat):
  | cons z zs ih=>
   intro nu s f tr ok
   obtain ⟨ss,⟨h,ht⟩|⟨pos,h,ht⟩⟩:=tr
-  · obtain ⟨w,g,good,step⟩:=Qcz sub false f ok h
+  · obtain ⟨w,g,good,step⟩:=Qbf sub false f ok h
     obtain ⟨y,vs,hy,hl,tr⟩:=ih _ ss g ht good
     exact ⟨y,w::vs,hy,by simp [hl],_,Or.inl ⟨step,tr⟩⟩
-  · obtain ⟨w,g,good,step⟩:=Qcz sub true f ok h
+  · obtain ⟨w,g,good,step⟩:=Qbf sub true f ok h
     obtain ⟨y,vs,hy,hl,tr⟩:=ih _ ss g ht good
     exact ⟨y,w::vs,hy,by simp [hl],_,Or.inr ⟨pos,step,tr⟩⟩
-def Qk (d:Nat):=2^(36+d)-1
-def Qbc (v:Nat):=h9+68719476736*v
-lemma Qfh (d y:Nat) (hy:y&&&a9=h9):
- ∃ j<2^d,y&&&Qk d=Qbc j:=by
+def Qe (d:Nat):=2^(36+d)-1
+def Qas (v:Nat):=h9+68719476736*v
+lemma Qdi (d y:Nat) (hy:y&&&a9=h9):
+ ∃ j<2^d,y&&&Qe d=Qas j:=by
  rw [Tz,Nat.and_two_pow_sub_one_eq_mod] at hy
  change y % 68719476736=h9 at hy
- unfold Qk Qbc
+ unfold Qe Qas
  rw [Nat.and_two_pow_sub_one_eq_mod,Nat.pow_add]
  change ∃ j<2^d,y % (68719476736*2^d)=h9+68719476736*j
  have hm:=Nat.mod_mod_of_dvd y (Nat.dvd_mul_right 68719476736 (2^d))
  have hb:=Nat.mod_lt y (show 0<68719476736*2^d by positivity)
  refine ⟨y % (68719476736*2^d)/68719476736,?_,?_⟩ <;> omega
-structure QN (e:Nat) (u:List Nat) where
+structure Qg (e:Nat) (u:List Nat) where
  m:Nat
  val:Nat
  ref:∀ y zs,y&&&m=val → zs.length≤14 → ¬i1 (e3 e) (e9 e) y 1 zs u.toFinset
@@ -6448,7 +6392,7 @@ structure QN (e:Nat) (u:List Nat) where
 def Qa {e dst p k:Nat} (m t goal:Nat) (u:List Nat) (ss:List (Nat×Nat)) (h:¬j3 (e3 dst) (e9 dst) (goal&&&dst) k 1 (j8 dst (B p)))
  (valid:m&&&e=m ∧ t≠0 ∧ t≠m ∧ 14≤k+(u.toFinset.filter (fun w=>e8 m w=true)).card ∧
   k5 ss m=dst ∧ k5 ss t=goal&&&dst ∧ (K4 m u).all (fun x=>(K4 dst (B p)).contains (k5 ss x))=true := by decide +kernel):
- QN e u:=by
+ Qg e u:=by
  refine ⟨m,t,?_,valid.1⟩
  obtain ⟨sub,nz,nm,bd,md,tt,avail⟩:=valid
  intro y zs eq len tr
@@ -6465,11 +6409,11 @@ def Qa {e dst p k:Nat} (m t goal:Nat) (u:List Nat) (ss:List (Nat×Nat)) (h:¬j3 
  rw [md,tt] at moved;apply h;apply B6 moved
  intro x hx;obtain ⟨w,hw,rfl⟩:=Finset.mem_image.mp hx
  exact Aj.mp (List.contains_iff_mem.mp (List.all_eq_true.mp avail _ (Aj.mpr hw)))
-theorem QQ (a d:Nat) (u:List Nat) (f:Nat→Nat)
- (cuts:List (QN (Qk d) u))
- (v:a9&&&Qk d=a9 ∧ (B a).all (fun w=>f (w&&&a9)&&&a9==w&&&a9)=true ∧
+theorem Qf (a d:Nat) (u:List Nat) (f:Nat→Nat)
+ (cuts:List (Qg (Qe d) u))
+ (v:a9&&&Qe d=a9 ∧ (B a).all (fun w=>f (w&&&a9)&&&a9==w&&&a9)=true ∧
  (j8 a9 (B a)).image f=u.toFinset)
- (all:(List.range (2^d)).all (fun j=>cuts.any (fun c=>Qbc j&&&c.m==c.val))=true):
+ (all:(List.range (2^d)).all (fun j=>cuts.any (fun c=>Qas j&&&c.m==c.val))=true):
  N a9 (B a) 14 (B a):=by
  intro zs s len av req tr
  have eq:s=j8 a9 (B a):=by
@@ -6481,2867 +6425,1429 @@ theorem QQ (a d:Nat) (u:List Nat) (f:Nat→Nat)
   simp only [j8,Finset.mem_filter,List.mem_toFinset,List.mem_map] at hw
   obtain ⟨⟨w,hw,rfl⟩,_,_⟩:=hw
   exact beq_iff_eq.mp (List.all_eq_true.mp v.2.1 w hw)
- obtain ⟨y,vs,hy,hl,trace⟩:=QdY v.1 zs 1 s f (m7 tr) ok
+ obtain ⟨y,vs,hy,hl,trace⟩:=Qcl v.1 zs 1 s f (m7 tr) ok
  rw [eq,v.2.2] at trace
  have ey:h9&&&a9=h9:=Bk.2.2;rw [ey] at hy
- obtain ⟨j,hj,ee⟩:=Qfh d y hy
+ obtain ⟨j,hj,ee⟩:=Qdi d y hy
  obtain ⟨c,_,hit⟩:=List.any_eq_true.mp (List.all_eq_true.mp all j (List.mem_range.mpr hj))
  have h:y&&&c.m=c.val:=by
   have g:=beq_iff_eq.mp hit
-  rw [←ee,Nat.and_assoc,Nat.and_comm (Qk d) c.m,c.sub] at g
+  rw [←ee,Nat.and_assoc,Nat.and_comm (Qe d) c.m,c.sub] at g
   exact g
  exact c.ref y vs h (by omega) trace
 
-def QD (u:List Nat) (w:Nat):Nat:=(u.find? (fun x=>land x a9==w)).getD w
+def Qd (u:List Nat) (w:Nat):Nat:=(u.find? (fun x=>land x a9==w)).getD w
 
-abbrev Qz:=18446744073709551615
-abbrev QtI:=(V 0x75f15e46005835a302)
-abbrev Ql:=0x7ffffffffffffffffffffffff
-abbrev Qf:zD:=⟨u_C,477,11,4321071111,38219554848,Ql,u_5,2513219238177,[(42540466215,10),(u_D,7),(40812306470,8),(u_p,9),(Qcj,4),(Qck,7),(42530242599,7)]⟩
-abbrev j_h:=QV Qf [127]
-abbrev j_i:=zS j_h 0 1
-abbrev j_j:=zG Qf 10 j_i
-abbrev j_k:=zS j_j 0 1
-abbrev j_l:=zG Qf 9 j_k
-abbrev j_n:=zS j_j 2 1
-abbrev j_o:=zG Qf 9 j_n
-abbrev j_q:=zS j_j 3 1
-abbrev j_r:=zG Qf 9 j_q
-abbrev j_t:=zS j_j 10 1
-abbrev j_u:=zG Qf 9 j_t
-abbrev j_w:=zS j_j 11 1
-abbrev j_x:=zG Qf 9 j_w
-abbrev j_z:=zS j_j 15 1
-abbrev j_A:=zG Qf 9 j_z
-abbrev j_C:=zS j_j 16 1
-abbrev j_D:=zG Qf 9 j_C
-abbrev j_F:=zS j_j 17 1
-abbrev j_G:=zG Qf 9 j_F
-abbrev j_I:=zS j_j 18 1
-abbrev j_J:=zG Qf 9 j_I
-abbrev j_L:=zS j_j 20 1
-abbrev j_M:=zG Qf 9 j_L
-abbrev j_O:=zS j_j 23 1
-abbrev j_P:=zG Qf 9 j_O
-abbrev Qe:=9223372036854775807
-abbrev QtJ:=(V 0x15a45c5d865a0423444c068b08838a5066d80c63d6552)
-abbrev Qfi:=(V 0x15a45c5d865a0423444c068b08838a506)
-abbrev QtK:=(V 0x6dc2e322026219e0c4)
-abbrev QtL:=(V 0x6d861c2e322025e1a21630a00e200a)
-abbrev QtM:=(V 439994119332836501)
-abbrev QtN:=(V 50792822608286)
-abbrev QrA:=(V 0x2c520224361c1847a200a496)
-abbrev QrB:=(V 0x6dc2e322026219e0c4556)
-abbrev QE:=0xfffffffffffffffffffffffff
-abbrev QrC:=(V 0x6d871885e89e14b0880c610900a552592)
-abbrev QrD:=(V 76363801387794)
-abbrev QbV:=0xfffffffffffffffffffffffffffffffffffffff
-abbrev QaI:zD:=⟨66537656189,1899,12,4729341189,61808315000,QbV,u_5,2441177602210,[(u_9,10),(57797512565,10),(49085156205,11),(65446874940,11),(66537652285,11),(66537656128,11),(971247225,9)]⟩
-abbrev Qef:=zL QaI []
-abbrev Qfj:=zS Qef 0 1
-abbrev Qfk:=zG QaI 11 Qfj
-abbrev QrE:=(V 329657990549991425)
-abbrev QrF:=(V 0x4962e32201a21630a000a)
-abbrev QrG:=(V 102344998838401)
-abbrev QrH:=(V 0x2dd1d930e19a608002)
-abbrev QrI:=(V 0x5d115d48c01858e28811a702)
-abbrev Qag:=72057594037927935
-abbrev QrJ:=(V 0x5d12dd15d4ce1da04835458c298106412)
-abbrev QrK:=(V 102343937106772)
-abbrev QrL:=(V 419139007105237844)
-abbrev Qaw:=18014398509481983
-abbrev QrM:=(V 0x5d114d44e4ce04e354)
-abbrev QrN:=(V 0x5d158c48e14b1060082dd29819a)
-abbrev QrO:=(V 0x8cb14744a5c87c73444c2808396)
-abbrev QrP:=(V 0x74b68760a2c52011845d150d490)
-abbrev QR:=1152921504606846975
-abbrev QW:zD:=⟨u_O,1421,10,13321478,1058992,QR,QU,9595042,[(10119590,8),(u_q,8),(u_b,4),(u_a,6)]⟩
-abbrev Qdy:=QV QW [63]
-abbrev Qfl:=zS Qdy 0 1
-abbrev Qdz:=zG QW 9 Qfl
-abbrev Qfm:=zS Qdz 9 1
-abbrev Qfn:=zG QW 8 Qfm
-abbrev Qfo:=zS Qdz 18 1
-abbrev Qfp:=zG QW 8 Qfo
-abbrev QrQ:=(V 0x8c574b5d178460a49080168750d)
-abbrev QrR:=(V 0x8c55d178461c49080169950d)
-abbrev QrS:=(V 0x7456846c160020a24709c0d9)
-abbrev QJ:=0xffffffffffffffffffffffff
-abbrev QrT:=(V 0x22dd29c1d919a60830e)
-abbrev QrU:=(V 0x7451444405c264b04a3464c868409c398504600010490)
-abbrev QrV:=(V 632043565233039362)
-abbrev QrW:=(V 0x8cb14644a5c87c60403444c2808092396)
-abbrev Qfd:=(V 0x74b14644a5c86460403444c268b09839c50b)
-abbrev QrX:=(V 0x2c518420228061c496)
-abbrev QrY:=(V 632013680399717645)
-abbrev QrZ:=(V 632012564800218381)
-abbrev Qsa:=(V 632013680398095251)
-abbrev Qsb:=(V 632012633486140306)
-abbrev Qsc:=(V 0x74564b6856114403463805c24c8505480)
-abbrev Qsd:=(V 0x8c51444405c27cb04a3464c8802096392)
-abbrev Qse:=(V 0x8c51444415c27cb04a3474c8802096388)
-abbrev Qsf:=(V 199601091042157580)
-abbrev Qsg:=(V 18653710098965395)
-abbrev Qsh:=(V 0x8c574b5d180168750d)
-abbrev Qbl:=0x7ffffffffffffffffffffff
-abbrev Qfe:=0x3fffffffffffffffffffffffffffffffffffff
-abbrev Qsi:=(V 0x8c97475c878360148281b699519)
-abbrev Qsj:=(V 154584603276570)
-abbrev Qsk:=(V 0x1030022dd29b1d919a21840f30e)
-abbrev Qsl:=(V 0x2d94585dc3464ca685201380504)
-abbrev Qsm:=(V 0x7456436007021c928805b11a5d14cf48c58e)
-abbrev Qsn:=(V 154309607888141)
-abbrev Qso:=(V 0x5d12dd48e19a00260859029c)
-abbrev Qsp:=(V 0x5d159048e0022dd29c19a)
-abbrev Qsq:=(V 0x7456c170060214b0c710600825928219a)
-abbrev Qsr:=(V 523943773405999321)
-abbrev Qss:=(V 0x14d05108e00c7592c75d3)
-abbrev Qst:=(V 0x7456846c16022c521c25918408a0c701c)
-abbrev Qsu:=(V 0x16204a09c75f70a6476872de2801c62185e05804d8506)
-abbrev Qsv:=(V 0x8e275f5e078460148281c699519)
-abbrev Qsw:=(V 640177194681869192)
-abbrev Qsx:=(V 0x8e214444a5d67de0403464d2388)
-abbrev Qsy:=(V 0x7626846ca61c2df20124719915e0800d901c)
-abbrev QaJ:zD:=⟨QcX,475,11,4585161991,20502806736,Ql,u_6,596519009,[(u_E,10),(Qcl,10),(23997187456,9),(u_F,8),(QcY,8)]⟩
-abbrev Qeg:=zL QaJ []
-abbrev Qfq:=zS Qeg 0 1
-abbrev Qfr:=zG QaJ 10 Qfq
-abbrev Qsz:=(V 0x5dc51a4d814404044a388346)
-abbrev QsA:=(V 0x5dc2c444a51a2023824db1c3349)
-abbrev QsB:=(V 0x5dc14444a4d8040346)
-abbrev QsC:=(V 0x5dc15a4584ca048346)
-abbrev QsD:=(V 0x5dc15a45b4ca048349)
-abbrev QsE:=(V 0x5d64d214404044a388346)
-abbrev QsF:=(V 420545898741269319)
-abbrev QsG:=(V 0x11429341204834600e)
-abbrev QbW:=36028797018963967
-abbrev QsH:=(V 0x7106846d061610d0810d901328e20124d194)
-abbrev QsI:=(V 0x5ca50449c2c7201199159080018)
-abbrev QsJ:=(V 0x5ca5074c8144081456388347)
-abbrev QsK:=(V 0x5ca5064c814408004045c39835a)
-abbrev QsL:=(V 154240871605510)
-abbrev QsM:=(V 154240888382727)
-abbrev QsN:=(V 154240888407309)
-abbrev QsO:=(V 0x88470a5907c564b4d180168750d)
-abbrev QsP:=(V 0x8845907c565d4d180169d50d)
-abbrev QsQ:=(V 154240888456473)
-abbrev QsR:=(V 494307452735054020)
-abbrev QsS:=(V 0x6d861c22025e1a20a00e200a)
-abbrev QsT:=(V 23795595510598)
-abbrev QsU:=(V 23795662594884)
-abbrev QsV:=(V 0x68480120060a787899)
-abbrev QsW:=(V 440262195102105610)
-abbrev QsX:=(V 23795645817667)
-abbrev QsY:=(V 23795645842249)
-abbrev QsZ:=(V 0x6846c170060208a0c7106008259)
-abbrev Qta:=(V 0x5c00a0968857dd78b81729c1d919921371665a613694)
-abbrev Qtb:=(V 0x69480820e61378718d00171588928f103)
-abbrev Qfs:=(V 0x6946d561620224318400a)
-abbrev Qft:=(V 0x1544535d60483474ca)
-abbrev Qfu:=(V 95777589607851216)
-abbrev Qfv:=(V 23383177986886)
-abbrev Qfw:=(V 23383245071172)
-abbrev Qfx:=(V 0x50455c4ca2012590da3803d8346412)
-abbrev Qfy:=(V 492424417486311815)
-abbrev Qfz:=(V 0x55c25d0da3d84ca1cb048346297114412)
-abbrev QfA:=(V 22283532108614)
-abbrev QfB:=(V 22283733443412)
-abbrev QfC:=(V 22283834106714)
-abbrev QfD:=(V 0x14444a5d60403464d2)
-abbrev QfE:=(V 0x1444565ca0423544c8)
-abbrev QfF:=(V 0x14444a5dc0403464d8)
-abbrev QfG:=(V 0x14445c5ca04235a4c8)
-abbrev QdA:zD:=⟨u_9,2395,9,298059013,u_P,Qe,u_l,160842844100961,[(903089472,8),(1105,4),(5242900,4),(u_c,4),(4457553,5),(5244180,5),(u_G,5),(335545620,5)]⟩
-abbrev QfH:=zL QdA []
-abbrev QfI:=(V 0x6846ca61c2012471990800d901c)
-abbrev QfJ:=(V 0x6846dc60a2012591870c4001)
-abbrev QfK:=(V 0x6846dc6162022441940810d9013)
-abbrev QfL:=(V 0x5044ca49c20119938035931841c)
-abbrev QfM:=(V 0x55c2590da3d84ca048346114412)
-abbrev QfN:=(V 0x14404000244a346308)
-abbrev QfO:=(V 0x7c46454c080a68b506)
-abbrev QfP:=(V 22283537965895)
-abbrev QfQ:=(V 22283839955801)
-abbrev QdZ:=(Nat.lor (Nat.shiftLeft 2342443691899625602 64) 585610922974906400)
-abbrev QfR:=0x269a69a69a69a79e79e38e4924861861
-abbrev Qi:zD:=⟨937168375,2523,11,298583303,638585072,Ql,QdZ,QfR,[(922750455,10),(u_Q,10),(391906775,10),(u_9,10),(u_R,7),(u_S,7),(374865942,7),(323749075,8),(391906752,8),(1170,4),(5242900,4),(u_T,4),(u_c,4),(1365,5),(3185,5),(4457553,5),(4719762,5),(5244180,5),(u_G,5),(306708498,5),(335545620,5)]⟩
-abbrev QaK:=QV Qi [254,253,251,247,255]
-abbrev QfS:=zS QaK 0 1
-abbrev QfT:=zG Qi 10 QfS
-abbrev QfU:=zS QaK 1 1
-abbrev QfV:=zG Qi 10 QfU
-abbrev QfW:=zS QaK 2 1
-abbrev QfX:=zG Qi 10 QfW
-abbrev QfY:=zS QaK 3 1
-abbrev QfZ:=zG Qi 10 QfY
-abbrev Qga:=zS QaK 4 1
-abbrev QdB:=zG Qi 10 Qga
-abbrev Qgb:=zS QdB 20 1
-abbrev Qgc:=zG Qi 9 Qgb
-abbrev Qgd:=zS QdB 21 1
-abbrev Qge:=zG Qi 9 Qgd
-abbrev Qgf:=(V 0x16110305b00f2df29b1d918d46040235a30e)
-abbrev Qgg:=(V 156204794181077)
-abbrev Qgh:=(V 151831847719951)
-abbrev Qgi:=(V 0x1612e375f4602616c13c21df35a)
-abbrev Qgj:=(V 0x8e279f1440015d6493)
-abbrev Qgk:=(V 151805676860821)
-abbrev Qgl:=(V 0x8a171b28f5951cd20e)
-abbrev Qgm:=(V 0x76164370f2e31c526129115f10d)
-abbrev Qgn:=10285355241453795
-abbrev Qad:zD:=⟨50176122926,2461,11,4440375302,45735747624,QE,Qcm,Qgn,[(15267323918,8),(u_m,8),(47994552320,8),(50163875886,8),(50175934510,10),(Qcn,4),(QcZ,4),(15270993920,9),(45801971754,7)]⟩
-abbrev QdC:=QV Qad [127]
-abbrev Qgo:=zS QdC 0 1
-abbrev Qeh:=zG Qad 10 Qgo
-abbrev Qgp:=zS Qeh 0 1
-abbrev Qgq:=zG Qad 9 Qgp
-abbrev Qgr:=(V 330500353392394250)
-abbrev Qgs:=(V 0x5db50358f49515908110d0132da20128e183)
-abbrev Qgt:=(V 0x5db2d915a50320148f61118d00e)
-abbrev Qgu:=(V 0x5db2da15950369920208149561b183013)
-abbrev Qgv:=(V 0x5db2d915a48f18d00e61159529311471b)
-abbrev Qgw:=(V 103032391217281)
-abbrev QaL:zD:=⟨783999022,2445,10,145408006,638591016,Qe,u_8,41448773729,[(u_U,9),(771940398,9),(783810606,9),(783998976,8),(u_r,4),(u_V,4)]⟩
-abbrev Qei:=zL QaL []
-abbrev Qgx:=zS Qei 0 1
-abbrev Qgy:=zG QaL 9 Qgx
-abbrev Qgz:=(V 0x71568360f11400e29320125918d)
-abbrev QgA:=(V 0x70f68361510d0810d901328e201259194)
-abbrev QgB:=(V 0x88971b28f5957c71cd80820e)
-abbrev QgC:=(V 0x88910371b5957c7808)
-abbrev QgD:=(V 0x14910305b00f2c729b1d918d44840235a30e)
-abbrev QgE:=(V 0x8c914344f5d57c7808)
-abbrev QgF:=(V 49002410472917)
-abbrev QaM:zD:=⟨511305630,1437,11,409584902,101720728,QJ,u_l,174239903529122,[(u_s,9),(238609280,9),(u_W,8),(234939278,8),(3728270,8),(7989150,10),(3146496,4),(u_f,4)]⟩
-abbrev Qej:=zL QaM []
-abbrev QgG:=zS Qej 0 1
-abbrev QgH:=zG QaM 10 QgG
-abbrev QgI:=(V 0x10300229b1d919a40f30e)
-abbrev QgJ:=(V 0x8c37495cf78460a49080168750d)
-abbrev QgK:=(V 0x8c37495db78460a49c801687519)
-abbrev QgL:=(V 154172168975641)
-abbrev QgM:=(V 154172185752858)
-abbrev QgN:=(V 154240905233690)
-abbrev QgO:=(V 0x1030c905b09529b2471d92137156d365a694)
-abbrev QgP:=(V 0x229c1d919a41c359308)
-abbrev QgQ:=(V 0x4200229c1da199416354313)
-abbrev QgR:=(V 0x8c45ca456801507393)
-abbrev QgS:=(V 631732533066736520)
-abbrev QgT:=(V 0x10371b28f5951cd20e)
-abbrev QgU:=(V 0x8c31444415c27c904a3474c8815096388)
-abbrev QgV:=10003536769075492
-abbrev QaN:zD:=⟨511305630,1438,11,409584902,101720728,QJ,Qcm,QgV,[(u_n,7),(u_d,7),(u_g,7),(3145740,4),(u_r,4),(u_V,4),(u_W,9),(u_U,9),(7866270,8)]⟩
-abbrev Qek:=zL QaN []
-abbrev QgW:=zS Qek 0 1
-abbrev QgX:=zG QaN 10 QgW
-abbrev QaO:=0x3ffffffffffffffffffffffffffffffffffffff
-abbrev QgY:=(V 0x2c531018400a496202)
-abbrev QgZ:=(V 0x44f1432c95db59c49851a)
-abbrev Qha:=(V 103376072581272)
-abbrev Qhb:=(V 103376089378963)
-abbrev Qhc:=(V 0x72065f6a18a181b114053095)
-abbrev Qhd:=(V 0x5e04822e121518315e)
-abbrev Qhe:=(V 0x5e051a4822e121b18315e098)
-abbrev Qhf:=(V 0x11a05b01c2821c319a408349302)
-abbrev Qhg:=(V 0x11a05b0182a01e119e402343318)
-abbrev Qhh:=(V 0x11a05801c2a01de1a2408362320)
-abbrev Qhi:=(V 115752949605906)
-abbrev Qhj:=(V 0x5ce50d4cf14d08f05544f395343)
-abbrev Qhk:=(V 0x5ce50d4d114d09104e)
-abbrev Qhl:=(V 0x5ce1544484cc052346)
-abbrev Qhm:=(V 0x5ce1544484c804e34b)
-abbrev Qhn:=(V 0x5ce15a4484cc058346)
-abbrev Qho:=(V 0x2022c530f61b495183)
-abbrev Qhp:=(V 0x44e38f2da1d921b5c24c1503)
-abbrev Qhq:=(V 0x5c85074ca14708a05644a396344)
-abbrev Qhr:=(V 0x5c85064ca15a09805c458380344)
-abbrev Qhs:=(V 0x80868750608a7c74d805c786016)
-abbrev Qht:=(V 0x5825044c148028840e)
-abbrev Qhu:=(V 0x61c2202611a20a00e100a)
-abbrev Qhv:=(V (Nat.lor (Nat.shiftLeft 29632802329068161 64) 6379762497151328790))
-abbrev Qhw:=(V 0x6e0708602889783106)
-abbrev Qhx:=(V 0x6946e07086028158897830930df107001216187)
-abbrev Qhy:=(V 0x6946c8602215183092)
-abbrev Qhz:=(V 0x6946c860221724b1850920c5)
-abbrev QhA:=(V 0x7da79480865d61768b4d7506)
-abbrev QhB:=(V 0x7da79480265d6176854db495503)
-abbrev QhC:=(V 0x2200a07595d32df1476d855225e0c661c4961a200a)
-abbrev QhD:=(V 0x2200a07595d32df1472610e161c4961a200a)
-abbrev QhE:=(V 0x7c378480164960a6874cf49050d)
-abbrev QhF:=(V 0x6836c160220125918308f0cd00e)
-abbrev QhG:=(V 0x6846c160221c25918408a0c701c)
-abbrev QhH:=(V 0x6846c160221c2591840900cd00e)
-abbrev QhI:=(V 0x7c378480164960a6874db49c509)
-abbrev QhJ:=(V 0xda1140482592937153d8412346380)
-abbrev QhK:=(V 0xda1140602592931df2207156613d841235e380)
-abbrev QhL:=(V 0xda1140602592931df2206dc7166626943d841235e380)
-abbrev QhM:=(V 0x25f1d92812130e105b1210956e065a715694)
-abbrev QhN:=(V 0x8df75914d4415d300c08e)
-abbrev QhO:=(V 0x8df14d4415d37e104f3434d508e)
-abbrev QhP:=(V 0x8df75914d5d30517a161b00f49508e)
-abbrev QhQ:=(V 0x2df1615e02811038a1582213095)
-abbrev QhR:=(V 0x1d986325d3d10c55578a329b411105597)
-abbrev QhS:=(V 639358939036913676)
-abbrev QhT:=(V 0x75f2e31614601df05b35a22008f261)
-abbrev QhU:=(V 0x8df75914d05100c08e)
-abbrev QhV:=(V 0x75f6a16202d921b1a15c1503482)
-abbrev QhW:=10575210839689315
-abbrev Qar:zD:=⟨51266908207,2909,12,4457418759,46809489448,QaO,Qcm,QhW,[(Qco,9),(u_C,11),(u_m,8),(51266908160,11),(49404182574,7),(45812981802,8),(51254587439,11),(50478379008,8),(Qck,7)]⟩
-abbrev QdD:=QV Qar [255]
-abbrev QhX:=zS QdD 0 1
-abbrev QhY:=zG Qar 11 QhX
-abbrev QhZ:=(V 0x2591df2932010da060114661715)
-abbrev Qia:=(V 0x2591df19f2932010da0600201146dc662613716694)
-abbrev Qib:=(V 615147848823765000)
-abbrev Qic:=(V 0x8c944a5c87c33444c2815396)
-abbrev Qid:=(V 0x2590da55c0484ca114)
-abbrev Qie:=(V 0x2591df2932010da0601146dc662716694)
-abbrev Qif:=(V 0x8da7595db794613495808687509)
-abbrev Qig:=(V 0x8da5db79461b495802685503)
-abbrev Qih:=(V 0x69951921b09c75f5e02e11626474db1c904a6ca55c2430c4)
-abbrev Qii:=(V 0x75961c2df2202611a21470a00e100a5d3496)
-abbrev Qij:=(V 0x11915f0c729b2e1762)
-abbrev Qik:=(V 0x29311471504864918d00e60f490683)
-abbrev Qil:=(V 0x88d71128e58f7d965d1da4db801685202503)
-abbrev Qim:=(V 0x88d71128e5907d965d1da4d1801685202504)
-abbrev Qin:=(V 0x88470a58a7c36494db801687509)
-abbrev Qio:=(V 0x10d29170f1477490d9)
-abbrev Qip:=(V 0x88d70f5907c76494ca801683504)
-abbrev Qiq:=(V 0x74d6d170f60e1470cb1090082d924d29119a)
-abbrev Qir:=(V 560571401765414920)
-abbrev Qis:=(V 0x7016456848877cb80a10d051090)
-abbrev Qit:=(V 0x7016436848877c980a10305b09b)
-abbrev Qiu:=(V 0x7016456838857dd81b10d05108f)
-abbrev Qiv:=(V 138771955496151)
-abbrev Qiw:=(V 0x8df75914d5d30517a261c01049608e)
-abbrev Qix:=(V 0x8df1474415d37e204a3444d6088388)
-abbrev Qiy:=(V 134215734719637)
-abbrev Qiz:=(V 0x7c778d80164960f6834ca490504)
-abbrev QiA:=(V 0x8d97475c179a60848281b689503)
-abbrev QiB:=(V 0x8d95db78d61148f801685503)
-abbrev QiC:=(V 0x8d915a45b7c764b04834978961b00e30f)
-abbrev QiD:=(V 0x6dc1df2e32202623d00c4)
-abbrev QiE:=(V 0x88371b58f7c565d4d180169d50d)
-abbrev QiF:=(V 0x88d71128c5907c764b1c64cc801685200504)
-abbrev QiG:=(V 0x8cd44e5d07d935a4dc801382504)
-abbrev QiH:=(V 0x74d44c5ce6473464c8687398507)
-abbrev QiI:=(V 0x7454405c264b3464c8685398505)
-abbrev QiJ:=(V 0x14d05100c08e2c7759)
-abbrev QiK:=(V (Nat.lor (Nat.shiftLeft 0x35e4583804121df2d919e20129 64) 3919090824000176404))
-abbrev QiL:=(V 511176564491980810)
-abbrev QiM:=(V 0x7126946d56161060880c900a)
-abbrev QiN:=(V 0x59029c5d12dd48e00219a608)
-abbrev QiO:=(V 0x5d014444a4cc040346)
-abbrev QiP:=(V 0x5d014445c4ce04235a)
-abbrev QiQ:=(V 0x40c10671828059214b088)
-abbrev QiR:=(V 0x40c10d71128e58c4581592da5d838008169920150d31201318d)
-abbrev QiS:=(V 310799097300911574)
-abbrev QiT:=(V 0x59012229c5510e325d3d74ce0601da354)
-abbrev QiU:=(V 0x59010d28e7115d11592da490013194611)
-abbrev QiV:=(V 0x5d016245c4ce06035a)
-abbrev QiW:=(V 0x40f88971b5957c78cb808)
-abbrev QiX:=(V 0x3cc3464583804122462d92012936d8685717552504)
-abbrev QiY:=(V 66805102904658)
-abbrev QiZ:=(V 0x58e10d29170c5c8147746482001187601)
-abbrev Qja:=(V 0x58e11a2887025d115d48c018)
-abbrev Qjb:=(V 0x38c68664774b608080)
-abbrev Qjc:=(V 0x44c3902c620a5c04c1504)
-abbrev Qjd:=(V 0x5cc1464584ce04835a)
-abbrev Qje:=11151630833948769
-abbrev Qai:zD:=⟨937393655,3483,12,298800391,638593264,Qfe,Qcm,Qje,[(903306613,11),(937390135,11),(869219571,11),(937393600,11),(u_7,10),(79059,7),(u_X,7),(143395,5),(u_t,5)]⟩
-abbrev Qel:=zL Qai []
-abbrev Qjf:=zS Qel 0 1
-abbrev Qem:=zG Qai 11 Qjf
-abbrev Qjg:=zS Qem 1 1
-abbrev Qjh:=zG Qai 10 Qjg
-abbrev Qji:=(V 0x3464583804122d9201293685717114)
-abbrev Qjj:=(V 0x3803464583d268564b6d75044ca5dc5564900480c4)
-abbrev Qjk:=(V 75603345532370)
-abbrev Qjl:=(V 0x44c75e2c65c065f4c13906a220a504)
-abbrev Qjm:=(V 0x40c10629258030e008194482)
-abbrev Qjn:=(V 0x40c10d28c58e30000118d482382093213)
-abbrev Qjo:=(V 0x15e05800c08c2df1d918d21876366361169e46035e30e)
-abbrev Qjp:=(V 0x2592932010da114715)
-abbrev Qjq:=(V 0x14d05108e01075961c2df1e32201a25d3496)
-abbrev Qjr:=(V 0x45834638064b6852015dc4ca504490)
-abbrev Qjs:=(V 0x15e1060922e22165e0)
-abbrev Qjt:=(V 0x15f1070010932e21872165e0493)
-abbrev Qju:=(V 0x75f2de1625e06471c604a4c868621809c50670a280580)
-abbrev Qjv:=(V 0x15f10d0010932e128f1832155e058e493)
-abbrev Qjw:=(V 24070607676244)
-abbrev Qjx:=(V 24070607700826)
-abbrev Qjy:=(V 24276766118740)
-abbrev Qjz:=(V 24276766143322)
-abbrev QdE:zD:=⟨16361779215,989,10,4448899079,11912880136,QJ,u_5,2652789938403,[(u_Y,7),(Qda,7),(16110120975,9),(u_Z,4),(Qbm,4),(Qcn,4),(QcZ,4)]⟩
-abbrev QjA:=zL QdE []
-abbrev QjB:=(V 604165987797583190)
-abbrev QjC:=(V 24139327157076)
-abbrev QjD:=(V 147501461865814)
-abbrev QjE:=(V 24345485599572)
-abbrev QjF:=(V 24345485624154)
-abbrev QK:zD:=⟨25088062912,1502,10,4585248000,20502814912,Ql,u_l,169778557360355,[(u_Y,7),(Qbn,7),(25088061440,9),(u_Z,4),(Qbm,4),(u_H,4),(21480079360,4),(21810380800,4)]⟩
-abbrev Qbd:=QV QK [239,223,191,127,255]
-abbrev QjG:=zS Qbd 0 1
-abbrev QjH:=zG QK 9 QjG
-abbrev QjI:=zS Qbd 1 1
-abbrev QjJ:=zG QK 9 QjI
-abbrev QjK:=zS Qbd 3 1
-abbrev QjL:=zG QK 9 QjK
-abbrev QjM:=zS Qbd 4 1
-abbrev QjN:=zG QK 9 QjM
-abbrev QjO:=(V 0x15f10d0010932e229018d2165e058e493)
-abbrev QjP:=(V 147475289408854)
-abbrev QjQ:=(V 0x2df24718d20115e0cd00c08c7626ca610684)
-abbrev QX:zD:=⟨Qcp,1487,10,4300035335,20402151632,QJ,u_l,156236457339302,[(u_Z,4),(u_H,4),(21480079360,4),(u_F,8),(u_u,8),(Qdb,8),(Qdc,9),(Qcq,7)]⟩
-abbrev QbB:=QV QX [239,223,191,127,255]
-abbrev QjR:=zS QbB 0 1
-abbrev QjS:=zG QX 9 QjR
-abbrev QjT:=zS QbB 1 1
-abbrev QjU:=zG QX 9 QjT
-abbrev QjV:=zS QbB 4 1
-abbrev QjW:=zG QX 9 QjV
-abbrev QjX:=(V 134304100320406)
-abbrev QjY:=(V 0x15e1060982e221c5e059c49851a)
-abbrev QjZ:=(V 0x15e05200c46035430e)
-abbrev Qka:=(V 98522307956679426)
-abbrev Qkb:=(V 0x15e05800c46035a30e)
-abbrev Qkc:=(V 0x16205601046035430e)
-abbrev Qkd:=(V 0x2df1624601d905c35a29c402)
-abbrev Qke:=(V 0x2de1625e000a48821809c51a)
-abbrev Qkf:=(V 0x2df24719920115e0d90180987626ca61c684)
-abbrev Qkg:=(V 0x2df15e7624602470c66ca3c818d00c61030e20108e684)
-abbrev QcA:=0xfffffffffffffffffffffffffffffffffff
-abbrev Qkh:=0x249659a69e79e79e88e4924925861861
-abbrev Qb:zD:=⟨25088062935,1503,12,4585248007,20502814928,QcA,QdZ,Qkh,[(QcX,11),(25088061463,11),(25088062912,11),(Qcp,11),(u_Y,7),(Qdd,8),(u_F,8),(Qcr,8),(u_u,8),(u_E,9),(21810380800,4),(5370040320,5),(5452595205,5),(5452615680,5),(6544687104,5),(Qde,5),(u_v,6),(u_I,6),(Qcq,7),(QcY,7),(24696157655,8)]⟩
-abbrev QaP:=QV Qb [479,447,383,255,511]
-abbrev Qki:=zS QaP 0 1
-abbrev Qal:=zG Qb 11 Qki
-abbrev Qkj:=zS Qal 0 1
-abbrev Qkk:=zG Qb 10 Qkj
-abbrev Qkl:=zS Qal 1 1
-abbrev Qkm:=zG Qb 10 Qkl
-abbrev Qkn:=zS Qal 2 1
-abbrev Qko:=zG Qb 10 Qkn
-abbrev Qkp:=zS Qal 4 1
-abbrev Qkq:=zG Qb 10 Qkp
-abbrev Qkr:=zS Qal 5 1
-abbrev Qks:=zG Qb 10 Qkr
-abbrev Qkt:=zS Qal 7 1
-abbrev Qku:=zG Qb 10 Qkt
-abbrev Qkv:=zS Qal 8 1
-abbrev Qkw:=zG Qb 10 Qkv
-abbrev Qkx:=zS Qal 12 1
-abbrev Qky:=zG Qb 10 Qkx
-abbrev Qkz:=zS Qal 13 1
-abbrev QkA:=zG Qb 10 Qkz
-abbrev QkB:=zS QaP 1 1
-abbrev Qam:=zG Qb 11 QkB
-abbrev QkC:=zS Qam 0 1
-abbrev QkD:=zG Qb 10 QkC
-abbrev QkE:=zS Qam 1 1
-abbrev QkF:=zG Qb 10 QkE
-abbrev QkG:=zS Qam 2 1
-abbrev QkH:=zG Qb 10 QkG
-abbrev QkI:=zS Qam 4 1
-abbrev QkJ:=zG Qb 10 QkI
-abbrev QkK:=zS Qam 5 1
-abbrev QkL:=zG Qb 10 QkK
-abbrev QkM:=zS Qam 7 1
-abbrev QkN:=zG Qb 10 QkM
-abbrev QkO:=zS Qam 8 1
-abbrev QkP:=zG Qb 10 QkO
-abbrev QkQ:=zS Qam 10 1
-abbrev QkR:=zG Qb 10 QkQ
-abbrev QkS:=zS Qam 11 1
-abbrev QkT:=zG Qb 10 QkS
-abbrev QkU:=zS QaP 2 1
-abbrev QkV:=zG Qb 11 QkU
-abbrev QkW:=zS QaP 3 1
-abbrev QcB:=zG Qb 11 QkW
-abbrev QkX:=zS QcB 0 1
-abbrev QkY:=zG Qb 10 QkX
-abbrev QkZ:=zS QcB 1 1
-abbrev Qla:=zG Qb 10 QkZ
-abbrev Qlb:=zS QcB 11 1
-abbrev Qlc:=zG Qb 10 Qlb
-abbrev Qld:=zS QaP 4 1
-abbrev QS:=zG Qb 11 Qld
-abbrev Qle:=zS QS 0 1
-abbrev Qen:=zG Qb 10 Qle
-abbrev Qlf:=zS Qen 13 1
-abbrev Qlg:=zG Qb 9 Qlf
-abbrev Qlh:=zS QS 1 1
-abbrev Qli:=zG Qb 10 Qlh
-abbrev Qlj:=zS QS 2 1
-abbrev Qlk:=zG Qb 10 Qlj
-abbrev Qll:=zS QS 5 1
-abbrev Qlm:=zG Qb 10 Qll
-abbrev Qln:=zS QS 6 1
-abbrev Qlo:=zG Qb 10 Qln
-abbrev Qlp:=zS QS 7 1
-abbrev Qlq:=zG Qb 10 Qlp
-abbrev Qlr:=zS QS 8 1
-abbrev Qls:=zG Qb 10 Qlr
-abbrev Qlt:=zS QS 9 1
-abbrev Qlu:=zG Qb 10 Qlt
-abbrev Qlv:=zS QS 10 1
-abbrev Qlw:=zG Qb 10 Qlv
-abbrev Qlx:=zS QS 11 1
-abbrev Qly:=zG Qb 10 Qlx
-abbrev Qlz:=zS QS 12 1
-abbrev QlA:=zG Qb 10 Qlz
-abbrev QlB:=zS QS 13 1
-abbrev QlC:=zG Qb 10 QlB
-abbrev QlD:=zS QS 15 1
-abbrev QlE:=zG Qb 10 QlD
-abbrev QlF:=zS QS 17 1
-abbrev QlG:=zG Qb 10 QlF
-abbrev QlH:=zS QS 18 1
-abbrev QlI:=zG Qb 10 QlH
-abbrev QlJ:=zS QS 20 1
-abbrev QlK:=zG Qb 10 QlJ
-abbrev QlL:=zS QS 25 1
-abbrev QlM:=zG Qb 10 QlL
-abbrev QlN:=(V 0x8d975f14d5c179a62000e48281c6a2090504)
-abbrev QlO:=(V 0x8d915a4585dc7c70483464ca808380504)
-abbrev QlP:=(V 0x7596d861c2df22025e1a21470a00e200a)
-abbrev QlQ:=(V 0x6946d571661379f001187)
-abbrev QlR:=(V 0x6946d361224708e0cd00c)
-abbrev QlS:=(V 0x6946d361222025f19e08e0cd00c)
-abbrev QlT:=(V 0x6946d261622025e1a20a00e200a)
-abbrev QlU:=(V 0x6946d361622025f1a20a00c700a)
-abbrev QlV:=(V 0x6946d361622025f1a208e0cd010)
-abbrev QlW:=(V 80640713724687)
-abbrev QlX:=(V 0x69420e61379f18d0017158a128f103)
-abbrev QlY:=(V 0x69461379f187001716)
-abbrev QlZ:=(V 0x69420e61379f18d001716290)
-abbrev Qma:=(V 474124077235728385)
-abbrev Qmb:=(V 0x6946d56162202611a20a00e100a)
-abbrev Qmc:=(V 0x5d02cd44e5042013824dc1d935a)
-abbrev Qmd:=(V 102276275650689)
-abbrev Qme:=(V 0x89971b29859b7c76491c64d8801683200504)
-abbrev Qmf:=(V 0x41889911a71b3467c7048649380808683)
-abbrev Qmg:=(V 0x40e89a1147207d905338c81809269e)
-abbrev Qmh:=(V 0x58e10d28f70c5c81472c9746482001183601)
-abbrev Qmi:=(V 0x5ce15a4424cf05b343)
-abbrev Qmj:=(V 0x4502e21445d619e220)
-abbrev Qmk:=(V 0x5d01624564ce060354)
-abbrev Qml:=0xffffffffffffffffff
-abbrev Qmm:=(V 0x7c978381b6476016874c8482507)
-abbrev Qmn:=(V 0x68360f20125918d00e)
-abbrev Qmo:=(V 22627414737754)
-abbrev Qmp:=(V 0x14345b5cf04235a4ce)
-abbrev Qmq:=(V 0x14945b5cf04835a4ce)
-abbrev QdF:zD:=⟨503441310,1431,9,402769158,100672152,Qe,u_l,156444814366882,[(u_o,7),(u_n,7),(40970,4),(u_r,4),(u_f,4),(201375756,5),(201376512,5),(u_d,6)]⟩
-abbrev Qmr:=zL QdF []
-abbrev Qms:=(V 93806989728298176)
-abbrev Qmt:=(V 93806989761852610)
-abbrev Qmu:=(V 0x14d44e5cc0533544d2)
-abbrev Qmv:=(V 0x3d01df26219e2200c4556)
-abbrev Qmw:=(V 93807058447779008)
-abbrev Qmx:=(V 93807058481333442)
-abbrev Qmy:=(V 0x14d44e5d00533544d6)
-abbrev Qmz:=(V 0x2cd44c5ce3464c8392)
-abbrev QmA:=(V 0x3d01df19e262220556)
-abbrev QmB:=(V 0x4cc1de3460524901a230a01658e2a0408114)
-abbrev QmC:=(V 22902074585940)
-abbrev QmD:=(V 0x4d01e234405648c19e30058e2a0402114)
-abbrev QmE:=585610922974906400
-abbrev QmF:=641083832687794273
-abbrev Qae:zD:=⟨Qcp,1515,10,4300035335,20402151632,QJ,QmE,QmF,[(Qdc,9),(6125015,9),(Qdf,9),(73746,4),(1597440,4),(77843,5),(90134,5),(1863680,5),(5857280,5),(Qdg,7)]⟩
-abbrev QcC:=QV Qae [239,223,191,127,255]
-abbrev QmG:=zS QcC 0 1
-abbrev QmH:=zG Qae 9 QmG
-abbrev QmI:=zS QcC 4 1
-abbrev QmJ:=zG Qae 9 QmI
-abbrev QmK:=(V 22764786582356)
-abbrev QmL:=(V 0x2dd15d4571da048354298106412)
-abbrev QmM:=(V 0x2dd4571da04235429c416)
-abbrev QmN:=(V 523930493539336348)
-abbrev QaQ:zD:=⟨u_9,1371,9,298059013,u_P,Qe,u_5,2511004916065,[(u_J,8),(u_w,4),(u_b,4),(u_e,6),(886046772,6),(u_h,7),(822086769,5)]⟩
-abbrev Qeo:=zL QaQ []
-abbrev QmO:=zS Qeo 4 1
-abbrev QmP:=zG QaQ 8 QmO
-abbrev QmQ:=(V 0x6946d5716613001187)
-abbrev QmR:=(V 0x7d979a81b6476086894c1482503)
-abbrev QmS:=(V 0x1591070130812da2881942015dc581481507)
-abbrev QmT:=(V 560549273001899157)
-abbrev QmU:=(V 22489657062228)
-abbrev QmV:=(V 22627096023892)
-abbrev QmW:=(V 22627096048474)
-abbrev QmX:=(V 0x2c944a5c81c33444c2215396)
-abbrev QmY:=(V 0x6c17006020c710600825928219a)
-abbrev QmZ:=(V 0x581dd35a185302211)
-abbrev Qna:=(V 22421205975898)
-abbrev Qnb:=(V 0x1464585c004835a4c2)
-abbrev Qnc:=(V 0x1464585cc04835a4ce)
-abbrev Qnd:=(V 0x6d870c6000d910d00125d291185)
-abbrev Qne:=(V 0x3464583802d9201685)
-abbrev QL:zD:=⟨u_7,2455,9,16929031,637544672,Qz,u_8,37104011617,[(654471207,8),(83886400,4),(83886405,5),(u_t,5),(587345955,6),(587348195,7)]⟩
-abbrev Qbe:=QV QL [126,125,123,119,127]
-abbrev Qnf:=zS Qbe 0 1
-abbrev Qng:=zG QL 8 Qnf
-abbrev Qnh:=zS Qbe 1 1
-abbrev Qni:=zG QL 8 Qnh
-abbrev Qnj:=zS Qbe 2 1
-abbrev Qnk:=zG QL 8 Qnj
-abbrev Qnl:=zS Qbe 4 1
-abbrev Qnm:=zG QL 8 Qnl
-abbrev Qnn:=(V 0x2dd15d4571da0483544ce29810641258c)
-abbrev Qno:=(V 76348449440974)
-abbrev Qnp:=37479099070394009632
-abbrev Qnq:=42164272466835675233
-abbrev Qaf:zD:=⟨664697319,479,10,26104071,638593248,Ql,Qnp,Qnq,[(10385895,9),(664537575,9),(u_x,9),(u_7,9),(u_i,4),(u_w,4),(u_b,4),(9052194,5),(9584676,5),(u_K,6),(u_e,6)]⟩
-abbrev QcD:=QV Qaf [254,253,251,247,239,255]
-abbrev Qnr:=zS QcD 4 1
-abbrev Qns:=zG Qaf 9 Qnr
-abbrev Qnt:=zS QcD 5 1
-abbrev Qnu:=zG Qaf 9 Qnt
-abbrev Qnv:=(V 0x74b2c71464485ca64705835a4dc68621808038050400c490)
-abbrev Qnw:=(V 147544025666903)
-abbrev Qnx:=(V 0x2e375f15e4601df05835a19e302220)
-abbrev Qny:=(V 24414205080404)
-abbrev Qnz:=(V 0x6846dc7106160810d910d01320124d28e194)
-abbrev QnA:=(V 561674966750581975)
-abbrev QnB:=(V 22420937581396)
-abbrev QnC:=(V 22764534985556)
-abbrev QnD:=(V 0x14604001244a344316)
-abbrev QnE:=(V 91766908112970498)
-abbrev QnF:=(V 0x14604001844a34431c)
-abbrev QnG:=(V 0x14644a5c80403444c2)
-abbrev QnH:=(V 0x1464485ca0523544d6)
-abbrev QnI:=(V 0x14b4485ca04a3544d6)
-abbrev QnJ:=10293942005422434
-abbrev QnK:=(V 0x2d915a5dc20150461118d00e490293)
-abbrev QnL:=(V 0x511cb64535d00c60c09020a68439c)
-abbrev QnM:=(V 0x511dd64534b00e19a60230809021c68438a)
-abbrev QnN:=(V 0x511e365d34500c19e08e220)
-abbrev QnO:=(V 0x511dd66334b00e19a62030809021c6a238a)
-abbrev QnP:=(V 0x6d186324b0c560c710)
-abbrev QnQ:=(V 0x4d01e234405c48c19e30001858e2a040211a)
-abbrev QnR:=(V 0x4cc1de3460584901a230a01c58e2a040811a)
-abbrev QdG:zD:=⟨57797729653,3443,10,4580398341,53217331312,Ql,u_5,2443358906530,[(Qbo,8),(Qbp,8),(40349356069,8),(56707206400,8),(52613553265,7),(22900985877,7),(22900987200,7)]⟩
-abbrev QnS:=zL QdG []
-abbrev QnT:=(V 0x7d979a81c61c6a24c1482504)
-abbrev QnU:=(V 97185583003354304)
-abbrev QnV:=(V 0x6456846017027dd8027858841cb20a18b057096013114)
-abbrev QnW:=(V 0x6836c26012022431990950d4013)
-abbrev QnX:=(V 0x7c578380265d61b4d7495)
-abbrev QnY:=(V 0x7e37a265d61c4d7496)
-abbrev QnZ:=(V 0x16205c00a46035a308)
-abbrev QaR:zD:=⟨57811406197,3419,10,4593026309,53218379888,QE,u_8,40358258915,[(u_D,7),(Qdh,7),(u_F,8),(Qcr,8),(Qdi,5),(5453905920,5)]⟩
-abbrev Qep:=zL QaR []
-abbrev Qoa:=zS Qep 3 1
-abbrev Qob:=zG QaR 9 Qoa
-abbrev Qd:zD:=⟨392000983,1487,10,u_j,386932944,Ql,u_6,596523235,[(357827925,7),(374867350,7),(374956054,7),(119304640,7),(318846163,7)]⟩
-abbrev QaS:=QV Qd [239,223,191,127,255]
-abbrev Qoc:=zS QaS 0 1
-abbrev Qod:=zG Qd 9 Qoc
-abbrev Qoe:=zS QaS 1 1
-abbrev Qof:=zG Qd 9 Qoe
-abbrev Qog:=zS QaS 2 1
-abbrev Qoh:=zG Qd 9 Qog
-abbrev Qoi:=zS QaS 3 1
-abbrev Qoj:=zG Qd 9 Qoi
-abbrev Qok:=zS QaS 4 1
-abbrev Qas:=zG Qd 9 Qok
-abbrev Qol:=zS Qas 8 1
-abbrev Qom:=zG Qd 8 Qol
-abbrev Qon:=zS Qas 20 1
-abbrev Qoo:=zG Qd 8 Qon
-abbrev Qop:=zS Qas 26 1
-abbrev Qoq:=zG Qd 8 Qop
-abbrev Qor:=zS Qas 28 1
-abbrev Qos:=zG Qd 8 Qor
-abbrev Qot:=zS Qas 29 1
-abbrev Qou:=zG Qd 8 Qot
-abbrev Qov:=zS Qas 31 1
-abbrev Qow:=zG Qd 8 Qov
-abbrev Qox:=zS Qas 41 1
-abbrev Qoy:=zG Qd 8 Qox
-abbrev Qoz:=zS Qas 53 1
-abbrev QoA:=zG Qd 8 Qoz
-abbrev Qea:=0x7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_m:j_l.all (zF Qf 9)=true:=by
- apply Qc [16,9]
- refine ⟨?_,?_,(show (List.drop 25 j_l).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_p:j_o.all (zF Qf 9)=true:=by
- apply Qc [9,3,3,10,9]
- refine ⟨?_,?_,?_,?_,?_,(show (List.drop 34 j_o).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_s:j_r.all (zF Qf 9)=true:=by
- apply Qc [20,8]
- refine ⟨?_,?_,(show (List.drop 28 j_r).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_v:j_u.all (zF Qf 9)=true:=by
- apply Qc [15,22]
- refine ⟨?_,?_,(show (List.drop 37 j_u).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_y:j_x.all (zF Qf 9)=true:=by
- apply Qc [16,9]
- refine ⟨?_,?_,(show (List.drop 25 j_x).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_B:j_A.all (zF Qf 9)=true:=by
- apply Qc [8,10,10]
- refine ⟨?_,?_,?_,(show (List.drop 28 j_A).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_E:j_D.all (zF Qf 9)=true:=by
- apply Qc [15,5]
- refine ⟨?_,?_,(show (List.drop 20 j_D).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_H:j_G.all (zF Qf 9)=true:=by
- apply Qc [15,11]
- refine ⟨?_,?_,(show (List.drop 26 j_G).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_K:j_J.all (zF Qf 9)=true:=by
- apply Qc [13,11]
- refine ⟨?_,?_,(show (List.drop 24 j_J).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_N:j_M.all (zF Qf 9)=true:=by
- apply Qc [12,9]
- refine ⟨?_,?_,(show (List.drop 21 j_M).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_Q:j_P.all (zF Qf 9)=true:=by
- apply Qc [4,12]
- refine ⟨?_,?_,(show (List.drop 16 j_P).all (zF Qf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_R:j_j.all (zF Qf 10)=true:=by
- apply Qc [1,1,1,1,1,1,3,1,1,1,2,1,1,1,1,1,1,1,2,1,1,4,8,1]
- refine ⟨zJ Qf 7 j_k j_m,?_,zJ Qf 7 j_n j_p,zJ Qf 7 j_q j_s,?_,?_,?_,?_,zJ Qf 7 j_t j_v,zJ Qf 7 j_w j_y,?_,?_,zJ Qf 7 j_z j_B,zJ Qf 7 j_C j_E,zJ Qf 7 j_F j_H,zJ Qf 7 j_I j_K,?_,zJ Qf 7 j_L j_N,?_,zJ Qf 7 j_O j_Q,?_,?_,?_,?_,(show (List.drop 38 j_j).all (zF Qf 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_S:j_h.all (zF Qf 11)=true:=by
- apply Qc [1]
- refine ⟨zJ Qf 8 j_i j_R,(show (List.drop 1 j_h).all (zF Qf 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma j_T:zH Qf []:=Qj Qf [] j_h j_S
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtO:Qfk.all (zF QaI 11)=true:=by
- apply Qc [5,2]
- refine ⟨?_,?_,(show (List.drop 7 Qfk).all (zF QaI 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtP:Qef.all (zF QaI 12)=true:=by
- apply Qc [1]
- refine ⟨zJ QaI 9 Qfj QtO,(show (List.drop 1 Qef).all (zF QaI 12)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtQ:Qfn.all (zF QW 8)=true:=by
- apply Qc [19,18]
- refine ⟨?_,?_,(show (List.drop 37 Qfn).all (zF QW 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtR:Qfp.all (zF QW 8)=true:=by
- apply Qc [21,3]
- refine ⟨?_,?_,(show (List.drop 24 Qfp).all (zF QW 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtS:Qdz.all (zF QW 9)=true:=by
- apply Qc [1,3,2,1,2,1,1,5,2,1,1,1,3,5,3,4,2,5,1]
- refine ⟨?_,?_,?_,?_,?_,zJ QW 6 Qfm QtQ,?_,?_,?_,zJ QW 6 Qfo QtR,?_,?_,?_,?_,?_,?_,?_,?_,?_,(show (List.drop 44 Qdz).all (zF QW 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtT:Qdy.all (zF QW 10)=true:=by
- apply Qc [1]
- refine ⟨zJ QW 7 Qfl QtS,(show (List.drop 1 Qdy).all (zF QW 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtU:zH QW []:=Qj QW [] Qdy QtT
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtV:Qfr.all (zF QaJ 10)=true:=by
- apply Qc [6,9]
- refine ⟨?_,?_,(show (List.drop 15 Qfr).all (zF QaJ 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtW:Qeg.all (zF QaJ 11)=true:=by
- apply Qc [1]
- refine ⟨zJ QaJ 8 Qfq QtV,(show (List.drop 1 Qeg).all (zF QaJ 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtX:QfH.all (zF QdA 9)=true:=by
- apply Qc [4,1]
- refine ⟨?_,?_,(show (List.drop 5 QfH).all (zF QdA 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtY:QfT.all (zF Qi 10)=true:=by
- apply Qc [10,7]
- refine ⟨?_,?_,(show (List.drop 17 QfT).all (zF Qi 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QtZ:QfV.all (zF Qi 10)=true:=by
- apply Qc [11,3]
- refine ⟨?_,?_,(show (List.drop 14 QfV).all (zF Qi 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qua:QfX.all (zF Qi 10)=true:=by
- apply Qc [6,12,2]
- refine ⟨?_,?_,?_,(show (List.drop 20 QfX).all (zF Qi 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qub:QfZ.all (zF Qi 10)=true:=by
- apply Qc [10,5]
- refine ⟨?_,?_,(show (List.drop 15 QfZ).all (zF Qi 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quc:Qgc.all (zF Qi 9)=true:=by
- apply Qc [26,2]
- refine ⟨?_,?_,(show (List.drop 28 Qgc).all (zF Qi 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qud:Qge.all (zF Qi 9)=true:=by
- apply Qc [24,7]
- refine ⟨?_,?_,(show (List.drop 31 Qge).all (zF Qi 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Que:QdB.all (zF Qi 10)=true:=by
- apply Qc [1,6,8,5,1,1,7,2]
- refine ⟨?_,?_,?_,?_,zJ Qi 7 Qgb Quc,zJ Qi 7 Qgd Qud,?_,?_,(show (List.drop 31 QdB).all (zF Qi 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quf:QaK.all (zF Qi 11)=true:=by
- apply Qc [1,1,1,1,1]
- refine ⟨zJ Qi 8 QfS QtY,zJ Qi 8 QfU QtZ,zJ Qi 8 QfW Qua,zJ Qi 8 QfY Qub,zJ Qi 8 Qga Que,(show (List.drop 5 QaK).all (zF Qi 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qug:zH Qi []:=Qj Qi [] QaK Quf
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quh:Qgq.all (zF Qad 9)=true:=by
- apply Qc [13,12]
- refine ⟨?_,?_,(show (List.drop 25 Qgq).all (zF Qad 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qui:Qeh.all (zF Qad 10)=true:=by
- apply Qc [1,1,2,1,1,1,2,1,1,1,1,3,1,6,1]
- refine ⟨zJ Qad 7 Qgp Quh,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,(show (List.drop 24 Qeh).all (zF Qad 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quj:QdC.all (zF Qad 11)=true:=by
- apply Qc [1]
- refine ⟨zJ Qad 8 Qgo Qui,(show (List.drop 1 QdC).all (zF Qad 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quk:zH Qad []:=Qj Qad [] QdC Quj
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qul:Qgy.all (zF QaL 9)=true:=by
- apply Qc [5,8]
- refine ⟨?_,?_,(show (List.drop 13 Qgy).all (zF QaL 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qum:Qei.all (zF QaL 10)=true:=by
- apply Qc [1]
- refine ⟨zJ QaL 7 Qgx Qul,(show (List.drop 1 Qei).all (zF QaL 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qun:QgH.all (zF QaM 10)=true:=by
- apply Qc [1,2,5,5]
- refine ⟨?_,?_,?_,?_,(show (List.drop 13 QgH).all (zF QaM 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quo:Qej.all (zF QaM 11)=true:=by
- apply Qc [1]
- refine ⟨zJ QaM 8 QgG Qun,(show (List.drop 1 Qej).all (zF QaM 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qup:QgX.all (zF QaN 10)=true:=by
- apply Qc [11,10]
- refine ⟨?_,?_,(show (List.drop 21 QgX).all (zF QaN 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quq:Qek.all (zF QaN 11)=true:=by
- apply Qc [1]
- refine ⟨zJ QaN 8 QgW Qup,(show (List.drop 1 Qek).all (zF QaN 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qur:QhY.all (zF Qar 11)=true:=by
- apply Qc [2,2,1,1,7]
- refine ⟨?_,?_,?_,?_,?_,(show (List.drop 13 QhY).all (zF Qar 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qus:QdD.all (zF Qar 12)=true:=by
- apply Qc [1]
- refine ⟨zJ Qar 9 QhX Qur,(show (List.drop 1 QdD).all (zF Qar 12)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qut:zH Qar []:=Qj Qar [] QdD Qus
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quu:Qjh.all (zF Qai 10)=true:=by
- apply Qc [6,7]
- refine ⟨?_,?_,(show (List.drop 13 Qjh).all (zF Qai 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quv:Qem.all (zF Qai 11)=true:=by
- apply Qc [1,1,11]
- refine ⟨?_,zJ Qai 8 Qjg Quu,?_,(show (List.drop 13 Qem).all (zF Qai 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quw:Qel.all (zF Qai 12)=true:=by
- apply Qc [1]
- refine ⟨zJ Qai 9 Qjf Quv,(show (List.drop 1 Qel).all (zF Qai 12)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qux:QjA.all (zF QdE 10)=true:=by
- apply Qc [3,1,1]
- refine ⟨?_,?_,?_,(show (List.drop 5 QjA).all (zF QdE 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quy:QjH.all (zF QK 9)=true:=by
- apply Qc [12,12]
- refine ⟨?_,?_,(show (List.drop 24 QjH).all (zF QK 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Quz:QjJ.all (zF QK 9)=true:=by
- apply Qc [11,7]
- refine ⟨?_,?_,(show (List.drop 18 QjJ).all (zF QK 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuA:QjL.all (zF QK 9)=true:=by
- apply Qc [15,9]
- refine ⟨?_,?_,(show (List.drop 24 QjL).all (zF QK 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuB:QjN.all (zF QK 9)=true:=by
- apply Qc [22,11]
- refine ⟨?_,?_,(show (List.drop 33 QjN).all (zF QK 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuC:Qbd.all (zF QK 10)=true:=by
- apply Qc [1,1,1,1,1]
- refine ⟨zJ QK 7 QjG Quy,zJ QK 7 QjI Quz,?_,zJ QK 7 QjK QuA,zJ QK 7 QjM QuB,(show (List.drop 5 Qbd).all (zF QK 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuD:zH QK []:=Qj QK [] Qbd QuC
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuE:QjS.all (zF QX 9)=true:=by
- apply Qc [12,13]
- refine ⟨?_,?_,(show (List.drop 25 QjS).all (zF QX 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuF:QjU.all (zF QX 9)=true:=by
- apply Qc [12,12]
- refine ⟨?_,?_,(show (List.drop 24 QjU).all (zF QX 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuG:QjW.all (zF QX 9)=true:=by
- apply Qc [19,15]
- refine ⟨?_,?_,(show (List.drop 34 QjW).all (zF QX 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuH:QbB.all (zF QX 10)=true:=by
- apply Qc [1,1,2,1]
- refine ⟨zJ QX 7 QjR QuE,zJ QX 7 QjT QuF,?_,zJ QX 7 QjV QuG,(show (List.drop 5 QbB).all (zF QX 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuI:zH QX []:=Qj QX [] QbB QuH
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuJ:Qkk.all (zF Qb 10)=true:=by
- apply Qc [9,10,1]
- refine ⟨?_,?_,?_,(show (List.drop 20 Qkk).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuK:Qkm.all (zF Qb 10)=true:=by
- apply Qc [1,11]
- refine ⟨?_,?_,(show (List.drop 12 Qkm).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuL:Qko.all (zF Qb 10)=true:=by
- apply Qc [8,4,13]
- refine ⟨?_,?_,?_,(show (List.drop 25 Qko).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuM:Qkq.all (zF Qb 10)=true:=by
- apply Qc [8,6,7]
- refine ⟨?_,?_,?_,(show (List.drop 21 Qkq).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuN:Qks.all (zF Qb 10)=true:=by
- apply Qc [4,7,7]
- refine ⟨?_,?_,?_,(show (List.drop 18 Qks).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuO:Qku.all (zF Qb 10)=true:=by
- apply Qc [13,12]
- refine ⟨?_,?_,(show (List.drop 25 Qku).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuP:Qkw.all (zF Qb 10)=true:=by
- apply Qc [8,6]
- refine ⟨?_,?_,(show (List.drop 14 Qkw).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuQ:Qky.all (zF Qb 10)=true:=by
- apply Qc [8,3,2,7]
- refine ⟨?_,?_,?_,?_,(show (List.drop 20 Qky).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuR:QkA.all (zF Qb 10)=true:=by
- apply Qc [10,5]
- refine ⟨?_,?_,(show (List.drop 15 QkA).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuS:Qal.all (zF Qb 11)=true:=by
- apply Qc [1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,2,8]
- refine ⟨zJ Qb 8 Qkj QuJ,zJ Qb 8 Qkl QuK,zJ Qb 8 Qkn QuL,?_,zJ Qb 8 Qkp QuM,zJ Qb 8 Qkr QuN,?_,zJ Qb 8 Qkt QuO,zJ Qb 8 Qkv QuP,?_,?_,?_,zJ Qb 8 Qkx QuQ,zJ Qb 8 Qkz QuR,?_,?_,?_,(show (List.drop 27 Qal).all (zF Qb 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuT:QkD.all (zF Qb 10)=true:=by
- apply Qc [9,2,5,11]
- refine ⟨?_,?_,?_,?_,(show (List.drop 27 QkD).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuU:QkF.all (zF Qb 10)=true:=by
- apply Qc [7,5]
- refine ⟨?_,?_,(show (List.drop 12 QkF).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuV:QkH.all (zF Qb 10)=true:=by
- apply Qc [9,16]
- refine ⟨?_,?_,(show (List.drop 25 QkH).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuW:QkJ.all (zF Qb 10)=true:=by
- apply Qc [9,2,8,7]
- refine ⟨?_,?_,?_,?_,(show (List.drop 26 QkJ).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuX:QkL.all (zF Qb 10)=true:=by
- apply Qc [8,7]
- refine ⟨?_,?_,(show (List.drop 15 QkL).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuY:QkN.all (zF Qb 10)=true:=by
- apply Qc [15,10]
- refine ⟨?_,?_,(show (List.drop 25 QkN).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QuZ:QkP.all (zF Qb 10)=true:=by
- apply Qc [6,8,7]
- refine ⟨?_,?_,?_,(show (List.drop 21 QkP).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qva:QkR.all (zF Qb 10)=true:=by
- apply Qc [2,4,5,2,2,11]
- refine ⟨?_,?_,?_,?_,?_,?_,(show (List.drop 26 QkR).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvb:QkT.all (zF Qb 10)=true:=by
- apply Qc [13,5]
- refine ⟨?_,?_,(show (List.drop 18 QkT).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvc:Qam.all (zF Qb 11)=true:=by
- apply Qc [1,1,1,1,1,1,1,1,1,1,1,1,5,8]
- refine ⟨zJ Qb 8 QkC QuT,zJ Qb 8 QkE QuU,zJ Qb 8 QkG QuV,?_,zJ Qb 8 QkI QuW,zJ Qb 8 QkK QuX,?_,zJ Qb 8 QkM QuY,zJ Qb 8 QkO QuZ,?_,zJ Qb 8 QkQ Qva,zJ Qb 8 QkS Qvb,?_,?_,(show (List.drop 25 Qam).all (zF Qb 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvd:QkV.all (zF Qb 11)=true:=by
- apply Qc [2,3,3,3,10]
- refine ⟨?_,?_,?_,?_,?_,(show (List.drop 21 QkV).all (zF Qb 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qve:QkY.all (zF Qb 10)=true:=by
- apply Qc [8,13]
- refine ⟨?_,?_,(show (List.drop 21 QkY).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvf:Qla.all (zF Qb 10)=true:=by
- apply Qc [17,2]
- refine ⟨?_,?_,(show (List.drop 19 Qla).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvg:Qlc.all (zF Qb 10)=true:=by
- apply Qc [8,11]
- refine ⟨?_,?_,(show (List.drop 19 Qlc).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvh:QcB.all (zF Qb 11)=true:=by
- apply Qc [1,1,1,1,1,2,1,2,1,1,1,3,1,2,7]
- refine ⟨zJ Qb 8 QkX Qve,zJ Qb 8 QkZ Qvf,?_,?_,?_,?_,?_,?_,?_,zJ Qb 8 Qlb Qvg,?_,?_,?_,?_,?_,(show (List.drop 26 QcB).all (zF Qb 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvi:Qlg.all (zF Qb 9)=true:=by
- apply Qc [25,9]
- refine ⟨?_,?_,(show (List.drop 34 Qlg).all (zF Qb 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvj:Qen.all (zF Qb 10)=true:=by
- apply Qc [12,1,1,3,8,10]
- refine ⟨?_,?_,zJ Qb 7 Qlf Qvi,?_,?_,?_,(show (List.drop 35 Qen).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvk:Qli.all (zF Qb 10)=true:=by
- apply Qc [4,6,11]
- refine ⟨?_,?_,?_,(show (List.drop 21 Qli).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvl:Qlk.all (zF Qb 10)=true:=by
- apply Qc [12,17]
- refine ⟨?_,?_,(show (List.drop 29 Qlk).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvm:Qlm.all (zF Qb 10)=true:=by
- apply Qc [11,3,3,10,7]
- refine ⟨?_,?_,?_,?_,?_,(show (List.drop 34 Qlm).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvn:Qlo.all (zF Qb 10)=true:=by
- apply Qc [9,5,15,1]
- refine ⟨?_,?_,?_,?_,(show (List.drop 30 Qlo).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvo:Qlq.all (zF Qb 10)=true:=by
- apply Qc [17,12]
- refine ⟨?_,?_,(show (List.drop 29 Qlq).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvp:Qls.all (zF Qb 10)=true:=by
- apply Qc [9,8,15]
- refine ⟨?_,?_,?_,(show (List.drop 32 Qls).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvq:Qlu.all (zF Qb 10)=true:=by
- apply Qc [16,12]
- refine ⟨?_,?_,(show (List.drop 28 Qlu).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvr:Qlw.all (zF Qb 10)=true:=by
- apply Qc [10,13]
- refine ⟨?_,?_,(show (List.drop 23 Qlw).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvs:Qly.all (zF Qb 10)=true:=by
- apply Qc [11,10,10]
- refine ⟨?_,?_,?_,(show (List.drop 31 Qly).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvt:QlA.all (zF Qb 10)=true:=by
- apply Qc [4,10,13]
- refine ⟨?_,?_,?_,(show (List.drop 27 QlA).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvu:QlC.all (zF Qb 10)=true:=by
- apply Qc [11,14]
- refine ⟨?_,?_,(show (List.drop 25 QlC).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvv:QlE.all (zF Qb 10)=true:=by
- apply Qc [6,17]
- refine ⟨?_,?_,(show (List.drop 23 QlE).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvw:QlG.all (zF Qb 10)=true:=by
- apply Qc [2,3,5,6,5,3,9,4]
- refine ⟨?_,?_,?_,?_,?_,?_,?_,?_,(show (List.drop 37 QlG).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvx:QlI.all (zF Qb 10)=true:=by
- apply Qc [14,6,5]
- refine ⟨?_,?_,?_,(show (List.drop 25 QlI).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvy:QlK.all (zF Qb 10)=true:=by
- apply Qc [9,14]
- refine ⟨?_,?_,(show (List.drop 23 QlK).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qvz:QlM.all (zF Qb 10)=true:=by
- apply Qc [2,1,5,5,15]
- refine ⟨?_,?_,?_,?_,?_,(show (List.drop 28 QlM).all (zF Qb 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvA:QS.all (zF Qb 11)=true:=by
- apply Qc [1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,4,1,1,1,2,6,6,3]
- refine ⟨zJ Qb 8 Qle Qvj,zJ Qb 8 Qlh Qvk,zJ Qb 8 Qlj Qvl,?_,zJ Qb 8 Qll Qvm,zJ Qb 8 Qln Qvn,zJ Qb 8 Qlp Qvo,zJ Qb 8 Qlr Qvp,zJ Qb 8 Qlt Qvq,zJ Qb 8 Qlv Qvr,zJ Qb 8 Qlx Qvs,zJ Qb 8 Qlz Qvt,zJ Qb 8 QlB Qvu,?_,zJ Qb 8 QlD Qvv,?_,zJ Qb 8 QlF Qvw,zJ Qb 8 QlH Qvx,?_,zJ Qb 8 QlJ Qvy,?_,zJ Qb 8 QlL Qvz,?_,?_,?_,?_,?_,?_,(show (List.drop 45 QS).all (zF Qb 11)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvB:QaP.all (zF Qb 12)=true:=by
- apply Qc [1,1,1,1,1]
- refine ⟨zJ Qb 9 Qki QuS,zJ Qb 9 QkB Qvc,zJ Qb 9 QkU Qvd,zJ Qb 9 QkW Qvh,zJ Qb 9 Qld QvA,(show (List.drop 5 QaP).all (zF Qb 12)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvC:zH Qb []:=Qj Qb [] QaP QvB
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvD:Qmr.all (zF QdF 9)=true:=by
- apply Qc [3,2]
- refine ⟨?_,?_,(show (List.drop 5 Qmr).all (zF QdF 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvE:QmH.all (zF Qae 9)=true:=by
- apply Qc [3,17,7]
- refine ⟨?_,?_,?_,(show (List.drop 27 QmH).all (zF Qae 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvF:QmJ.all (zF Qae 9)=true:=by
- apply Qc [26,11]
- refine ⟨?_,?_,(show (List.drop 37 QmJ).all (zF Qae 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvG:QcC.all (zF Qae 10)=true:=by
- apply Qc [1,1,1,1,1]
- refine ⟨zJ Qae 7 QmG QvE,?_,?_,?_,zJ Qae 7 QmI QvF,(show (List.drop 5 QcC).all (zF Qae 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvH:zH Qae []:=Qj Qae [] QcC QvG
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvI:QmP.all (zF QaQ 8)=true:=by
- apply Qc [26,19]
- refine ⟨?_,?_,(show (List.drop 45 QmP).all (zF QaQ 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvJ:Qeo.all (zF QaQ 9)=true:=by
- apply Qc [3,1,1]
- refine ⟨?_,?_,zJ QaQ 6 QmO QvI,(show (List.drop 5 Qeo).all (zF QaQ 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvK:Qng.all (zF QL 8)=true:=by
- apply Qc [17,8]
- refine ⟨?_,?_,(show (List.drop 25 Qng).all (zF QL 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvL:Qni.all (zF QL 8)=true:=by
- apply Qc [19,14]
- refine ⟨?_,?_,(show (List.drop 33 Qni).all (zF QL 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvM:Qnk.all (zF QL 8)=true:=by
- apply Qc [18,7]
- refine ⟨?_,?_,(show (List.drop 25 Qnk).all (zF QL 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvN:Qnm.all (zF QL 8)=true:=by
- apply Qc [15,10,17]
- refine ⟨?_,?_,?_,(show (List.drop 42 Qnm).all (zF QL 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvO:Qbe.all (zF QL 9)=true:=by
- apply Qc [1,1,1,1,1]
- refine ⟨zJ QL 6 Qnf QvK,zJ QL 6 Qnh QvL,zJ QL 6 Qnj QvM,?_,zJ QL 6 Qnl QvN,(show (List.drop 5 Qbe).all (zF QL 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvP:zH QL []:=Qj QL [] Qbe QvO
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvQ:Qns.all (zF Qaf 9)=true:=by
- apply Qc [5,5,6,12]
- refine ⟨?_,?_,?_,?_,(show (List.drop 28 Qns).all (zF Qaf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvR:Qnu.all (zF Qaf 9)=true:=by
- apply Qc [25,12]
- refine ⟨?_,?_,(show (List.drop 37 Qnu).all (zF Qaf 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvS:QcD.all (zF Qaf 10)=true:=by
- apply Qc [2,2,1,1]
- refine ⟨?_,?_,zJ Qaf 7 Qnr QvQ,zJ Qaf 7 Qnt QvR,(show (List.drop 6 QcD).all (zF Qaf 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvT:zH Qaf []:=Qj Qaf [] QcD QvS
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvU:QnS.all (zF QdG 10)=true:=by
- apply Qc [4,1]
- refine ⟨?_,?_,(show (List.drop 5 QnS).all (zF QdG 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvV:Qob.all (zF QaR 9)=true:=by
- apply Qc [9,9]
- refine ⟨?_,?_,(show (List.drop 18 Qob).all (zF QaR 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvW:Qep.all (zF QaR 10)=true:=by
- apply Qc [3,1,1]
- refine ⟨?_,zJ QaR 7 Qoa QvV,?_,(show (List.drop 5 Qep).all (zF QaR 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvX:Qod.all (zF Qd 9)=true:=by
- apply Qc [7,13,12,17]
- refine ⟨?_,?_,?_,?_,(show (List.drop 49 Qod).all (zF Qd 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvY:Qof.all (zF Qd 9)=true:=by
- apply Qc [12,11,5,5,12]
- refine ⟨?_,?_,?_,?_,?_,(show (List.drop 45 Qof).all (zF Qd 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QvZ:Qoh.all (zF Qd 9)=true:=by
- apply Qc [17,27]
- refine ⟨?_,?_,(show (List.drop 44 Qoh).all (zF Qd 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwa:Qoj.all (zF Qd 9)=true:=by
- apply Qc [16,28]
- refine ⟨?_,?_,(show (List.drop 44 Qoj).all (zF Qd 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwb:Qom.all (zF Qd 8)=true:=by
- apply Qc [27,6]
- refine ⟨?_,?_,(show (List.drop 33 Qom).all (zF Qd 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwc:Qoo.all (zF Qd 8)=true:=by
- apply Qc [27,7]
- refine ⟨?_,?_,(show (List.drop 34 Qoo).all (zF Qd 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwd:Qoq.all (zF Qd 8)=true:=by
- apply Qc [8,16,16]
- refine ⟨?_,?_,?_,(show (List.drop 40 Qoq).all (zF Qd 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwe:Qos.all (zF Qd 8)=true:=by
- apply Qc [14,12]
- refine ⟨?_,?_,(show (List.drop 26 Qos).all (zF Qd 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwf:Qou.all (zF Qd 8)=true:=by
- apply Qc [8,11,12,8]
- refine ⟨?_,?_,?_,?_,(show (List.drop 39 Qou).all (zF Qd 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwg:Qow.all (zF Qd 8)=true:=by
- apply Qc [23,9]
- refine ⟨?_,?_,(show (List.drop 32 Qow).all (zF Qd 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwh:Qoy.all (zF Qd 8)=true:=by
- apply Qc [7,13,13]
- refine ⟨?_,?_,?_,(show (List.drop 33 Qoy).all (zF Qd 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwi:QoA.all (zF Qd 8)=true:=by
- apply Qc [21,1]
- refine ⟨?_,?_,(show (List.drop 22 QoA).all (zF Qd 8)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwj:Qas.all (zF Qd 9)=true:=by
- apply Qc [5,3,1,2,5,4,1,3,2,1,1,1,1,1,1,7,2,1,1,2,4,2,2,1,4,2,15,1]
- refine ⟨?_,?_,zJ Qd 6 Qol Qwb,?_,?_,?_,zJ Qd 6 Qon Qwc,?_,?_,zJ Qd 6 Qop Qwd,?_,zJ Qd 6 Qor Qwe,zJ Qd 6 Qot Qwf,?_,zJ Qd 6 Qov Qwg,?_,?_,zJ Qd 6 Qox Qwh,?_,?_,?_,?_,?_,zJ Qd 6 Qoz Qwi,?_,?_,?_,?_,(show (List.drop 76 Qas).all (zF Qd 9)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwk:QaS.all (zF Qd 10)=true:=by
- apply Qc [1,1,1,1,1]
- refine ⟨zJ Qd 7 Qoc QvX,zJ Qd 7 Qoe QvY,zJ Qd 7 Qog QvZ,zJ Qd 7 Qoi Qwa,zJ Qd 7 Qok Qwj,(show (List.drop 5 QaS).all (zF Qd 10)=true from by decide +kernel)⟩ <;> decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qwl:zH Qd []:=Qj Qd [] QaS Qwk
-def j_0:=zB ⟨u_D,344,6,4320395264,36038508544,u_3,0,0,[]⟩ a3
-def j_1:=zP 473 j_0
-def j_2:=zB ⟨Qcj,264,3,4303355904,34360786944,15,0,0,[]⟩ a3
-def j_3:=zP 473 j_2
-def j_4:=zB ⟨42540466215,473,9,4320919559,38219546656,Qz,2080,2402,[(u_D,7),(Qcj,4)]⟩ (E j_1 (E j_3 a3))
-def j_5:=zP 477 j_4
-def j_6:=zP 477 j_0
-def j_7:=zB ⟨40812306470,397,7,4304027654,36508278816,QG,0,0,[]⟩ a3
-def j_8:=zP 477 j_7
-def j_9:=zB ⟨u_p,469,8,4311896071,38218506272,Qz,0,0,[]⟩ a3
-def j_a:=zP 477 j_9
-def j_b:=zP 477 j_2
-def j_c:=zB ⟨Qck,213,6,16912387,38151397408,QG,0,0,[]⟩ a3
-def j_d:=zP 477 j_c
-def j_e:=zM 42530242599 465 QtI j_c
-def j_f:=zP 477 j_e
-def j_U:=zB Qf (E j_5 (E j_6 (E j_8 (E j_a (E j_b (E j_d (E j_f a3))))))) j_T
-def j_V:=zP 2015 j_U
-def QoC:=zR j_V
-def j_W:=zB ⟨647651366,397,8,9060358,638591008,u_4,0,0,[]⟩ a3
-def j_X:=zP 909 j_W
-def j_Y:=zB ⟨783999022,909,9,145408006,638591016,Qe,32,32,[(647651366,9)]⟩ (E j_X a3)
-def j_Z:=zM u_9 1355 QtJ j_Y
-def Qwm:=zP 1899 j_Z
-def QoD:=zB ⟨647651366,397,7,9060358,638591008,u_4,0,0,[]⟩ a3
-def Qwn:=zM u_h 1347 Qfi QoD
-def Qwo:=zP 1379 Qwn
-def QbC:=zB ⟨754977645,835,7,150995205,603982440,QG,0,0,[]⟩ a3
-def Qwp:=zM 57797509173 1377 QtK QbC
-def Qwq:=zP 1379 Qwp
-def Qwr:=zM 57797512512 1378 QtL QbC
-def Qws:=zP 1379 Qwr
-def Qwt:=zB ⟨57797512565,1379,9,4580181253,53217331312,Qe,QY,137313,[(u_h,8),(57797509173,8),(57797512512,8)]⟩ (E Qwo (E Qwq (E Qws a3)))
-def Qwu:=zP 1899 Qwt
-def QdH:=zB ⟨u_e,330,5,25428224,605030464,u_3,0,0,[]⟩ a3
-def Qwv:=zM u_y 777 QtM QdH
-def Qww:=zP 843 Qwv
-def Qwx:=zM 749734656 778 (V 26224399509) QdH
-def Qwy:=zP 843 Qwx
-def Qwz:=zP 843 QbC
-def Qeq:=zB ⟨766774125,843,9,161743109,605031016,Qz,QY,137443,[(u_y,6),(749734656,6),(754977645,8)]⟩ (E Qww (E Qwy (E Qwz a3)))
-def QwA:=zM Qcs 873 QtN Qeq
-def QwB:=zP 875 QwA
-def QoE:=zB ⟨49085156205,875,10,4456710405,44628445800,Ql,32,32,[(Qcs,10)]⟩ (E QwB a3)
-def QwC:=zP 1899 QoE
-def QwD:=zM 65446874940 1835 QrA QoE
-def QwE:=zP 1899 QwD
-def QwF:=zM 57811402805 1385 QrB Qeq
-def QwG:=zP 1897 QwF
-def QoF:=zB ⟨66537652285,1897,10,4729339909,61808312376,QE,32,32,[(57811402805,10)]⟩ (E QwG a3)
-def QwH:=zP 1899 QoF
-def QwI:=zM 66537656128 1898 QrC QoF
-def QwJ:=zP 1899 QwI
-def Qer:=zB ⟨956305017,1603,7,419431425,536873592,QG,0,0,[]⟩ a3
-def QwK:=zP 1607 Qer
-def QwL:=zB ⟨956538489,1607,8,419664897,536873592,Qe,32,32,[(956305017,8)]⟩ (E QwK a3)
-def QwM:=zM 971247225 1611 QrD QwL
-def QwN:=zP 1899 QwM
-def QwO:=zB QaI (E Qwm (E Qwu (E QwC (E QwE (E QwH (E QwJ (E QwN a3))))))) QtP
-def QwP:=zP 2031 QwO
-def QoG:=zR QwP
-def QaT:=zB ⟨9701733,323,6,8651013,1050720,u_3,0,0,[]⟩ a3
-def QwQ:=zM 9963942 387 (V 19647721473) QaT
-def QwR:=zP 1447 QwQ
-def QwS:=zM 40812150822 417 QrE QaT
-def QwT:=zP 1447 QwS
-def QoH:=zM 55848209664 1314 QrF QaT
-def QwU:=zP 1447 QoH
-def Qg:=zB ⟨10117158,389,7,9060358,1056800,262143,0,0,[]⟩ a3
-def QwV:=zP 1447 Qg
-def QdI:=zB ⟨u_K,390,6,9060608,1058944,u_3,0,0,[]⟩ a3
-def QwW:=zP 1446 QdI
-def QwX:=zM 40812306432 420 (V 12400591327) QdI
-def QwY:=zP 1446 QwX
-def QwZ:=zP 1446 QoH
-def Qxa:=zB ⟨57996438912,1446,9,4308288768,53688150144,Qe,QY,u_k,[(u_K,7),(40812306432,7),(55848209664,7)]⟩ (E QwW (E QwY (E QwZ a3)))
-def Qxb:=zP 1447 Qxa
-def Qxc:=zB ⟨57996438966,1447,11,4308288774,53688150192,Ql,u_6,562972964,[(9963942,7),(40812150822,7),(55848209664,7),(10117158,8),(57996438912,10)]⟩ (E QwR (E QwT (E QwU (E QwV (E Qxb a3)))))
-def Qxd:=zP 2039 Qxc
-def QoI:=zR Qxd
-def Qxe:=zM 10117158 393 QrG Qg
-def Qxf:=zP 475 Qxe
-def Qes:=zB ⟨587348195,211,7,16912387,570435808,QG,0,0,[]⟩ a3
-def Qxg:=zP 467 Qes
-def Qxh:=zM 637692326 403 QrH Qes
-def Qxi:=zP 467 Qxh
-def QdJ:=zB ⟨834931825,1107,7,298058753,536873072,QG,0,0,[]⟩ a3
-def Qet:=zM u_z 339 QrI QdJ
-def Qxj:=zP 467 Qet
-def Qax:=zB ⟨u_w,257,3,8388612,1048608,15,0,0,[]⟩ a3
-def QoJ:=zM u_i 129 (V 24986570881) Qax
-def Qxk:=zP 467 QoJ
-def QoK:=zB ⟨u_7,467,9,16929031,637544672,Qz,QU,9836641,[(587348195,8),(637692326,8),(u_z,8),(u_i,4)]⟩ (E Qxg (E Qxi (E Qxj (E Qxk a3))))
-def Qxl:=zP 475 QoK
-def Qxm:=zP 219 Qes
-def Qxn:=zB ⟨596523235,219,8,26087427,570435808,Qag,32,32,[(587348195,8)]⟩ (E Qxm a3)
-def Qxo:=zP 475 Qxn
-def Qxp:=zB ⟨13315250,1159,7,13304834,10416,QG,0,0,[]⟩ a3
-def QoL:=zM u_L 346 QrJ Qxp
-def Qxq:=zP 347 QoL
-def QdK:=zB ⟨9853285,331,7,8802565,1050720,u_M,0,0,[]⟩ a3
-def Qxr:=zP 347 QdK
-def Qxs:=zP 347 Qet
-def QZ:=zB ⟨9052194,133,4,9043970,8224,255,0,0,[]⟩ a3
-def QoM:=zM 9584676 265 QrK QZ
-def Qxt:=zP 347 QoM
-def Qeu:=zM 9586944 266 QrL QZ
-def Qxu:=zP 347 Qeu
-def Qxv:=zB ⟨630610277,347,9,25579781,605030496,Qaw,u_6,613554273,[(u_L,8),(9853285,8),(u_z,8),(9584676,5),(9586944,5)]⟩ (E Qxq (E Qxr (E Qxs (E Qxt (E Qxu a3)))))
-def Qxw:=zP 475 Qxv
-def Qxx:=zP 475 QoJ
-def QcE:=zB ⟨u_K,394,6,9060608,1058944,u_3,0,0,[]⟩ a3
-def Qxy:=zP 474 QcE
-def Qxz:=zP 474 QoL
-def QxA:=zP 474 Qeu
-def QxB:=zM 10117120 392 QrM QZ
-def QxC:=zP 474 QxB
-def Qev:=zB ⟨12848241,1091,5,12846081,2160,u_3,0,0,[]⟩ a3
-def QoN:=zM 620910912 338 QrN Qev
-def QxD:=zP 474 QoN
-def QdL:=zB ⟨u_x,474,9,26104064,638593216,Qz,u_6,596789346,[(u_K,7),(u_L,8),(9586944,5),(10117120,5),(620910912,6)]⟩ (E Qxy (E Qxz (E QxA (E QxC (E QxD a3)))))
-def QxE:=zP 475 QdL
-def QxF:=zB ⟨664697319,475,11,26104071,638593248,Ql,u_8,36096583779,[(10117158,8),(u_7,10),(596523235,9),(630610277,10),(u_i,4),(u_x,10)]⟩ (E Qxf (E Qxl (E Qxo (E Qxw (E Qxx (E QxE a3))))))
-def QxG:=zP 2043 QxF
-def QoO:=zR QxG
-def QxH:=zM 10119590 397 (V 37773670408) j_7
-def QoP:=zP 1421 QxH
-def QxI:=zM u_q 1417 QrO j_7
-def QoQ:=zP 1421 QxI
-def QxJ:=zM u_b 264 (V 9222152) j_2
-def QoR:=zP 1421 QxJ
-def QxK:=zM u_a 1157 QrP QdH
-def QoS:=zP 1421 QxK
-def QoT:=zB QW (E QoP (E QoQ (E QoR (E QoS a3)))) QtU
-def QxL:=zP 2045 QoT
-def QoU:=zR QxL
-def QoV:=zM u_a 1158 QrQ j_0
-def QxM:=zP 1238 QoV
-def QoW:=zM Qbq 1172 QrR j_0
-def QxN:=zP 1238 QoW
-def QxO:=zB ⟨754977645,835,6,150995205,603982440,QG,0,0,[]⟩ a3
-def QxP:=zM 855641331 1234 QrS QxO
-def QxQ:=zP 1238 QxP
-def QoX:=zB ⟨855850227,1238,9,285414403,570435824,Qz,QY,u_k,[(u_a,7),(Qbq,7),(855641331,7)]⟩ (E QxM (E QxN (E QxQ a3)))
-def QxR:=zP 1246 QoX
-def QxS:=zB ⟨869219571,1246,10,298783747,570435824,QJ,32,32,[(855850227,10)]⟩ (E QxR a3)
-def QxT:=zP 1502 QxS
-def QxU:=zM 906194358 1430 QrT QoX
-def QxV:=zP 1502 QxU
-def QxW:=zP 461 j_W
-def QoY:=zB ⟨664694823,461,9,26103815,638591008,QR,32,32,[(647651366,9)]⟩ (E QxW a3)
-def QxX:=zM u_N 1366 QrU QoY
-def QxY:=zP 1502 QxX
-def QxZ:=zP 1502 QoW
-def QoZ:=zM 886046772 1304 QrV j_0
-def Qya:=zP 1502 QoZ
-def Qyb:=zM u_e 344 (V 37773404168) j_0
-def Qyc:=zP 1369 Qyb
-def Qyd:=zM u_J 1353 QrW j_7
-def Qye:=zP 1369 Qyd
-def Qyf:=zM u_h 1361 Qfd QoD
-def Qyg:=zP 1369 Qyf
-def Qyh:=zB ⟨u_9,1369,9,298059013,u_P,Qe,QY,137314,[(u_e,7),(u_J,8),(u_h,8)]⟩ (E Qyc (E Qye (E Qyg a3)))
-def Qyi:=zM u_9 1370 QrX Qyh
-def Qyj:=zP 1502 Qyi
-def Qew:=zB ⟨39268122624,280,4,4303355904,34964766720,255,0,0,[]⟩ a3
-def Qyk:=zM 570564642 148 QrY Qew
-def Qyl:=zP 478 Qyk
-def Qym:=zM 613416996 280 (V 9197570) Qew
-def Qyn:=zP 478 Qym
-def QbD:=zB ⟨38664290304,268,4,4303503360,34360786944,255,0,0,[]⟩ a3
-def Qyo:=zM 155686 388 QrZ QbD
-def Qyp:=zP 478 Qyo
-def Qyq:=zM 9052194 140 Qsa QbD
-def Qyr:=zP 462 Qyq
-def Qys:=zM 9699365 328 Qsb QbD
-def Qyt:=zP 462 Qys
-def Qyu:=zB ⟨10385895,462,8,9326855,1059040,QR,2080,2275,[(9052194,5),(9699365,5)]⟩ (E Qyr (E Qyt a3))
-def Qyv:=zP 478 Qyu
-def Qyw:=zB ⟨664537575,474,8,25952519,638585056,Qz,0,0,[]⟩ a3
-def Qyx:=zP 478 Qyw
-def Qyy:=zB ⟨664694784,460,6,26103808,638590976,QG,0,0,[]⟩ a3
-def Qyz:=zM u_z 342 Qsc Qyy
-def QyA:=zP 478 Qyz
-def Qex:=zB ⟨664697319,478,10,26104071,638593248,Ql,u_8,38143416677,[(570564642,5),(613416996,5),(155686,5),(10385895,9),(664537575,9),(u_z,7)]⟩ (E Qyl (E Qyn (E Qyp (E Qyv (E Qyx (E QyA a3))))))
-def QyB:=zP 1502 Qex
-def QyC:=zP 1486 QoV
-def QyD:=zM u_J 1354 Qsd j_7
-def QyE:=zP 1486 QyD
-def Qpa:=zM u_q 1418 Qse j_7
-def QyF:=zP 1486 Qpa
-def QyG:=zB ⟨13847808,1292,5,12797184,1050624,16383,0,0,[]⟩ a3
-def QyH:=zM 9850917 332 Qsf QyG
-def QyI:=zP 1486 QyH
-def Qpb:=zB ⟨159783,452,5,151559,8224,4095,0,0,[]⟩ a3
-def QyJ:=zP 1486 Qpb
-def QyK:=zM 10223655 456 Qsg Qpb
-def QyL:=zP 1486 QyK
-def QyM:=zM u_k 134 Qsh Qew
-def QyN:=zP 1486 QyM
-def QyO:=zB ⟨14646775,1486,10,13587719,1059056,Qbl,u_5,2581888903331,[(u_a,7),(u_J,8),(u_q,8),(9850917,6),(159783,6),(10223655,6),(u_k,5)]⟩ (E QyC (E QyE (E QyF (E QyI (E QyJ (E QyL (E QyN a3)))))))
-def QyP:=zP 1502 QyO
-def QyQ:=zB ⟨937393655,1502,12,298800391,638593264,Qfe,u_l,147440415418529,[(869219571,11),(906194358,10),(u_N,10),(Qbq,7),(886046772,7),(u_9,10),(664697319,11),(14646775,11)]⟩ (E QxT (E QxV (E QxY (E QxZ (E Qya (E Qyj (E QyB (E QyP a3))))))))
-def QyR:=zP 2046 QyQ
-def Qpc:=zR QyR
-abbrev QH:List Nat:=[63,4032,258048,16515072,Qct,Qcu,Qdj,Qdk,Qcv,Qdl,Qcw]
-def QyS:=zP 399 j_W
-def Qay:=zB ⟨647653798,399,9,9060614,638593184,Qag,32,32,[(647651366,9)]⟩ (E QyS a3)
-def Qpd:=zM u_o 401 Qsi j_0
-def QyT:=zP 1425 Qpd
-def Qpe:=zM u_f 272 Qsj j_2
-def QyU:=zP 1425 Qpe
-def QaU:=zB ⟨u_s,1425,8,402654470,100663960,u_4,2080,2337,[(u_o,7),(u_f,4)]⟩ (E QyT (E QyU a3))
-def QyV:=zP 1429 QaU
-def Qey:=zB ⟨503441310,1429,9,402769158,100672152,Qe,32,32,[(u_s,9)]⟩ (E QyV a3)
-def QdM:=zB ⟨u_O,1421,9,13321478,1058992,QR,QU,9328737,[(10119590,8),(u_q,8),(u_b,4),(u_a,6)]⟩ (E QoP (E QoQ (E QoR (E QoS a3))))
-def QyW:=zP 1453 QdM
-def QyX:=zB ⟨57996438966,1453,10,4308288774,53688150192,Ql,32,32,[(u_O,10)]⟩ (E QyW a3)
-def Qan:=zB ⟨u_v,417,7,4563402758,19428016144,u_3,0,0,[]⟩ a3
-def QyY:=zB ⟨228855,1478,8,218375,10480,Qaw,0,0,[]⟩ a3
-def QyZ:=zM 788721711 980 Qsk QyY
-def Qza:=zP 982 QyZ
-def Qzb:=zB ⟨721599211,726,8,151162883,570436328,Qe,0,0,[]⟩ a3
-def Qzc:=zP 982 Qzb
-def Qzd:=zB ⟨647653760,398,7,9060608,638593152,QG,0,0,[]⟩ a3
-def Qze:=zM 855641331 1219 Qsl Qzd
-def Qzf:=zP 1227 Qze
-def Qzg:=zB ⟨869010675,1227,8,298583043,570427632,Qe,32,32,[(855641331,8)]⟩ (E Qzf a3)
-def Qzh:=zM 755161965 854 Qsm Qzg
-def Qzi:=zP 982 Qzh
-def Qzj:=zB ⟨771943342,918,8,134398214,637545128,Qe,0,0,[]⟩ a3
-def Qzk:=zP 982 Qzj
-def Qpf:=zM u_i 132 Qsn j_2
-def Qzl:=zP 982 Qpf
-def Qzm:=zB ⟨788724719,982,10,151179527,637545192,QE,u_6,646322273,[(788721711,9),(721599211,9),(755161965,9),(771943342,9),(u_i,4)]⟩ (E Qza (E Qzc (E Qzi (E Qzk (E Qzl a3)))))
-def Qzn:=zP 857 j_0
-def Qzo:=zM 47994372096 792 (V 32772306069) j_0
-def Qzp:=zP 857 Qzo
-def Qez:=zB ⟨39738146853,329,5,4303618053,35434528800,u_3,0,0,[]⟩ a3
-def Qzq:=zP 857 Qez
-def Qzr:=zB ⟨49073356845,849,6,4445962245,44627394600,QG,0,0,[]⟩ a3
-def Qzs:=zP 857 Qzr
-def Qpg:=zB ⟨Qcs,857,9,4456710149,44628443176,Qz,QU,9058466,[(u_D,7),(47994372096,7),(39738146853,6),(49073356845,7)]⟩ (E Qzn (E Qzp (E Qzq (E Qzs a3))))
-def Qzt:=zP 985 Qpg
-def QdN:=zB ⟨51266715695,985,10,4457234439,46809481256,QE,32,32,[(Qcs,10)]⟩ (E Qzt a3)
-def Qzu:=zP 1363 Qet
-def Qzv:=zM Qbo 1107 (V 24986043792) QdJ
-def Qzw:=zP 1363 Qzv
-def Qzx:=zM Qbp 1299 Qso QdJ
-def Qzy:=zP 1363 Qzx
-def Qph:=zM 203889 1091 (V 24987108492) Qev
-def Qzz:=zP 1363 Qph
-def QzA:=zP 1363 QoN
-def QzB:=zM 872628276 1297 Qsp Qev
-def QzC:=zP 1363 QzB
-def QzD:=zB ⟨u_N,1363,9,285431045,603981936,QR,u_8,38177478753,[(u_z,8),(Qbo,8),(Qbp,8),(203889,6),(620910912,6),(872628276,6)]⟩ (E Qzu (E Qzw (E Qzy (E Qzz (E QzA (E QzC a3))))))
-def QzE:=zP 1875 QzD
-def QzF:=zB ⟨1023663997,1875,10,419681541,603982456,QJ,32,32,[(u_N,10)]⟩ (E QzE a3)
-def Qpi:=zM 654313959 466 Qsq Qer
-def QzG:=zP 474 Qpi
-def QzH:=zM u_w 264 (V 9197570) j_2
-def QzI:=zP 474 QzH
-def QzJ:=zB ⟨687868521,579,4,150994945,536873576,262143,0,0,[]⟩ a3
-def QzK:=zM 587204835 210 Qsr QzJ
-def QzL:=zP 474 QzK
-def Qpj:=zB ⟨664537575,474,9,25952519,638585056,Qz,QY,149857,[(654313959,8),(u_w,4),(587204835,5)]⟩ (E QzG (E QzI (E QzL a3)))
-def QzM:=zM u_x 2394 Qss Qpj
-def QzN:=zP 3418 QzM
-def QzO:=zB ⟨937393600,3418,10,298800384,638593216,QJ,32,32,[(u_x,10)]⟩ (E QzN a3)
-def QzP:=zM u_h 1347 Qfi j_W
-def QzQ:=zP 1859 QzP
-def QzR:=zB ⟨1023414141,1859,9,419431685,603982456,Qag,32,32,[(u_h,9)]⟩ (E QzQ a3)
-def QzS:=zP 1881 Qpg
-def QzT:=zB ⟨66537652285,1881,10,4729339909,61808312376,QE,32,32,[(Qcs,10)]⟩ (E QzS a3)
-def QzU:=zP 1933 QoT
-def Qpk:=zB ⟨16510910,1933,10,15451398,1059512,QJ,32,31,[(u_O,11)]⟩ (E QzU a3)
-abbrev QzV:List (QN (Qk 6) QH):=[Qa 2611350235558 9060614 h9 QH (V 31833085606) Qay,Qa 2405181829155 2336462344195 h9 QH (V 425962095616983948) Qg,Qa 2611350077478 2473910075398 h9 QH (V 0x5e95254e60814693a6365) Qg,Qa 2680069978560 206167757056 h9 QH (V 0x2691cb2972110e605111408e6e564b71368d3e434641238c) Qey,Qa 3161108179886 824644911366 h9 QH (V 0x2e98e91e57e52a788910340f595226826) QyX,Qa 2611340118438 2199023255814 h9 QH (V 0x7296656a688b7c7808105) Qan,Qa 2611340271654 2336462356486 h9 QH (V 25389327589) Qg,Qa 3230604131264 481187516672 h9 QH (V 101628342486319270) Qzm,Qa 3230616256559 275040174087 h9 QH (V 642183340035295270) QdN,Qa 3779571224055 1236950582535 h9 QH (V 0x7692e41664655e86641c60483464ca6a6200380504) Qay,Qa 3779571449335 137439171847 h9 QH (V 0x8e97e48687a682574b6466ca6086870400c40025d14cc55048e50d) QdN,Qa 3780493970935 3779856434439 h9 QH (V 0x4693e54243263a814b0c710600808a2dd25929819a21c6c1) QzF,Qa 4260607815614 2061584549126 h9 QH (V 0x3694673a532842664b74968760a7081c52c32011842824e75cf5294a65a5) QzO,Qa 3573426425088 2473913746688 h9 QH (V 0x5e95284e614b08a048469396368) Qg,Qa 3780493970880 481321551104 h9 QH (V 0x7696a86e572462614b08a0c71060082e92242592a61a8) QzR,Qa 4055438983227 687614197763 h9 QH (V 0x7692e81644675e56641c40403434c06a921c09839b524) Qay,Qa 4055438983227 1237370011651 h9 QH (V 0x7692e71644685e56641c30403444c06a921b09839c524) Qay,Qa 4055439224891 137858617347 h9 QH (V 0x8e98678a87a48250816995d154f59048c50d) QzT,Qa 4192911494976 344016815360 h9 QH (V 0x7692e71684645e66671c904a3464c86a921b09c398529) Qay,Qa 4260624064574 1374404984838 h9 QH (V 209741128267366950) Qpk]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QzW:N a9 (B 2047) 14 (B 2047):=QQ 2047 6 QH (QD QH) QzV (by decide +kernel) (by decide +kernel)
-def QzX:=zP 1434 QoZ
-def QzY:=zP 1434 Qpa
-def QzZ:=zM 905973174 1426 Qst QbC
-def QAa:=zP 1434 QzZ
-def QAb:=zB ⟨u_Q,1434,9,281543942,638585008,Qz,QY,137314,[(886046772,7),(u_q,8),(905973174,8)]⟩ (E QzX (E QzY (E QAa a3)))
-def QAc:=zM u_E 467 Qsu QAb
-def QAd:=zP 475 QAc
-def Qpl:=zM u_v 401 Qsv j_0
-def QAe:=zP 473 Qpl
-def Qaz:=zB ⟨Qbn,408,6,4568121344,19429064704,u_3,0,0,[]⟩ a3
-def QAf:=zP 473 Qaz
-def QAg:=zM 22554083349 329 (V 38152717782) Qez
-def QAh:=zP 473 QAg
-def Qpm:=zB ⟨Qcl,473,9,4585160711,20502806544,Qe,QY,145570,[(u_v,7),(Qbn,7),(22554083349,6)]⟩ (E QAe (E QAf (E QAh a3)))
-def QAi:=zP 475 Qpm
-def QAj:=zM Qdi 274 Qsw QbD
-def QAk:=zP 410 QAj
-def QAl:=zB ⟨21815623680,280,4,4567597056,17248026624,511,0,0,[]⟩ a3
-def QAm:=zP 410 QAl
-def QaA:=zB ⟨23997187456,410,8,4568122624,19429064832,u_4,2080,2275,[(Qdi,5),(21815623680,5)]⟩ (E QAk (E QAm a3))
-def QAn:=zP 475 QaA
-def QAo:=zM u_F 331 Qsx j_7
-def QAp:=zP 475 QAo
-def QAq:=zM QcY 211 Qsy QbC
-def QAr:=zP 475 QAq
-def QAs:=zB QaJ (E QAd (E QAi (E QAn (E QAp (E QAr a3))))) QtW
-def QAt:=zP 3039 QAs
-def Qpn:=zR QAt
-def QAu:=zM Qbr 323 Qsz Qg
-def QAv:=zP 835 QAu
-def QAw:=zM u_A 771 QsA QdI
-def QAx:=zP 835 QAw
-def QAy:=zM u_c 257 (V 25171173700) Qax
-def QAz:=zP 835 QAy
-def QAA:=zM u_G 67 QsB QZ
-def QAB:=zP 835 QAA
-def QAC:=zM 352322880 322 QsC QZ
-def QAD:=zP 835 QAC
-def QAE:=zM 469763840 770 QsD QZ
-def QAF:=zP 835 QAE
-def QbE:=zB ⟨486541149,835,9,419431685,67109464,QG,u_8,39268276385,[(Qbr,8),(u_A,7),(u_c,4),(u_G,5),(352322880,5),(469763840,5)]⟩ (E QAv (E QAx (E QAz (E QAB (E QAD (E QAF a3))))))
-def QAG:=zP 3055 QbE
-def Qpo:=zR QAG
-def QAH:=zM 5506389 323 QsE Qg
-def QAI:=zP 455 QAH
-def QAJ:=zM 5768598 387 QsF Qg
-def QAK:=zP 455 QAJ
-def QAL:=zM 5857302 389 (V 25066488912) Qg
-def QAM:=zP 455 QAL
-def Qpp:=zB ⟨5059795,199,7,5051395,8400,u_M,0,0,[]⟩ a3
-def QAN:=zP 455 Qpp
-def QAO:=zM 6124992 454 QsG Qpp
-def QAP:=zP 455 QAO
-def Qpq:=zB ⟨6125015,455,10,u_j,1056976,QbW,u_6,579479714,[(5506389,8),(5768598,8),(5857302,8),(5059795,8),(6124992,8)]⟩ (E QAI (E QAK (E QAM (E QAN (E QAP a3)))))
-def QAQ:=zP 3063 Qpq
-def Qpr:=zR QAQ
-def QAR:=zM 374956054 409 QsH QbE
-def QAS:=zP 3067 QAR
-def Qps:=zR QAS
-def QAT:=zM u_R 209 QsI QaT
-def QAU:=zP 473 QAT
-def QAV:=zM 5768598 393 QsJ Qg
-def QAW:=zP 473 QAV
-def QAX:=zM Qbr 337 QsK Qg
-def QAY:=zP 473 QAX
-def Qpt:=zB ⟨391906775,473,10,290194695,101712080,QR,QY,141475,[(u_R,7),(5768598,8),(Qbr,8)]⟩ (E QAU (E QAW (E QAY a3)))
-def QAZ:=zP 3069 Qpt
-def Qpu:=zR QAZ
-def QO:=zB ⟨79059,198,7,70659,8400,u_3,0,0,[]⟩ a3
-def QBa:=zM u_R 210 (V 17653142296) QO
-def QBb:=zP 2262 QBa
-def Qpv:=zM 1105 66 QsL j_2
-def QBc:=zP 710 Qpv
-def QeA:=zM 1170 130 QsM j_2
-def QBd:=zP 710 QeA
-def Qpw:=zM 73746 132 QsN j_2
-def QBe:=zP 710 Qpw
-def QBf:=zB ⟨112347,710,8,103427,8920,u_4,QY,149796,[(1105,4),(1170,4),(73746,4)]⟩ (E QBc (E QBd (E QBe a3)))
-def QBg:=zM 212211 2246 (V 3307516881) QBf
-def QBh:=zP 2262 QBg
-def Qpx:=zM u_a 2182 QsO Qaz
-def QBi:=zP 2262 Qpx
-def Qpy:=zM Qbq 2196 QsP Qaz
-def QBj:=zP 2262 Qpy
-def QBk:=zP 2262 Qpv
-def QBl:=zP 2262 QeA
-def QBm:=zP 2262 Qpw
-def QBn:=zM u_T 144 QsQ j_2
-def QBo:=zP 2262 QBn
-def QBp:=zB ⟨855850227,2262,10,285414403,570435824,Qz,u_l,169778556581986,[(u_R,8),(212211,9),(u_a,7),(Qbq,7),(1105,4),(1170,4),(73746,4),(u_T,4)]⟩ (E QBb (E QBh (E QBi (E QBj (E QBk (E QBl (E QBm (E QBo a3))))))))
-def QBq:=zP 3070 QBp
-def Qpz:=zR QBq
-def QA:=zB ⟨218104653,835,6,150995205,67109448,u_3,0,0,[]⟩ a3
-def QpA:=zM 22900899861 1377 QsR QA
-def QBr:=zP 1379 QpA
-def QpB:=zM u_I 1378 QsS QA
-def QBs:=zP 1379 QpB
-def Qh:=zB ⟨u_i,133,3,131074,8224,15,0,0,[]⟩ a3
-def QpC:=zM 83886400 322 QsT Qh
-def QBt:=zP 1379 QpC
-def QeB:=zM u_c 1281 QsU Qh
-def QBu:=zP 1379 QeB
-def QbF:=zB ⟨Qcr,1379,8,4580181253,18320719952,QG,QU,9586785,[(22900899861,7),(u_I,7),(83886400,4),(u_c,4)]⟩ (E QBr (E QBs (E QBt (E QBu a3))))
-def QBv:=zM Qbs 467 QsV QbF
-def QBw:=zP 2515 QBv
-def QpD:=zB ⟨922750455,2515,9,285213959,637536496,Qag,32,32,[(Qbs,9)]⟩ (E QBw a3)
-def QBx:=zP 2523 QpD
-def QBy:=zP 1859 QA
-def QeC:=zM u_A 1795 QsW QA
-def QBz:=zP 1859 QeC
-def QBA:=zP 1859 QpC
-def QBB:=zM u_V 769 QsX Qh
-def QBC:=zP 1859 QBB
-def QpE:=zM u_f 770 QsY Qh
-def QBD:=zP 1859 QpE
-def QBE:=zP 1859 QeB
-def QeD:=zB ⟨486541149,1859,8,419431685,67109464,QG,u_8,39268272225,[(218104653,7),(u_A,7),(83886400,4),(u_V,4),(u_f,4),(u_c,4)]⟩ (E QBy (E QBz (E QBA (E QBC (E QBD (E QBE a3))))))
-def QBF:=zM Qbs 1490 QsZ QeD
-def QBG:=zP 1522 QBF
-def QpF:=zB ⟨u_E,1522,9,4580181255,20501758160,Qz,32,32,[(Qbs,9)]⟩ (E QBG a3)
-def QBH:=zM u_Q 2459 Qta QpF
-def QBI:=zP 2523 QBH
-def QpG:=zM 3728270 903 Qtb QbF
-def QBJ:=zP 1927 QpG
-def QBK:=zM 7341852 1795 Qfs QA
-def QBL:=zP 1927 QBK
-def QF:=zB ⟨9052194,141,4,9043970,8224,255,0,0,[]⟩ a3
-def QBM:=zM 5768576 1410 Qft QF
-def QBN:=zP 1478 QBM
-def QBO:=zM 5857280 1412 Qfu QF
-def QBP:=zP 1478 QBO
-def QBQ:=zM 1311040 322 Qfv Qh
-def QBR:=zP 1478 QBQ
-def QpH:=zB ⟨6124992,1478,7,5068032,1056960,u_M,QY,145570,[(5768576,5),(5857280,5),(1311040,4)]⟩ (E QBN (E QBP (E QBR a3)))
-def QBS:=zM 7989120 1926 (V 19681284879) QpH
-def QBT:=zP 1927 QBS
-def QBU:=zM 5242900 1281 Qfw Qh
-def QBV:=zP 1927 QBU
-def QpI:=zB ⟨7989150,1927,9,6931718,1057432,QR,QU,9836704,[(3728270,9),(7341852,7),(7989120,8),(5242900,4)]⟩ (E QBJ (E QBL (E QBT (E QBV a3))))
-def QBW:=zM 391906775 475 Qfx QpI
-def QBX:=zP 2523 QBW
-def QeE:=zB ⟨419432025,1603,5,419431425,600,u_3,0,0,[]⟩ a3
-def QBY:=zM 6817434 1667 Qfy QeE
-def QBZ:=zP 1671 QBY
-def QpJ:=zB ⟨6923930,1671,7,6915074,8856,QG,32,33,[(6817434,6)]⟩ (E QBZ a3)
-def QCa:=zM 903089472 2394 Qfz QpJ
-def QCb:=zP 2395 QCa
-def QCc:=zM 1105 67 QfA Qh
-def QCd:=zP 2395 QCc
-def QpK:=zM 5242900 265 QfB Qh
-def QCe:=zP 2395 QpK
-def QpL:=zM u_c 273 QfC Qh
-def QCf:=zP 2395 QpL
-def QpM:=zM 4457553 75 QfD QF
-def QCg:=zP 2395 QpM
-def QpN:=zM 5244180 267 QfE QF
-def QCh:=zP 2395 QpN
-def QpO:=zM u_G 83 QfF QF
-def QCi:=zP 2395 QpO
-def QpP:=zM 335545620 275 QfG QF
-def QCj:=zP 2395 QpP
-def QCk:=zB QdA (E QCb (E QCd (E QCe (E QCf (E QCg (E QCh (E QCi (E QCj a3)))))))) QtX
-def QCl:=zP 2523 QCk
-def QCm:=zM u_R 211 QfI QA
-def QCn:=zP 2523 QCm
-def QCo:=zM u_S 403 QfJ QA
-def QCp:=zP 2523 QCo
-def QCq:=zM 374865942 409 QfK QA
-def QCr:=zP 2523 QCq
-def QCs:=zM 323749075 219 QfL QpH
-def QCt:=zP 2523 QCs
-def QCu:=zM 391906752 474 QfM QpJ
-def QCv:=zP 2523 QCu
-def QCw:=zM 1170 131 (V 5440316231) Qh
-def QCx:=zP 2523 QCw
-def QCy:=zP 2523 QpK
-def QCz:=zM u_T 145 (V 5440389977) Qh
-def QCA:=zP 2523 QCz
-def QCB:=zP 2523 QpL
-def QaB:=zB ⟨143395,197,4,135171,8224,255,0,0,[]⟩ a3
-def QCC:=zM 1365 323 QfN QaB
-def QCD:=zP 2523 QCC
-def QpQ:=zB ⟨6544687104,408,4,4295491584,2249195520,255,0,0,[]⟩ a3
-def QCE:=zM 3185 2115 QfO QpQ
-def QCF:=zP 2523 QCE
-def QCG:=zP 2523 QpM
-def QCH:=zM 4719762 139 QfP QF
-def QCI:=zP 2523 QCH
-def QCJ:=zP 2523 QpN
-def QCK:=zP 2523 QpO
-def QCL:=zM 306708498 153 QfQ QF
-def QCM:=zP 2523 QCL
-def QCN:=zP 2523 QpP
-def QCO:=zB Qi (E QBx (E QBI (E QBX (E QCl (E QCn (E QCp (E QCr (E QCt (E QCv (E QCx (E QCy (E QCA (E QCB (E QCD (E QCF (E QCG (E QCI (E QCJ (E QCK (E QCM (E QCN a3))))))))))))))))))))) Qug
-def QCP:=zP 3071 QCO
-def QpR:=zR QCP
-def QpS:=zB ⟨212211,1222,7,201731,10480,u_4,0,0,[]⟩ a3
-def QCQ:=zM 15267323918 405 Qgf QpS
-def QCR:=zP 2461 QCQ
-def QCS:=zM u_m 397 Qgg j_7
-def QCT:=zP 2461 QCS
-def QCU:=zB ⟨56720834560,2332,7,4576198656,52144635904,QG,0,0,[]⟩ a3
-def QCV:=zM 47994552320 2332 Qgh QCU
-def QCW:=zP 2461 QCV
-def QCX:=zB ⟨704817834,662,7,134381570,570436264,u_M,0,0,[]⟩ a3
-def QCY:=zM 50163875886 2449 Qgi QCX
-def QCZ:=zP 2461 QCY
-def QDa:=zP 2457 Qpl
-def QDb:=zP 2457 Qaz
-def QDc:=zM Qdh 2328 (V 33879872727) Qaz
-def QDd:=zP 2457 QDc
-def QDe:=zM 23628087318 393 Qgj Qez
-def QDf:=zP 2457 QDe
-def QDg:=zB ⟨58902183990,2457,9,4576509958,54325674032,Qe,QU,9316514,[(u_v,7),(Qbn,7),(Qdh,7),(23628087318,6)]⟩ (E QDa (E QDb (E QDd (E QDf a3))))
-def QpT:=zM 50175934510 2457 Qgk QDg
-def QDh:=zP 2461 QpT
-def QDi:=zM Qcn 264 (V 9311701) j_2
-def QDj:=zP 2461 QDi
-def QDk:=zM QcZ 272 (V 38140753178) j_2
-def QDl:=zP 2461 QDk
-def QDm:=zM 15270993920 412 Qgl QaA
-def QDn:=zP 2461 QDm
-def QDo:=zB ⟨973082298,1667,6,402654210,570428088,u_M,0,0,[]⟩ a3
-def QDp:=zM 45801971754 2197 Qgm QDo
-def QDq:=zP 2461 QDp
-def QDr:=zB Qad (E QCR (E QCT (E QCW (E QCZ (E QDh (E QDj (E QDl (E QDn (E QDq a3))))))))) Quk
-def QDs:=zP 3551 QDr
-def QpU:=zR QDs
-def QDt:=zP 1347 QaT
-def QDu:=zM 13634868 1283 Qgr QaT
-def QDv:=zP 1347 QDu
-def QDw:=zP 1347 Qax
-def QDx:=zM u_b 258 (V 1355912) Qax
-def QDy:=zP 1347 QDx
-def QDz:=zB ⟨u_J,1347,8,12846341,1050736,QG,QU,9586785,[(9701733,7),(13634868,7),(u_w,4),(u_b,4)]⟩ (E QDt (E QDv (E QDw (E QDy a3))))
-def QDA:=zM u_U 397 Qgs QDz
-def QDB:=zP 2445 QDA
-def QpV:=zB ⟨613416996,273,4,8388612,605028384,255,0,0,[]⟩ a3
-def QDC:=zP 339 QpV
-def QDD:=zM 613419264 274 (V 1355912) QpV
-def QDE:=zP 339 QDD
-def QpW:=zB ⟨630458725,339,8,25428229,605030496,u_4,2080,2275,[(613416996,5),(613419264,5)]⟩ (E QDC (E QDE a3))
-def QDF:=zM 771940398 2437 Qgt QpW
-def QDG:=zP 2445 QDF
-def QDH:=zM 783810606 2441 Qgu QpW
-def QDI:=zP 2445 QDH
-def QDJ:=zM 783998976 2444 Qgv QdJ
-def QDK:=zP 2445 QDJ
-def QDL:=zM u_r 129 Qgw Qax
-def QDM:=zP 2445 QDL
-def QDN:=zM u_V 257 (V 25154396483) Qax
-def QDO:=zP 2445 QDN
-def QDP:=zB QaL (E QDB (E QDG (E QDI (E QDK (E QDM (E QDO a3)))))) Qum
-def QDQ:=zP 3567 QDP
-def QpX:=zR QDQ
-def QDR:=zM u_U 405 Qgz QbE
-def QDS:=zP 3575 QDR
-def QpY:=zR QDS
-def QDT:=zM u_U 409 QgA QbE
-def QDU:=zP 3579 QDT
-def QpZ:=zR QDU
-def QDV:=zP 1437 QaU
-def Qqa:=zM 238609280 412 QgB QaA
-def QDW:=zP 1437 Qqa
-def QDX:=zB ⟨23997186070,409,7,4568121350,19429064720,u_4,0,0,[]⟩ a3
-def QDY:=zM u_W 409 QgC QDX
-def QDZ:=zP 1437 QDY
-def QEa:=zM 234939278 405 QgD QpS
-def QEb:=zP 1437 QEa
-def QEc:=zM 3728270 397 QgE j_7
-def QEd:=zP 1437 QEc
-def QEe:=zM 7989150 1421 QgF QdM
-def QEf:=zP 1437 QEe
-def QEg:=zM 3146496 264 (V 37740381653) j_2
-def QEh:=zP 1437 QEg
-def QEi:=zP 1437 Qpe
-def QEj:=zB QaM (E QDV (E QDW (E QDZ (E QEb (E QEd (E QEf (E QEh (E QEi a3)))))))) Quo
-def QEk:=zP 3581 QEj
-def Qqb:=zR QEk
-def QeF:=zB ⟨79059,198,6,70659,8400,u_3,0,0,[]⟩ a3
-def QEl:=zM u_n 404 QgI QeF
-def QEm:=zP 1438 QEl
-def Qqc:=zM u_d 1158 QgJ j_0
-def QEn:=zP 1438 Qqc
-def Qqd:=zM u_g 1170 QgK j_0
-def QEo:=zP 1438 Qqd
-def QEp:=zM 3145740 264 (V 37639693781) j_2
-def QEq:=zP 1438 QEp
-def QEr:=zM u_r 144 QgL j_2
-def QEs:=zP 1438 QEr
-def QEt:=zM u_V 272 QgM j_2
-def QEu:=zP 1438 QEt
-def QEv:=zP 914 QeA
-def QEw:=zM u_c 272 QgN j_2
-def QEx:=zP 914 QEw
-def QEy:=zB ⟨u_s,914,8,402654470,100663960,u_4,2080,2340,[(1170,4),(u_c,4)]⟩ (E QEv (E QEx a3))
-def QEz:=zM u_W 410 QgO QEy
-def QEA:=zP 1438 QEz
-def QEB:=zM u_S 402 QgP QeF
-def QEC:=zP 410 QEB
-def QED:=zM 374865942 408 QgQ QeF
-def QEE:=zP 410 QED
-def QEF:=zM 4719762 138 QgR QbD
-def QEG:=zP 410 QEF
-def QEH:=zM 5244180 266 QgS QbD
-def QEI:=zP 410 QEH
-def QEJ:=zB ⟨374867350,410,8,273155334,101712016,QG,QU,9320545,[(u_S,7),(374865942,7),(4719762,5),(5244180,5)]⟩ (E QEC (E QEE (E QEG (E QEI a3))))
-def QEK:=zM u_U 412 QgT QEJ
-def QEL:=zP 1438 QEK
-def QEM:=zM 7866270 1418 QgU j_7
-def QEN:=zP 1438 QEM
-def QEO:=zB QaN (E QEm (E QEn (E QEo (E QEq (E QEs (E QEu (E QEA (E QEL (E QEN a3))))))))) Quq
-def QEP:=zP 3486 QEO
-def QEQ:=zB ⟨1056698302,3486,12,418104582,638593720,QaO,32,32,[(511305630,12)]⟩ (E QEP a3)
-def QER:=zP 3582 QEQ
-def Qqe:=zR QER
-abbrev QT:List Nat:=[63,4032,258048,16515072,Qct,Qcu,Qdj,Qdk,Qcv,Qcw,u_5]
-def QES:=zP 1485 QdM
-def Qqf:=zB ⟨14646775,1485,10,13587719,1059056,Qbl,32,32,[(u_O,10)]⟩ (E QES a3)
-def QET:=zP 3483 QpT
-def QEU:=zB ⟨67628437438,3483,11,4712826118,62915611320,QaO,32,33,[(50175934510,10)]⟩ (E QET a3)
-def QEV:=zP 1355 QdK
-def QEW:=zM 13847860 1291 QgY QdK
-def QEX:=zP 1355 QEW
-def QEY:=zP 1355 QoM
-def QEZ:=zP 1355 Qeu
-def QFa:=zP 1355 Qph
-def QFb:=zB ⟨14114165,1355,9,13063429,1050736,QbW,u_6,596789345,[(9853285,8),(13847860,8),(9584676,5),(9586944,5),(203889,6)]⟩ (E QEV (E QEX (E QEY (E QEZ (E QFa a3)))))
-def QFc:=zM 486659933 1363 QgZ QFb
-def QFd:=zP 3411 QFc
-def QFe:=zB ⟨1023663997,3411,10,419681541,603982456,QJ,32,32,[(486659933,10)]⟩ (E QFd a3)
-def QFf:=zP 1498 QdL
-def QFg:=zB ⟨937393600,1498,10,298800384,638593216,QJ,32,32,[(u_x,10)]⟩ (E QFf a3)
-abbrev QFh:List (QN (Qk 6) QT):=[Qa 962076402574 2670854 h9 QT (V 0x7672c914344f5d56656a6) Qay,Qa 755914289163 687194804227 h9 QT (V 0x5e75244e514308044f38c) Qg,Qa 962076344334 824636342278 h9 QT (V 0x5e75254e61430814553a6365) Qg,Qa 1030796145600 206161367296 h9 QT (V 0x2671e729520f0e604f11408e6e566771368d3e434641238c) Qey,Qa 962307612672 412451127296 h9 QT (V 0x12706502629b1d919a40f30e) QO,Qa 962072675214 549755814150 h9 QT (V 0x7276656a68897c7808103) Qan,Qa 962072731662 687194816518 h9 QT (V 425399283103315023) Qg,Qa 2130303780831 1236950582535 h9 QT (V 0x7672e41664655e86491c60483464ca683200380504) Qay,Qa 2130303907807 137439073543 h9 QT (V 0x8e77e48687a68257496466ca6086871430400c40025cf4cc55048e50d) QdN,Qa 2130312032287 1374396731399 h9 QT (V 0x2e71e51a42a822614344f5d5) Qqf,Qa 4261664001982 275295765766 h9 QT (V 605609457946888230) QEU,Qa 3024406708224 2474045865984 h9 QT (V 0x12706602929b1da19d415354317) QO,Qa 1924152690432 824640013568 h9 QT (V 0x5e75284e614908a048455396368) Qg,Qa 4192911495037 4192307512581 h9 QT (V 281271103877432230) QFe,Qa 4260607815614 2061584549126 h9 QT (V 0x4673693a532842674964b68760a7082c31c52011842825cf4e75294a65a5) QFg,Qa 4260624064574 1374404984838 h9 QT (V 0x2e72691e52a822614344f5d5) Qpk]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QFi:N a9 (B 3583) 14 (B 3583):=QQ 3583 6 QT (QD QT) QFh (by decide +kernel) (by decide +kernel)
-def QFj:=zM Qbm 80 Qha Qax
-def QFk:=zP 217 QFj
-def QFl:=zM u_H 136 Qhb Qax
-def QFm:=zP 217 QFl
-def QeG:=zB ⟨7635468295,217,8,4312530951,3322937344,QG,2080,2340,[(Qbm,4),(u_H,4)]⟩ (E QFk (E QFm a3))
-def QFn:=zP 729 QeG
-def QFo:=zM Qda 664 Qhc Qan
-def QFp:=zP 729 QFo
-def QFq:=zM 13962051597 585 Qhd QaT
-def QFr:=zP 729 QFq
-def QFs:=zM Qbt 593 Qhe QaT
-def QFt:=zP 729 QFs
-def QFu:=zB ⟨Qdm,729,10,4448845831,11912871944,Qe,QU,9320609,[(7635468295,9),(Qda,8),(13962051597,7),(Qbt,7)]⟩ (E QFn (E QFp (E QFr (E QFt a3))))
-def QFv:=zP 3807 QFu
-def Qqg:=zR QFv
-def QFw:=zM u_A 1539 Qhf QO
-def QFx:=zP 1635 QFw
-def QFy:=zM Qbt 609 Qhg QO
-def QFz:=zP 1635 QFy
-def QFA:=zM u_I 1122 Qhh QO
-def QFB:=zP 1635 QFA
-def Qqh:=zB ⟨Qdn,1635,10,4714398981,26910655064,Qz,QY,u_k,[(u_A,8),(Qbt,8),(u_I,8)]⟩ (E QFx (E QFz (E QFB a3)))
-def QFC:=zP 3823 Qqh
-def Qqi:=zR QFC
-def QFD:=zM 31146116957 1635 Qhi Qqh
-def QFE:=zP 3831 QFD
-def Qqj:=zR QFE
-def QFF:=zM 3727374 649 Qhj Qg
-def QFG:=zP 2713 QFF
-def QFH:=zM 10117158 2185 Qhk Qg
-def QFI:=zP 2713 QFH
-def QFJ:=zM 1331520 74 Qhl QZ
-def QFK:=zP 2138 QFJ
-def QFL:=zM 9586944 2058 Qhm QZ
-def QFM:=zP 2138 QFL
-def QeH:=zM u_t 82 Qhn QZ
-def QFN:=zP 2138 QeH
-def Qqk:=zB ⟨u_L,2138,8,25579776,605030464,QG,QY,145635,[(1331520,5),(9586944,5),(u_t,5)]⟩ (E QFK (E QFM (E QFN a3)))
-def Qql:=zM 749912108 2585 Qho Qqk
-def QFO:=zP 2713 Qql
-def Qqm:=zM u_n 657 Qhp QcE
-def QFP:=zP 2713 Qqm
-def QFQ:=zB ⟨783999022,2713,10,145408006,638591016,Qe,QU,9312418,[(3727374,8),(10117158,8),(749912108,9),(u_n,7)]⟩ (E QFG (E QFI (E QFO (E QFP a3))))
-def QFR:=zP 2777 QFQ
-def Qqn:=zB ⟨801042479,2777,11,162451463,638591016,Qbl,32,32,[(783999022,11)]⟩ (E QFR a3)
-def QFS:=zP 3835 Qqn
-def Qqo:=zR QFS
-def QFT:=zM 5768598 1161 Qhq Qg
-def QFU:=zP 1241 QFT
-def QFV:=zM Qbr 1105 Qhr Qg
-def QFW:=zP 1241 QFV
-def QFX:=zM 119275975 217 (V 34502113158) QeG
-def QFY:=zP 1241 QFX
-def QFZ:=zM 391906752 1240 Qhs QeG
-def QGa:=zP 1241 QFZ
-def QGb:=zB ⟨391906775,1241,10,290194695,101712080,QR,QU,8788130,[(5768598,8),(Qbr,8),(119275975,9),(391906752,9)]⟩ (E QFU (E QFW (E QFY (E QGa a3))))
-def QGc:=zP 3837 QGb
-def Qqp:=zR QGc
-def QGd:=zM 6125015 1230 Qht Qpq
-def QGe:=zP 3838 QGd
-def Qqq:=zR QGe
-def QGf:=zP 1891 QA
-def QGg:=zP 1891 QeC
-def QGh:=zM Qbt 865 (V 9129300382) QA
-def QGi:=zP 1891 QGh
-def QGj:=zP 1891 QpA
-def QGk:=zP 1891 QpB
-def QGl:=zM 30534534912 1826 Qhu QA
-def QGm:=zP 1891 QGl
-def QdO:=zB ⟨Qdn,1891,9,4714398981,26910655064,Qz,u_8,37086701730,[(218104653,7),(u_A,7),(Qbt,7),(22900899861,7),(u_I,7),(30534534912,7)]⟩ (E QGf (E QGg (E QGi (E QGj (E QGk (E QGm a3))))))
-def QGn:=zM 31146116957 1643 Qhv QdO
-def QGo:=zP 1787 QGn
-def QGp:=zM Qdn 1651 Qhw QdO
-def QGq:=zP 1787 QGp
-def QGr:=zM Qdo 1707 Qhx QdO
-def QGs:=zP 1787 QGr
-def QGt:=zM 3408717 587 Qhy QA
-def QGu:=zP 2651 QGt
-def QGv:=zM 9701733 2123 Qhz QA
-def QGw:=zP 2651 QGv
-def QGx:=zM 218104653 595 (V 29131547011) QA
-def QGy:=zP 2651 QGx
-def QP:=zB ⟨u_Y,472,6,4312530944,3322937344,u_3,0,0,[]⟩ a3
-def QGz:=zM u_e 2138 QhA QP
-def QGA:=zP 2651 QGz
-def QGB:=zM u_y 2585 QhB QP
-def QGC:=zP 2651 QGB
-def Qqr:=zB ⟨766774125,2651,9,161743109,605031016,Qz,u_6,579479714,[(3408717,7),(9701733,7),(218104653,7),(u_e,7),(u_y,7)]⟩ (E QGu (E QGw (E QGy (E QGA (E QGC a3)))))
-def QGD:=zM 25087968704 1274 QhC Qqr
-def QGE:=zP 1787 QGD
-def QGF:=zM Qdp 1722 QhD Qqr
-def QGG:=zP 1787 QGF
-def QGH:=zM u_d 1670 QhE QP
-def QGI:=zP 1942 QGH
-def QGJ:=zM u_n 916 QhF QA
-def QGK:=zP 1942 QGJ
-def QGL:=zM u_S 1426 QhG QA
-def QGM:=zP 1942 QGL
-def QGN:=zM Qbu 1428 QhH QA
-def QGO:=zP 1942 QGN
-def Qqs:=zM u_g 1682 QhI QP
-def QGP:=zP 1942 Qqs
-def QeI:=zB ⟨503441310,1942,9,402769158,100672152,Qe,u_6,579479714,[(u_d,7),(u_n,7),(u_S,7),(Qbu,7),(u_g,7)]⟩ (E QGI (E QGK (E QGM (E QGO (E QGP a3)))))
-def QGQ:=zM 255591375 731 QhJ QeI
-def QGR:=zP 1787 QGQ
-def QGS:=zM Qdm 761 QhK QeI
-def QGT:=zP 1787 QGS
-def QGU:=zM Qcl 1273 QhL QeI
-def QGV:=zP 1787 QGU
-def QGW:=zB ⟨33814218719,1787,12,4721476871,29092741848,QbV,u_l,151907130288290,[(31146116957,10),(Qdn,10),(Qdo,10),(25087968704,10),(Qdp,10),(255591375,10),(Qdm,10),(Qcl,10)]⟩ (E QGo (E QGq (E QGs (E QGE (E QGG (E QGR (E QGT (E QGV a3))))))))
-def QGX:=zP 3839 QGW
-def Qqt:=zR QGX
-def Qqu:=zM Qco 793 QhM QaU
-def QGY:=zP 2909 Qqu
-def QeJ:=zB ⟨u_C,477,10,4321071111,38219554848,Ql,32,32,[(42540466215,10)]⟩ (E j_5 a3)
-def QGZ:=zM u_C 2397 QhN QeJ
-def QHa:=zP 2909 QGZ
-def Qqv:=zM u_m 781 QhO j_7
-def QHb:=zP 2909 Qqv
-def QHc:=zM 50176122880 2844 QhP j_4
-def QHd:=zP 2908 QHc
-def QHe:=zB ⟨51266908160,2908,10,4457418752,46809489408,Ql,32,32,[(50176122880,10)]⟩ (E QHd a3)
-def QHf:=zP 2909 QHe
-def QHg:=zB ⟨55848209716,1321,6,4307551492,51540658224,u_4,0,0,[]⟩ a3
-def QHh:=zM 49404182574 2825 QhQ QHg
-def QHi:=zP 2909 QHh
-def QHj:=zB ⟨27924211354,1551,7,6915074,27917296280,Qag,0,0,[]⟩ a3
-def QHk:=zM 45812981802 2589 QhR QHj
-def QHl:=zP 2909 QHk
-def Qqw:=zM Qck 2133 QhS j_c
-def QHm:=zP 2645 Qqw
-def QHn:=zB ⟨46892494891,2645,8,151162883,46741332008,Qe,32,33,[(Qck,7)]⟩ (E QHm a3)
-def QHo:=zP 2901 QHn
-def QHp:=zB ⟨771943342,903,8,134398214,637545128,Qe,0,0,[]⟩ a3
-def QHq:=zM 50164064302 2837 QhT QHp
-def QHr:=zP 2901 QHq
-def QHs:=zM u_p 2389 QhU j_9
-def QHt:=zP 2901 QHs
-def QHu:=zM 15267266574 785 QhV QdH
-def QHv:=zP 2901 QHu
-def QHw:=zB ⟨51254587439,2901,10,4446146567,46808440872,QE,QU,9574497,[(46892494891,9),(50164064302,9),(u_p,9),(15267266574,6)]⟩ (E QHo (E QHr (E QHt (E QHv a3))))
-def QHx:=zP 2909 QHw
-def QHy:=zB ⟨33294249984,1868,7,4302163968,28992086016,Qaw,0,0,[]⟩ a3
-def QHz:=zM 50478379008 2892 (V 37098689943) QHy
-def QHA:=zP 2909 QHz
-def QHB:=zP 2909 Qqw
-def Qqx:=zB Qar (E QGY (E QHa (E QHb (E QHf (E QHi (E QHl (E QHx (E QHA (E QHB a3))))))))) Qut
-def QHC:=zP 3935 Qqx
-def Qqy:=zR QHC
-def QHD:=zM Qco 809 QhZ QaU
-def QHE:=zP 811 QHD
-def QHF:=zB ⟨15270937486,811,9,4431806726,10839130760,Qag,32,32,[(Qco,9)]⟩ (E QHE a3)
-def QHG:=zP 1835 QHF
-def QHH:=zP 1489 QaU
-def QcF:=zB ⟨520095711,1489,9,419431687,100664024,Qag,32,32,[(u_s,9)]⟩ (E QHH a3)
-def QHI:=zM 23997187478 1323 Qia QcF
-def QHJ:=zP 1835 QHI
-def QHK:=zP 1433 Qpd
-def QHL:=zM Qbv 408 Qib Qaz
-def QHM:=zP 1433 QHL
-def Qqz:=zB ⟨40812306432,396,5,4304027648,36508278784,u_3,0,0,[]⟩ a3
-def QHN:=zM 7341852 1289 Qic Qqz
-def QHO:=zP 1433 QHN
-def QdP:=zB ⟨u_B,1433,9,409470214,101712536,Qe,QY,145570,[(u_o,7),(Qbv,7),(7341852,6)]⟩ (E QHK (E QHM (E QHO a3)))
-def QHP:=zM u_B 1803 Qid QdP
-def QHQ:=zP 1835 QHP
-def QHR:=zM 23997186070 1321 Qie QaU
-def QHS:=zP 1833 QHR
-def QqA:=zB ⟨32723435550,1833,9,4704436230,28018999320,Qz,32,32,[(23997186070,9)]⟩ (E QHS a3)
-def QHT:=zP 1835 QqA
-def QHU:=zM Qbv 650 Qif j_0
-def QHV:=zP 2699 QHU
-def QHW:=zM u_y 2569 Qig j_0
-def QHX:=zP 2699 QHW
-def QHY:=zB ⟨783813550,2699,9,145228038,638585512,Qe,2080,2210,[(Qbv,7),(u_y,7)]⟩ (E QHV (E QHX a3))
-def QHZ:=zM 32715573150 1827 Qih QHY
-def QIa:=zP 1835 QHZ
-def QIb:=zM Qdp 1834 Qii Qeq
-def QIc:=zP 1835 QIb
-def QId:=zB ⟨973082298,2706,7,402654210,570428088,u_M,0,0,[]⟩ a3
-def QIe:=zM 28353496730 1571 Qij QId
-def QIf:=zP 1835 QIe
-def QIg:=zB ⟨32723437470,1835,11,4704437510,28018999960,QE,u_5,2441177602145,[(15270937486,10),(23997187478,10),(u_B,10),(32723435550,10),(32715573150,10),(Qdp,10),(28353496730,8)]⟩ (E QHG (E QHJ (E QHQ (E QHT (E QIa (E QIc (E QIf a3)))))))
-def QIh:=zP 3951 QIg
-def QqB:=zR QIh
-def QIi:=zM 7989150 1799 Qik Qpt
-def QIj:=zP 3959 QIi
-def QqC:=zR QIj
-def QIk:=zM 771940398 2833 Qil QaA
-def QIl:=zP 3859 QIk
-def QeK:=zM 906190902 3345 Qim QaA
-def QIm:=zP 3859 QeK
-def QIn:=zP 2710 Qpx
-def QIo:=zM u_g 658 Qin Qaz
-def QIp:=zP 2710 QIo
-def QIq:=zP 2710 Qpy
-def QIr:=zB ⟨Qbw,2710,9,402883586,570436280,Qe,QY,u_k,[(u_a,7),(u_g,7),(Qbq,7)]⟩ (E QIn (E QIp (E QIq a3)))
-def QIs:=zM Qbw 3603 Qio QIr
-def QIt:=zP 3859 QIs
-def QIu:=zM u_d 1539 Qip Qaz
-def QIv:=zP 3859 QIu
-def QIw:=zM 771943296 2834 Qiq Qer
-def QIx:=zP 3859 QIw
-def QIy:=zB ⟨1040445374,3859,11,402900230,637545144,QE,u_6,596777122,[(771940398,9),(906190902,9),(Qbw,10),(u_d,7),(771943296,8)]⟩ (E QIl (E QIm (E QIt (E QIv (E QIx a3)))))
-def QIz:=zP 3963 QIy
-def QqD:=zR QIz
-def QIA:=zM 801045487 2909 Qir Qqx
-def QIB:=zP 3965 QIA
-def QqE:=zR QIB
-def QIC:=zM u_a 3078 Qis Qan
-def QID:=zP 3606 QIC
-def QIE:=zM u_g 1554 Qit Qan
-def QIF:=zP 3606 QIE
-def QIG:=zM Qbx 2580 Qiu Qan
-def QIH:=zP 3606 QIG
-def QII:=zB ⟨Qbw,3606,10,402883586,570436280,Qe,QY,u_k,[(u_a,8),(u_g,8),(Qbx,8)]⟩ (E QID (E QIF (E QIH a3)))
-def QIJ:=zP 3966 QII
-def QqF:=zR QIJ
-abbrev QC:List Nat:=[63,4032,258048,16515072,Qct,Qcu,Qdj,Qcv,Qdl,Qcw,u_5]
-def QIK:=zM u_h 1361 Qfd j_W
-def QIL:=zP 1393 QIK
-def QcG:=zB ⟨57797512565,1393,9,4580181253,53217331312,Qe,32,32,[(u_h,9)]⟩ (E QIL a3)
-def QIM:=zP 2649 Qql
-def QeL:=zB ⟨766955565,2649,9,161927173,605028392,QbW,32,32,[(749912108,9)]⟩ (E QIM a3)
-def QIN:=zM 56720624896 2330 Qiv QaA
-def QIO:=zP 2334 QIN
-def QeM:=zB ⟨56720837888,2334,9,4576199936,52144637952,Qaw,32,32,[(56720624896,9)]⟩ (E QIO a3)
-def QIP:=zM Qby 3356 Qiw j_4
-def QIQ:=zP 3358 QIP
-def QqG:=zB ⟨58902408576,3358,10,4576724224,54325684352,QE,32,32,[(Qby,10)]⟩ (E QIQ a3)
-def QIR:=zP 1807 Qqv
-def QIS:=zM u_u 1291 Qix j_7
-def QIT:=zP 1807 QIS
-def QIU:=zB ⟨Qdf,1358,8,4300035328,20402151616,Qe,0,0,[]⟩ a3
-def QIV:=zM Qdq 1806 Qiy QIU
-def QIW:=zP 1807 QIV
-def QIX:=zM u_d 1543 Qiz QP
-def QIY:=zP 1807 QIX
-def QIZ:=zB ⟨32220243870,1807,10,4301899014,27918344856,Ql,QU,9312418,[(u_m,8),(u_u,8),(Qdq,9),(u_d,7)]⟩ (E QIR (E QIT (E QIW (E QIY a3))))
-def QJa:=zP 1871 QIZ
-def QqH:=zB ⟨33294251999,1871,11,4302165255,28992086744,QaO,32,32,[(32220243870,11)]⟩ (E QJa a3)
-def QJb:=zM u_o 771 QiA j_0
-def QJc:=zP 2823 QJb
-def QJd:=zM Qbx 2565 QiB j_0
-def QJe:=zP 2823 QJd
-def QJf:=zM 771943296 2822 QiC j_c
-def QJg:=zP 2823 QJf
-def QqI:=zB ⟨771943342,2823,9,134398214,637545128,Qe,QY,u_k,[(u_o,7),(Qbx,7),(771943296,7)]⟩ (E QJc (E QJe (E QJg a3)))
-def QJh:=zM 58888249398 3365 QiD QqI
-def QJi:=zP 3367 QJh
-def QJj:=zB ⟨58888252854,3367,10,4563617030,54324635824,Ql,32,32,[(58888249398,10)]⟩ (E QJi a3)
-def QJk:=zP 3222 Qqc
-def QJl:=zP 3222 Qqd
-def QJm:=zM Qbx 2196 QiE Qaz
-def QJn:=zP 3222 QJm
-def QJo:=zB ⟨Qbw,3222,9,402883586,570436280,Qe,QY,u_k,[(u_d,7),(u_g,7),(Qbx,7)]⟩ (E QJk (E QJl (E QJn a3)))
-def QJp:=zP 3230 QJo
-def QJq:=zB ⟨988524218,3230,10,418087938,570436280,Ql,32,32,[(Qbw,10)]⟩ (E QJp a3)
-def QJr:=zP 3473 QaU
-def QJs:=zB ⟨1040191422,3473,9,402654470,637536952,Qaw,32,32,[(u_s,9)]⟩ (E QJr a3)
-def QJt:=zP 3857 QeK
-def QJu:=zB ⟨1040441406,3857,9,402898950,637542456,Qag,32,32,[(906190902,9)]⟩ (E QJt a3)
-abbrev QJv:List (QN (Qk 6) QC):=[Qa 755914289163 687194804227 h9 QC (V 0x5e55244e714d08c04f44f380343) Qg,Qa 962076401664 412319531008 h9 QC (V 0x5e55274e614d08f04e466395367) Qg,Qa 1030796084175 618478174471 h9 QC (V 0x2652932010e61146e76657156a63e4346412380) Qey,Qa 1580554089943 343602451719 h9 QC (V (Nat.lor (Nat.shiftLeft 13037515633201942 64) 9227885963264992742)) Qqf,Qa 2061592168350 6817030 h9 QC (V (Nat.lor (Nat.shiftLeft 0x2e51872812138e778988381516800 64) 1195272931898386068)) QcG,Qa 962072732544 137439002880 h9 QC (V 0x7256676a68877c980810d04f08e) Qan,Qa 962072731662 687194816518 h9 QC (V 0x5e55264e714d08e04f44f343) Qg,Qa 2061584426910 2061584418054 h9 QC (V 0x3a54673e83266877496ca60850d5e85504a50811430c4001) QeL,Qa 2061592168350 1649274258694 h9 QC (V 0x2650e66e75680486654ca1147286a6) QdP,Qa 2130303780831 1992864826631 h9 QC (V 0x8a57272a45a84268c77492c65e4448801683200504382) QeM,Qa 2130303907807 1099511747847 h9 QC (V 0x7e56671e43664e88e47492c64485ca8a670f28c40e58e801683200382504) QqG,Qa 2130303907807 1168231224583 h9 QC (V 0x8e57671664645e87c76490483464ca78660f00e490808683504) QeJ,Qa 2130312034271 274885104903 h9 QC (V 569008776352008230) QqH,Qa 2130823872543 825053151239 h9 QC (V 0x2651e81a42a62270d905c01811a09b6dc65a) QcF,Qa 2130823872543 1374808965127 h9 QC (V 0x2651e71a42a62280d905b01811a09c) QcF,Qa 1511834256768 412321580288 h9 QC (V 0x5e55284e614708a048466396368) Qg,Qa 3161107991470 2748790079750 h9 QC (V 0x6657c76a68086e784972988b597105) QqA,Qa 3229815602159 549755998471 h9 QC (V 0x6657e91e43660677648cb2c64481496a680820c08f72788928040f103) QJj,Qa 3779571224055 3642132268295 h9 QC (V 0x8a57292a45a84268c774b2c65e4448801685200504382) QeM,Qa 4260607815614 1924145595654 h9 QC (V 0xe52696e73e856614776944a5c810d72858e6654c2) QJq,Qa 4261647745086 1374792187910 h9 QC (V 0x2652e91e72a62280d915d05b11a09c) QJs,Qa 4261647745086 4123571257350 h9 QC (V 244679354724807720) QJu]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QJw:N a9 (B 3967) 14 (B 3967):=QQ 3967 6 QC (QD QC) QJv (by decide +kernel) (by decide +kernel)
-def QJx:=zM 212211 3139 QiF QaA
-def QJy:=zP 3411 QJx
-def QJz:=zP 3411 QeK
-def QJA:=zM Qbu 1297 QiG Qqz
-def QJB:=zP 1363 QJA
-def QqJ:=zB ⟨647651328,396,5,9060352,638590976,u_3,0,0,[]⟩ a3
-def QqK:=zM 117469632 338 QiH QqJ
-def QJC:=zP 1363 QqK
-def QJD:=zB ⟨385971671,1363,8,285299975,100671696,QR,2080,2210,[(Qbu,6),(117469632,6)]⟩ (E QJB (E QJC a3))
-def QJE:=zP 3411 QJD
-def QJF:=zP 470 Qpi
-def QJG:=zP 470 Qpf
-def QJH:=zM 620759397 338 QiI QqJ
-def QJI:=zP 470 QJH
-def QqL:=zB ⟨u_7,470,9,16929031,637544672,Qz,QY,145761,[(654313959,8),(u_i,4),(620759397,6)]⟩ (E QJF (E QJG (E QJI a3)))
-def QJJ:=zM u_7 2387 QiJ QqL
-def QJK:=zP 3411 QJJ
-def QJL:=zP 3411 QqK
-def QqM:=zB ⟨922975735,3411,11,285431047,637544688,Ql,u_6,629549218,[(212211,9),(906190902,9),(385971671,9),(u_7,10),(117469632,6)]⟩ (E QJy (E QJz (E QJE (E QJK (E QJL a3)))))
-def QJM:=zM u_C 2461 QiK QqM
-def QJN:=zP 3999 QJM
-def QqN:=zR QJN
-def QJO:=zM 486541149 1795 QiL QbE
-def QJP:=zP 4015 QJO
-def QqO:=zR QJP
-def QJQ:=zM 7604061 1795 QiM QbE
-def QJR:=zP 4023 QJQ
-def QqP:=zR QJR
-def QbG:=zB ⟨834931825,2131,7,298058753,536873072,QG,0,0,[]⟩ a3
-def QJS:=zM Qbo 2131 (V 23896855692) QbG
-def QJT:=zP 2387 QJS
-def QJU:=zM Qbp 2323 QiN QbG
-def QJV:=zP 2387 QJU
-def QqQ:=zM 70737 67 QiO QZ
-def QJW:=zP 2387 QqQ
-def QJX:=zM 335626260 273 QiP QZ
-def QJY:=zP 2387 QJX
-def QqR:=zB ⟨u_N,2387,9,285431045,603981936,QR,QU,9586785,[(Qbo,8),(Qbp,8),(70737,5),(335626260,5)]⟩ (E QJT (E QJV (E QJW (E QJY a3))))
-def QJZ:=zP 2395 QqR
-def QqS:=zB ⟨903306613,2395,10,298276101,u_P,Qbl,32,32,[(u_N,10)]⟩ (E QJZ a3)
-def QKa:=zM 903306613 3355 QiQ QqS
-def QKb:=zP 3483 QKa
-def QKc:=zM 937390135 3481 QiR QqS
-def QKd:=zP 3483 QKc
-def QKe:=zM Qdr 424 QiS QcE
-def QKf:=zP 2488 QKe
-def QKg:=zB ⟨6923930,647,7,6915074,8856,QG,0,0,[]⟩ a3
-def QKh:=zM 56720834560 2360 QiT QKg
-def QKi:=zP 2488 QKh
-def QKj:=zM 920346624 2456 QiU QbG
-def QKk:=zP 2488 QKj
-def QqT:=zM 21810462720 304 QiV QZ
-def QKl:=zP 2488 QqT
-def QKm:=zB ⟨Qby,2488,9,4576722944,54325682176,Qz,QU,9574498,[(Qdr,7),(56720834560,8),(920346624,8),(21810462720,5)]⟩ (E QKf (E QKi (E QKk (E QKl a3))))
-def QKn:=zM 784001920 2458 QiW QKm
-def QKo:=zP 3482 QKn
-def QdQ:=zB ⟨1056698240,3482,10,418104576,638593664,QJ,32,32,[(784001920,10)]⟩ (E QKo a3)
-def QKp:=zM 869219571 3227 QiX QdQ
-def QKq:=zP 3483 QKp
-def QKr:=zM 937393600 3482 QiY QdQ
-def QKs:=zP 3483 QKr
-def QKt:=zM 162279 2243 QiZ QbG
-def QKu:=zP 2259 QKt
-def QKv:=zM u_z 2131 Qja QbG
-def QKw:=zP 2259 QKv
-def QKx:=zM 155686 2177 (V 24932308162) QZ
-def QKy:=zP 2259 QKx
-def QKz:=zP 2259 QeH
-def QKA:=zB ⟨u_7,2259,9,16929031,637544672,Qz,QU,9586785,[(162279,8),(u_z,8),(155686,5),(u_t,5)]⟩ (E QKu (E QKw (E QKy (E QKz a3))))
-def QqU:=zM u_7 2451 Qjb QKA
-def QKB:=zP 3483 QqU
-def QKC:=zM 79059 1155 Qjc QcE
-def QKD:=zP 3483 QKC
-def QKE:=zM u_X 394 (V 18457847250) QcE
-def QKF:=zP 3483 QKE
-def QKG:=zM 143395 2177 (V 24898753728) QZ
-def QKH:=zP 3483 QKG
-def QKI:=zM u_t 274 Qjd QZ
-def QKJ:=zP 3483 QKI
-def QKK:=zB Qai (E QKb (E QKd (E QKq (E QKs (E QKB (E QKD (E QKF (E QKH (E QKJ a3))))))))) Quw
-def QKL:=zP 4027 QKK
-def QqV:=zR QKL
-def QKM:=zM 664697319 2461 Qji QqM
-def QKN:=zP 4029 QKM
-def QqW:=zR QKN
-def QKO:=zM 903306613 3358 Qjj Qqn
-def QKP:=zP 4030 QKO
-def QqX:=zR QKP
-abbrev QI:List Nat:=[63,4032,258048,16515072,Qct,Qcu,Qdk,Qcv,Qdl,Qcw,u_5]
-def QKQ:=zP 857 Qqu
-def QcH:=zB ⟨Qdm,857,9,4448845831,11912871944,Qe,32,32,[(Qco,9)]⟩ (E QKQ a3)
-def QKR:=zP 1437 QdM
-def QqY:=zB ⟨920350134,1437,10,281756934,638593200,Ql,32,32,[(u_O,10)]⟩ (E QKR a3)
-def QKS:=zB ⟨40812308864,426,7,4304027904,36508280960,u_4,0,0,[]⟩ a3
-def QKT:=zM 7518056896 426 Qjk QKS
-def QKU:=zP 1451 QKT
-def QKV:=zB ⟨647653760,410,7,9060608,638593152,QG,0,0,[]⟩ a3
-def QKW:=zM Qcq 1187 Qjl QKV
-def QKX:=zP 1451 QKW
-def QeN:=zB ⟨5592405,331,7,4543749,1048656,134217727,0,0,[]⟩ a3
-def QKY:=zM 5592405 1291 Qjm QeN
-def QKZ:=zP 1451 QKY
-def QLa:=zM 6123543 1417 Qjn QeN
-def QLb:=zP 1451 QLa
-def QLc:=zB ⟨Qcp,1451,10,4300035335,20402151632,QJ,QU,9054370,[(7518056896,8),(Qcq,8),(5592405,8),(6123543,8)]⟩ (E QKU (E QKX (E QKZ (E QLb a3))))
-def QLd:=zM u_p 2453 Qjo QqL
-def QLe:=zP 2965 QLd
-def QqZ:=zB ⟨51254587439,2965,10,4446146567,46808440872,QE,32,32,[(u_p,10)]⟩ (E QLe a3)
-def QLf:=zP 2899 QqR
-def Qra:=zB ⟨1023663997,2899,10,419681541,603982456,QJ,32,32,[(u_N,10)]⟩ (E QLf a3)
-def QLg:=zM u_W 779 Qjp QaU
-def QLh:=zP 2827 QLg
-def QLi:=zB ⟨783813550,2827,9,145228038,638585512,Qe,32,32,[(u_W,9)]⟩ (E QLh a3)
-def QLj:=zP 2963 QqU
-def QLk:=zB ⟨788724719,2963,10,151179527,637545192,QE,32,32,[(u_7,10)]⟩ (E QLj a3)
-def QLl:=zM Qby 3384 Qjq Qpj
-def QLm:=zP 3386 QLl
-def QeO:=zB ⟨58902408576,3386,10,4576724224,54325684352,QE,32,32,[(Qby,10)]⟩ (E QLm a3)
-def QLn:=zM 855850227 3207 Qjr QdL
-def QLo:=zP 3719 QLn
-def Qrb:=zB ⟨990101243,3719,10,419664899,570436344,QE,32,32,[(855850227,10)]⟩ (E QLo a3)
-abbrev QLp:List (QN (Qk 6) QI):=[Qa 1443109012821 1168231105797 h9 QI (V 0x5e45264e814608804a440388344) Qg,Qa 1443114517824 343601841408 h9 QI (V 0x5e45284e614608a048452396368) Qg,Qa 1580548060631 137439040775 h9 QI (V 0x7e46460404cc8686ca0c45507a660800248e82568750d) QcH,Qa 1992872429405 1649273996549 h9 QI (V 0x2640e66e75681c60486644ca2921147282006a6) QdP,Qa 481153806336 412333658112 h9 QI (V 0x1240650262981d919a40c30e) QO,Qa 1465657591104 73014445312 h9 QI (V 0x7246686a689e7de10604a088) Qan,Qa 1992872429405 6554885 h9 QI (V (Nat.lor (Nat.shiftLeft 0x2e42802128e778988381516 64) 9265723464129537684)) QcG,Qa 2130311907295 1236957660423 h9 QI (V (Nat.lor (Nat.shiftLeft 0x2e47671664655e81c66490483464ca20068 64) 3711054339808252946)) QqY,Qa 2130311907295 1443116090631 h9 QI (V 0x3247a71a50284a63657c904a4c84288835823a6815) QLc,Qa 3230604128303 275029086215 h9 QI (V 550721837488044070) QqZ,Qa 3230604128303 824784900103 h9 QI (V 0x1647692e54665e70586691e935a4db0806a421838050300c6261a448f) Qex,Qa 3780493970935 3779856434439 h9 QI (V 0x4244693e53263a810614b0c700808a2982dd25919a21c6c1) Qra,Qa 3780508388800 1580846548224 h9 QI (V 0x3e43694653a64282461cb6d865d5524d7) QdQ,Qa 2543241396261 2473917939717 h9 QI (V 0x1240690262981dd19a426345302) QO,Qa 3092388252525 549766562053 h9 QI (V 0x6641c60404d27696a66e7) QLi,Qa 3230603938799 3092527448327 h9 QI (V 226365617446220710) QLk,Qa 3780494192695 1099797057543 h9 QI (V 0x3646697e51e64e84588e92da5dc38068580120250440c7188a428058c) QeO,Qa 4054449372923 1717987152899 h9 QI (V 442609051708061480) Qrb,Qa 2818186412073 2748930064385 h9 QI (V 0x1240690272a71c518341835d31b) QO,Qa 3368076443697 3298820096001 h9 QI (V 0x1240690282a81c51a441835d31c) QO]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QLq:N a9 (B 4031) 14 (B 4031):=QQ 4031 6 QI (QD QI) QLp (by decide +kernel) (by decide +kernel)
-def QLr:=zP 1499 QP
-def Qrc:=zM Qbn 1432 (V 32789087382) QP
-def QLs:=zP 1499 Qrc
-def QaV:=zB ⟨u_J,1355,7,12846341,1050736,QG,0,0,[]⟩ a3
-def QdR:=zM u_F 1355 Qjs QaV
-def QLt:=zP 1499 QdR
-def QeP:=zM u_u 1419 Qjt QaV
-def QLu:=zP 1499 QeP
-def QLv:=zM u_q 1419 (V 18379923) QaV
-def QLw:=zP 1435 QLv
-def QLx:=zB ⟨u_Q,1435,8,281543942,638585008,Qz,32,32,[(u_q,8)]⟩ (E QLw a3)
-def Qrd:=zM u_E 1491 Qju QLx
-def QLy:=zP 1499 Qrd
-def Qre:=zB ⟨QcX,1499,10,4585161991,20502806736,Ql,u_6,562702563,[(u_Y,7),(Qbn,7),(u_F,8),(u_u,8),(u_E,9)]⟩ (E QLr (E QLs (E QLt (E QLu (E QLy a3)))))
-def QLz:=zP 1503 Qre
-def QLA:=zP 989 QP
-def QLB:=zM Qda 920 (V 32772306069) QP
-def QLC:=zP 989 QLB
-def QLD:=zM u_m 909 Qjv QaV
-def QLE:=zP 973 QLD
-def QcI:=zM u_Z 328 Qjw Qh
-def QLF:=zP 973 QcI
-def QeQ:=zB ⟨16110120975,973,8,4297904135,11812216840,QR,2080,2336,[(u_m,8),(u_Z,4)]⟩ (E QLE (E QLF a3))
-def QLG:=zP 989 QeQ
-def QLH:=zP 989 QcI
-def QeR:=zM Qbm 336 Qjx Qh
-def QLI:=zP 989 QeR
-def Qrf:=zM Qcn 776 Qjy Qh
-def QLJ:=zP 989 Qrf
-def QLK:=zM QcZ 784 Qjz Qh
-def QLL:=zP 989 QLK
-def Qrg:=zB QdE (E QLA (E QLC (E QLG (E QLH (E QLI (E QLJ (E QLL a3))))))) Qux
-def QLM:=zM 25088061463 1501 QjB Qrg
-def QLN:=zP 1503 QLM
-def QLO:=zP 1502 QP
-def QLP:=zP 1502 Qrc
-def QLQ:=zP 988 QeR
-def QdS:=zM u_H 392 QjC Qh
-def QLR:=zP 988 QdS
-def QLS:=zP 988 Qrf
-def QLT:=zB ⟨16361779200,988,8,4448899072,11912880128,Qe,QY,149796,[(Qbm,4),(u_H,4),(Qcn,4)]⟩ (E QLQ (E QLR (E QLS a3)))
-def QLU:=zM 25088061440 1500 QjD QLT
-def QLV:=zP 1502 QLU
-def QLW:=zP 1502 QcI
-def QLX:=zP 1502 QeR
-def QLY:=zP 1502 QdS
-def Qrh:=zM 21480079360 1288 QjE Qh
-def QLZ:=zP 1502 Qrh
-def Qri:=zM 21810380800 1296 QjF Qh
-def QMa:=zP 1502 Qri
-def QMb:=zB QK (E QLO (E QLP (E QLV (E QLW (E QLX (E QLY (E QLZ (E QMa a3)))))))) QuD
-def QMc:=zP 1503 QMb
-def QMd:=zP 1487 QcI
-def QMe:=zP 1487 QdS
-def QMf:=zP 1487 Qrh
-def QMg:=zP 1487 QdR
-def QMh:=zP 1487 QeP
-def QMi:=zM Qdb 1421 QjO QaV
-def QMj:=zP 1487 QMi
-def QMk:=zM Qdc 1485 QjP QeQ
-def QMl:=zP 1487 QMk
-def QcJ:=zB ⟨754977645,851,6,150995205,603982440,QG,0,0,[]⟩ a3
-def Qrj:=zM Qcq 1223 QjQ QcJ
-def QMm:=zP 1487 Qrj
-def QMn:=zB QX (E QMd (E QMe (E QMf (E QMg (E QMh (E QMj (E QMl (E QMm a3)))))))) QuI
-def QMo:=zP 1503 QMn
-def QMp:=zP 1503 QP
-def QMq:=zB ⟨7635496960,476,7,4312551424,3322945536,u_4,0,0,[]⟩ a3
-def QMr:=zM Qdd 1436 QjX QMq
-def QMs:=zP 1503 QMr
-def QMt:=zP 1503 QdR
-def Qrk:=zM Qcr 1363 QjY QaV
-def QMu:=zP 1503 Qrk
-def QMv:=zP 1503 QeP
-def QMw:=zP 1503 Qrd
-def QMx:=zP 1503 Qri
-def QMy:=zM 5370040320 332 QjZ QaB
-def QMz:=zP 1503 QMy
-def QMA:=zM 5452595205 337 Qka QaB
-def QMB:=zP 1503 QMA
-def QMC:=zM 5452615680 340 Qkb QaB
-def QMD:=zP 1503 QMC
-def QME:=zP 1503 QpQ
-def QMF:=zM Qde 1292 Qkc QaB
-def QMG:=zP 1503 QMF
-def QdT:=zB ⟨u_a,1159,5,197634,10416,u_3,0,0,[]⟩ a3
-def QMH:=zM u_v 1425 Qkd QdT
-def QMI:=zP 1503 QMH
-def QMJ:=zB ⟨9701733,331,5,8651013,1050720,u_3,0,0,[]⟩ a3
-def QMK:=zM u_I 1362 Qke QMJ
-def QML:=zP 1503 QMK
-def QMM:=zP 1503 Qrj
-def QMN:=zM QcY 1235 Qkf QcJ
-def QMO:=zP 1503 QMN
-def QMP:=zP 855 QcJ
-def QMQ:=zB ⟨755161965,855,7,151179525,603982440,Qe,32,32,[(754977645,7)]⟩ (E QMP a3)
-def QMR:=zM 24696157655 1479 Qkg QMQ
-def QMS:=zP 1503 QMR
-def QMT:=zB Qb (E QLz (E QLN (E QMc (E QMo (E QMp (E QMs (E QMt (E QMu (E QMv (E QMw (E QMx (E QMz (E QMB (E QMD (E QME (E QMG (E QMI (E QML (E QMM (E QMO (E QMS a3))))))))))))))))))))) QvC
-def QMU:=zP 4063 QMT
-def Qrl:=zR QMU
-abbrev Qaa:List Nat:=[68719476799,137438957504,274878164992,Qds,Qdt,1090785345,2181570690,4363141380,8726282760,Qdu,u_8]
-def QMV:=zP 2139 Qqk
-def QMW:=zB ⟨630610277,2139,9,25579781,605030496,Qaw,32,32,[(u_L,9)]⟩ (E QMV a3)
-def QMX:=zP 1436 Qqa
-def Qrm:=zB ⟨511305600,1436,9,409584896,101720704,QR,32,32,[(238609280,9)]⟩ (E QMX a3)
-def QMY:=zP 2887 QqI
-def QMZ:=zB ⟨788724719,2887,10,151179527,637545192,QE,32,32,[(771943342,10)]⟩ (E QMY a3)
-def QNa:=zB ⟨40358903845,345,7,4320395269,36038508576,u_4,0,0,[]⟩ a3
-def QNb:=zM Qdv 1317 QlN QNa
-def QNc:=zP 1383 QNb
-def QNd:=zM Qbs 1347 QlO j_7
-def QNe:=zP 1383 QNd
-def QNf:=zM Qdw 1378 QlP QbC
-def QNg:=zP 1383 QNf
-def QNh:=zB ⟨25082033623,1383,10,4580267271,20501766352,Ql,QY,u_k,[(Qdv,8),(Qbs,8),(Qdw,8)]⟩ (E QNc (E QNe (E QNg a3)))
-abbrev QNi:List (QN (Qk 6) Qaa):=[Qa 1305921717199 1305821053191 h9 Qaa (V 0x3a869951921b0984657475db2c9146324601481183) QMW,Qa 1306055935447 285213959 h9 Qaa (V 0x7682d915a4585dc6650483464ca6a4380504) Qay,Qa 1305753944389 1236967358725 h9 Qaa (V 0x5e85244e515a048458380346) Qg,Qa 1306005603604 1168499541252 h9 Qaa (V 0x5e85254e415a08804845c38a344) Qg,Qa 1580967499353 344016917505 h9 Qaa (V 0x2683d855c1e56683464ca2246833805042a671840c58c) Qrm,Qa 1305821053513 206309425153 h9 Qaa (V 0x12806502429b1c9183418343324) QO,Qa 1305770721670 1099511628038 h9 Qaa (V 0x7286656a48a57c7801124048) Qan,Qa Qbz 137456537863 h9 Qaa (V 0x8e87e68677a482575964d6d360168714704e0d40020885ce4cc552488506) QdN,Qa 2130508301068 618611654916 h9 Qaa (V 0x2681e51a62a72240da06400e11466860f715) QcF,Qa 3787204882887 416628625671 h9 Qaa (V 0x6687696a46e56261e82df20126818d3644603823c130206615e0800e4) QMZ,Qa 3454512661568 2336747422720 h9 Qaa (V 0x1280690252981de41c362318) QO,Qa 3802472207701 73299744005 h9 Qaa (V 461758126886379620) QNh,Qa 4059903033669 691506774277 h9 Qaa (V 0x2681e91a42a72250da0600021140a56d865e6257126a4) QcF,Qa 3377069031433 2267893727233 h9 Qaa (V 0x12806902429b1e118341835e324) QO]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QNj:N a9 (B 4079) 14 (B 4079):=QQ 4079 6 Qaa (QD Qaa) QNi (by decide +kernel) (by decide +kernel)
-def QNk:=zM Qdo 1955 QlQ QdO
-def QNl:=zP 1959 QNk
-def QNm:=zM u_X 454 QlR QA
-def QNn:=zP 1510 QNm
-def QNo:=zM 7518056448 484 QlS QA
-def QNp:=zP 1510 QNo
-def QNq:=zM 22554084672 1378 QlT QA
-def QNr:=zP 1510 QNq
-def QNs:=zM 23628088704 1442 QlU QA
-def QNt:=zP 1510 QNs
-def QNu:=zM Qdr 1444 QlV QA
-def QNv:=zP 1510 QNu
-def QNw:=zB ⟨Qdf,1510,9,4300035328,20402151616,Qe,u_6,579479714,[(u_X,7),(7518056448,7),(22554084672,7),(23628088704,7),(Qdr,7)]⟩ (E QNn (E QNp (E QNr (E QNt (E QNv a3)))))
-def QNx:=zM Qdq 1958 QlW QNw
-def QNy:=zP 1959 QNx
-def QNz:=zP 1959 QpI
-def QNA:=zM u_m 933 QlX QbF
-def QNB:=zP 1959 QNA
-def QNC:=zM u_u 1443 QlY QbF
-def QND:=zP 1959 QNC
-def QNE:=zM Qdb 1445 QlZ QbF
-def QNF:=zP 1959 QNE
-def QNG:=zM 3670926 899 Qma QA
-def QNH:=zP 1959 QNG
-def QNI:=zM 30072112896 1826 Qmb QA
-def QNJ:=zP 1959 QNI
-def QNK:=zB ⟨32220243870,1959,11,4301899014,27918344856,Ql,u_l,160840662259809,[(Qdo,10),(Qdq,10),(7989150,10),(u_m,9),(u_u,9),(Qdb,9),(3670926,7),(30072112896,7)]⟩ (E QNl (E QNy (E QNz (E QNB (E QND (E QNF (E QNH (E QNJ a3))))))))
-def QNL:=zP 4087 QNK
-def Qrn:=zR QNL
-abbrev Qq:List Nat:=[68719476799,137438957504,Qds,1100568592384,Qdt,1090785345,2181570690,4363141380,8726282760,Qdu,u_8]
-def QNM:=zM Qbu 401 Qmc QdI
-def QNN:=zP 433 QNM
-def QNO:=zM 73746 129 Qmd Qax
-def QNP:=zP 433 QNO
-def QNQ:=zP 433 QqT
-def QeS:=zB ⟨Qdv,433,8,4563484678,19428024336,u_4,QY,145697,[(Qbu,7),(73746,4),(21810462720,5)]⟩ (E QNN (E QNP (E QNQ a3)))
-def QNR:=zP 497 QeS
-def Qro:=zB ⟨25082032151,497,9,4580265991,20501766160,Qe,32,32,[(Qdv,9)]⟩ (E QNR a3)
-def QNS:=zM 452986587 1603 Qme QaA
-def QNT:=zP 1635 QNS
-def QNU:=zB ⟨29444015835,1635,9,419431427,29024584408,QR,32,32,[(452986587,9)]⟩ (E QNT a3)
-def QNV:=zM 251659215 899 Qmf QeS
-def QNW:=zP 2947 QNV
-def Qrp:=zB ⟨788532207,2947,9,150995207,637537000,Qaw,32,32,[(251659215,9)]⟩ (E QNW a3)
-def QNX:=zM 7635496960 248 Qmg QeS
-def QNY:=zP 250 QNX
-def QNZ:=zB ⟨7635497408,250,9,4312551680,3322945728,Qag,32,32,[(7635496960,9)]⟩ (E QNY a3)
-def QOa:=zP 499 QoK
-def QOb:=zB ⟨42530404839,499,10,4311896327,38218508512,Ql,32,32,[(u_7,10)]⟩ (E QOa a3)
-def QOc:=zP 723 Qqm
-def QOd:=zM 62415 707 Qmh QbG
-def QOe:=zP 723 QOd
-def QOf:=zP 723 QeH
-def QOg:=zM 201375756 529 Qmi QZ
-def QOh:=zP 723 QOg
-def QOi:=zB ⟨251720655,723,9,151048455,100672200,Qe,QU,9586786,[(u_n,7),(62415,8),(u_t,5),(201375756,5)]⟩ (E QOc (E QOe (E QOf (E QOh a3))))
-def QOj:=zP 755 QOi
-def QOk:=zB ⟨16357848015,755,10,4446015751,11911832264,QE,32,32,[(251720655,10)]⟩ (E QOj a3)
-def QOl:=zP 506 QdL
-def QOm:=zB ⟨42540628416,506,10,4321071360,38219557056,Ql,32,32,[(u_x,10)]⟩ (E QOl a3)
-def QOn:=zP 363 QeN
-def QOo:=zM Qdg 361 Qmj QdK
-def QOp:=zP 363 QOo
-def QOq:=zP 363 QqQ
-def QOr:=zM Qde 296 Qmk QZ
-def QOs:=zP 363 QOr
-def QOt:=zB ⟨22554170709,363,9,4299511045,18254659664,1125899906842623,QU,9586785,[(5592405,8),(Qdg,8),(70737,5),(Qde,5)]⟩ (E QOn (E QOp (E QOq (E QOs a3))))
-def QOu:=zP 379 QOt
-def Qrq:=zB ⟨22906492245,379,10,4584723717,18321768528,Qml,32,32,[(22554170709,10)]⟩ (E QOu a3)
-abbrev QOv:List (QN (Qk 6) Qq):=[Qa 893354795014 824634261510 h9 Qq (V 0x5e65244e714d08106744e3a7364) Qg,Qa 893355859978 343600037890 h9 Qq (V 0x5e65274e414d0a444f395343) Qg,Qa 1030794015175 137439760647 h9 Qq (V 0x7e664d04e4cc8676cc0d45527a460e002482825687088506) QcH,Qa 1030795879310 2670854 h9 Qq (V (Nat.lor (Nat.shiftLeft 0x2e618d28f20e8e578788980e16400 64) 1225953773079320212)) QcG,Qa 1030798808665 618481947649 h9 Qq (V 0x2666cf3cc5501e56663464ca2246833805042a7710412) Qrm,Qa 481036374601 206158467073 h9 Qq (V 0x12606502428f1c918340c343324) QO,Qa 1580665434567 1374406332679 h9 Qq (V 0x4268a57c7786808124728) Qro,Qa 2130678736278 687468004614 h9 Qq (V 0x2e67681644655e71cd20e290) QqY,Qa 2130934389093 549781393669 h9 Qq (V 0x3666687e51e44e78cb2c580820240c718886280592) QeO,Qa 2130951432614 2130312839430 h9 Qq (V 0x4264683e53243a710d1590c70010932a82dd25d19921772775a6d7613694) Qra,Qa 2704755750359 2546915693831 h9 Qq (V 0x3e644c3902652c620a6e965f75e6a27205644c15c0504582) QdQ,Qa 2706903242329 68719580161 h9 Qq (V 0x6666cf60c7107e91e5064) QNU,Qa 1924758913024 1649275977728 h9 Qq (V 0x12606802728e1da19441135d317) QO,Qa 3649765928967 1378701299719 h9 Qq (V 73017280579368) Qro,Qa 3782842790083 412333641731 h9 Qq (V 0x6267696686a46e518d2df1e820126800c15e06608c0cd) Qrp,Qa 3782842790083 2473917943811 h9 Qq (V 0x6267656686a46e918d2c71e820125f00c14d06608c0de) Qrp,Qa 3782842790083 2611356897283 h9 Qq (V 0x3a66a85242258294c1480) QNZ,Qa 3787204882887 279189672199 h9 Qq (V 316991783185056100) QOb,Qa 3791566975691 2680210624515 h9 Qq (V 263014735455359140) QOk,Qa 3794838545294 485465571590 h9 Qq (V 0x6267696686e572418d2df1e826828100f1610650e812830e46035a3c8402) Qrb,Qa 4268243055040 828946272512 h9 Qq (V 316991783185057255) QOm,Qa 4334780961093 3715163771141 h9 Qq (V 0x4268a71242a85a572930e79400219a48862080851a) Qrq,Qa 4351142741268 1997432505604 h9 Qq (V 0x4268a91252a45a77283267a90241a54a7628088) Qrq,Qa 2552284352521 2267742769153 h9 Qq (V 0x12606902428f1e118340c35e324) QO]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QOw:N a9 (B 4091) 14 (B 4091):=QQ 4091 6 Qq (QD Qq) QOv (by decide +kernel) (by decide +kernel)
-abbrev QM:List Nat:=[68719476799,274878164992,Qds,1100568592384,Qdt,1090785345,2181570690,4363141380,8726282760,Qdu,u_8]
-def QOx:=zP 477 Qpm
-def QOy:=zB ⟨25088061463,477,10,4585246727,20502814736,QJ,32,32,[(Qcl,10)]⟩ (E QOx a3)
-abbrev QOz:List (QN (Qk 6) QM):=[Qa 481036407889 206158500865 h9 QM (V 0x5e55264e414608c04044a390344) Qg,Qa 755915555141 687195029765 h9 QM (V 0x5e55244e7146080052448380364) Qg,Qa 1030797743445 274882450693 h9 QM (V 0x76514644a5c86640403444c26a709239662600c310496) QoY,Qa 1855647384397 618628645125 h9 QM (V 0x7e56680644e7849786808) QcH,Qa 1855647384397 1168384459013 h9 QM (V 0x7e56670644e88496d5786612808694) QcH,Qa 1855800739222 1649540596998 h9 QM (V 42128871687527) QdP,Qa 3183650100544 2203322766592 h9 QM (V 0x7e56460484ca8676d20d45567a660c00e4908296a60a9522) QcH,Qa 755918701649 206162887681 h9 QM (V 0x5e55274e414609204044a396344) Qg,Qa 1305753944389 1236967358725 h9 QM (V 0x5e55244e814608005844838035a) Qg,Qa 1855545147847 1855443435783 h9 QM (V 0x3a54683e73246877596d36015065c15524800881470c6008) QeL,Qa 2130406039942 1992865366278 h9 QM (V 0x8a57282a65a74248c77592cd5d344180820e382) QeM,Qa Qbz 549773398279 h9 QM (V 0x7e56681e63644e78e67682e44415e788671828c40059280820e382) QqG,Qa Qbz 824651305223 h9 QM (V 0x8e57681644665e77c7786808) QeJ,Qa 2130474214026 343734255618 h9 QM (V 0x7652e81674665e464705368921b09538f503) Qay,Qa 2130934389093 1718012498181 h9 QM (V 0x8a51267284245a77cb05165d3454d778600c80808e) QOy,Qa 2977491584341 4299425029 h9 QM (V 0x2e58e9164767612716694) QcG,Qa 1305720389827 137455730691 h9 QM (V 0x7256686a48877e8801106058080) Qan,Qa 1305955271761 206443643905 h9 QM (V 0x5e55284e414609804044a39c344) Qg,Qa 2130695779799 69009757447 h9 QM (V 0x7e53460484ca8682593d80da55c7a600e4908a7114824) QqH]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QOA:N a9 (B 4093) 14 (B 4093):=QQ 4093 6 QM (QD QM) QOz (by decide +kernel) (by decide +kernel)
-abbrev Qab:List Nat:=[137438957504,274878164992,Qds,1100568592384,Qdt,1090785345,2181570690,4363141380,8726282760,Qdu,u_8]
-def QOB:=zM Qdd 412 (V 11007742478) QaA
-def QOC:=zP 2460 QOB
-def QOD:=zB ⟨Qby,2460,9,4576722944,54325682176,Qz,32,32,[(Qdd,9)]⟩ (E QOC a3)
-abbrev QOE:List (QN (Qk 6) Qab):=[Qa 481036407889 206158500865 h9 Qab (V 0x5e45264e514409004a44038c346) Qg,Qa 755919488276 618479486212 h9 Qab (V 0x5e45254e714408a05644a388365) Qg,Qa 893355859978 343600037890 h9 Qab (V 0x5e45274e614309504f44f3a6) Qg,Qa 1030795879310 2670854 h9 Qab (V 0x2e41832812028e578988780216600f10d08e767615713694) QcG,Qa 1030799074970 1030799066114 h9 Qab (V 0x3a44653e63276837496e66155045ca5504960811470cd013) QeL,Qa 1580665434567 137455751431 h9 Qab (V 0x8a47014025807e835a4d88e675a44e5cc825687388506) QOD,Qa 481036349635 412316864515 h9 Qab (V 0x1240650262a518d426) QO,Qa 1718089154566 1649267965958 h9 Qab (V 0x1240680272821da194428359313) QO,Qa Qbz 274895491335 h9 Qab (V 0x7a48e87e58678266017596476d368d00214d0480d408e30e4483463d2) QqZ,Qa Qbz 549773398279 h9 Qab (V (Nat.lor (Nat.shiftLeft 0x3646687e51e64e74417688e62e45e738280820 64) 2594198216545715602)) QeO,Qa Qbz 824651305223 h9 Qab (V 100335396273415655) Qex,Qa 481036437016 68719576064 h9 Qab (V 0x7246656a68837c980f04a090) Qan,Qa 1305720389827 1236967358467 h9 Qab (V 0x1240650282a5199428359318) QO,Qa 1443209699334 1374389551110 h9 Qab (V 0x1240680262a81d918d40235a30e) QO]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QOF:N a9 (B 4094) 14 (B 4094):=QQ 4094 6 Qab (QD Qab) QOE (by decide +kernel) (by decide +kernel)
-abbrev QB:List Nat:=[63,4032,258048,16515072,Qct,Qcu,Qdj,Qdk,Qcv,Qdl,Qcw,u_5]
-def QOG:=zP 919 QpG
-def Qrr:=zB ⟨238609294,919,9,136888582,101720712,Qag,32,32,[(3728270,9)]⟩ (E QOG a3)
-def QOH:=zM u_o 403 Qmm QP
-def QOI:=zP 1431 QOH
-def QOJ:=zM u_n 405 Qmn QA
-def QOK:=zP 1431 QOJ
-def QOL:=zM 40970 133 (V 1324111) Qh
-def QOM:=zP 1431 QOL
-def QON:=zM u_r 145 (V 5423608665) Qh
-def QOO:=zP 1431 QON
-def QOP:=zM u_f 274 Qmo Qh
-def QOQ:=zP 1431 QOP
-def QOR:=zM 201375756 277 Qmp QF
-def QOS:=zP 1431 QOR
-def QOT:=zM 201376512 278 Qmq QF
-def QOU:=zP 1431 QOT
-def QOV:=zM u_d 1159 (V 11963479119) QdT
-def QOW:=zP 1431 QOV
-def QOX:=zB QdF (E QOI (E QOK (E QOM (E QOO (E QOQ (E QOS (E QOU (E QOW a3)))))))) QvD
-def QOY:=zP 1495 QOX
-def Qrs:=zB ⟨520222687,1495,10,419550471,100672216,QJ,32,32,[(503441310,10)]⟩ (E QOY a3)
-def QOZ:=zM 45067 705 Qms QF
-def QPa:=zP 971 QOZ
-def QPb:=zM 57358 897 Qmt QF
-def QPc:=zP 971 QPb
-def QeT:=zM 1863680 456 Qmu QF
-def QPd:=zP 971 QeT
-def QPe:=zB ⟨3994575,971,8,2937095,1057480,QR,QY,145635,[(45067,5),(57358,5),(1863680,5)]⟩ (E QPa (E QPc (E QPd a3)))
-def QPf:=zM Qdc 1513 Qmv QPe
-def QPg:=zP 1515 QPf
-def Qrt:=zM 77843 1217 Qmw QF
-def QPh:=zP 1483 Qrt
-def Qru:=zM 90134 1409 Qmx QF
-def QPi:=zP 1483 Qru
-def QPj:=zP 1483 QeT
-def QeU:=zM 5857280 1416 Qmy QF
-def QPk:=zP 1483 QeU
-def QPl:=zB ⟨6125015,1483,8,u_j,1056976,QbW,QU,9320675,[(77843,5),(90134,5),(1863680,5),(5857280,5)]⟩ (E QPh (E QPi (E QPj (E QPk a3))))
-def QPm:=zP 1515 QPl
-def QPn:=zP 1514 QeU
-def QdU:=zB ⟨u_K,398,5,9060608,1058944,u_3,0,0,[]⟩ a3
-def QPo:=zM u_X 458 Qmz QdU
-def QPp:=zP 1514 QPo
-def QPq:=zB ⟨3994560,970,6,2937088,1057472,QG,0,0,[]⟩ a3
-def QPr:=zM 24702185472 1512 QmA QPq
-def QPs:=zP 1514 QPr
-def QdV:=zB ⟨5059795,1223,6,5051395,8400,u_M,0,0,[]⟩ a3
-def QPt:=zM 22554170688 1386 QmB QdV
-def QPu:=zP 1514 QPt
-def QPv:=zB ⟨Qdf,1514,8,4300035328,20402151616,Qe,QU,8788131,[(5857280,5),(u_X,6),(24702185472,7),(22554170688,7)]⟩ (E QPn (E QPp (E QPs (E QPu a3))))
-def QPw:=zP 1515 QPv
-def QPx:=zM 73746 1153 (V 5591335748) Qh
-def QPy:=zP 1515 QPx
-def QPz:=zM 1597440 392 QmC Qh
-def QPA:=zP 1515 QPz
-def QPB:=zP 1515 Qrt
-def QPC:=zP 1515 Qru
-def QPD:=zP 1515 QeT
-def QPE:=zP 1515 QeU
-def QPF:=zM Qdg 1385 QmD QdV
-def QPG:=zP 1515 QPF
-def QPH:=zB Qae (E QPg (E QPm (E QPw (E QPy (E QPA (E QPB (E QPC (E QPD (E QPE (E QPG a3)))))))))) QvH
-def QPI:=zP 1531 QPH
-def QPJ:=zB ⟨25088062935,1531,11,4585248007,20502814928,QcA,32,32,[(Qcp,11)]⟩ (E QPI a3)
-def QPK:=zP 1371 QaV
-def QeV:=zM u_w 265 (V 18639758164) Qh
-def QPL:=zP 1371 QeV
-def QeW:=zM u_b 266 QmK Qh
-def QPM:=zP 1371 QeW
-def QeX:=zM u_e 346 QmL QdT
-def QPN:=zP 1371 QeX
-def QPO:=zM 886046772 1305 QmM QdT
-def QPP:=zP 1371 QPO
-def QdW:=zB ⟨u_h,1363,6,285213957,603981936,u_4,0,0,[]⟩ a3
-def QPQ:=zP 1371 QdW
-def Qrv:=zB ⟨620759397,339,4,16777477,603981920,u_3,0,0,[]⟩ a3
-def QPR:=zM 822086769 1107 QmN Qrv
-def QPS:=zP 1371 QPR
-def QeY:=zB QaQ (E QPK (E QPL (E QPM (E QPN (E QPP (E QPQ (E QPS a3))))))) QvJ
-def QPT:=zP 1499 QeY
-def Qrw:=zB ⟨937168375,1499,10,298583303,638585072,Ql,32,32,[(u_9,10)]⟩ (E QPT a3)
-def QPU:=zM 7866270 1923 QmQ QeD
-def QPV:=zP 1939 QPU
-def QPW:=zB ⟨u_B,1939,9,409470214,101712536,Qe,32,32,[(7866270,9)]⟩ (E QPV a3)
-def QPX:=zM u_o 899 QmR QP
-def QPY:=zP 1931 QPX
-def QPZ:=zP 1931 QeC
-def QQa:=zM 374867350 1419 QmS QaV
-def QQb:=zP 1931 QQa
-def QQc:=zM u_r 641 (V 5792707395) Qh
-def QQd:=zP 1931 QQc
-def QQe:=zP 1931 QpE
-def QQf:=zM u_T 1153 (V 5792711492) Qh
-def QQg:=zP 1931 QQf
-def QQh:=zP 1931 QeB
-def QQi:=zB ⟨u_B,1931,9,409470214,101712536,Qe,u_5,2582979680418,[(u_o,7),(u_A,7),(374867350,8),(u_r,4),(u_f,4),(u_T,4),(u_c,4)]⟩ (E QPY (E QPZ (E QQb (E QQd (E QQe (E QQg (E QQh a3)))))))
-def QQj:=zP 1935 QQi
-def QQk:=zB ⟨511305630,1935,10,409584902,101720728,QJ,32,32,[(u_B,10)]⟩ (E QQj a3)
-def QQl:=zP 1883 QeY
-def QQm:=zB ⟨1039404925,1883,10,434373893,605031032,Ql,32,32,[(u_9,10)]⟩ (E QQl a3)
-def QQn:=zM Qbv 920 QmT QP
-def QQo:=zP 1945 QQn
-def QQp:=zB ⟨u_s,1937,7,402654470,100663960,u_4,0,0,[]⟩ a3
-def QQq:=zP 1945 QQp
-def QQr:=zM 1170 1153 (V 5490647876) Qh
-def QQs:=zP 1945 QQr
-def QQt:=zM 1573248 392 QmU Qh
-def QQu:=zP 1945 QQt
-def QQv:=zM 3146496 776 QmV Qh
-def QQw:=zP 1945 QQv
-def QQx:=zM u_f 784 QmW Qh
-def QQy:=zP 1945 QQx
-def QQz:=zM 7341852 1801 QmX QdU
-def QQA:=zP 1945 QQz
-def QQB:=zB ⟨u_B,1945,9,409470214,101712536,Qe,u_5,2445540743266,[(Qbv,7),(u_s,8),(1170,4),(1573248,4),(3146496,4),(u_f,4),(7341852,6)]⟩ (E QQo (E QQq (E QQs (E QQu (E QQw (E QQy (E QQA a3)))))))
-def QQC:=zP 1949 QQB
-def QQD:=zB ⟨511305630,1949,10,409584902,101720728,QJ,32,32,[(u_B,10)]⟩ (E QQC a3)
-def QQE:=zM 117440967 466 QmY QeE
-def QQF:=zP 470 QQE
-def QcK:=zB ⟨117469639,470,7,16797959,100671680,QG,32,33,[(117440967,6)]⟩ (E QQF a3)
-def QQG:=zM 654471207 2453 QmZ QcK
-def QQH:=zP 2455 QQG
-def QQI:=zM 83886400 274 Qna Qh
-def QQJ:=zP 2455 QQI
-def QQK:=zM 83886405 275 Qnb QF
-def QQL:=zP 2455 QQK
-def QQM:=zM u_t 278 Qnc QF
-def QQN:=zP 2455 QQM
-def QQO:=zM 587345955 2197 Qnd QeE
-def QQP:=zP 2455 QQO
-def QQQ:=zB ⟨654473664,2514,6,16929024,637544640,QG,0,0,[]⟩ a3
-def QQR:=zM 587348195 2199 Qne QQQ
-def QQS:=zP 2455 QQR
-def QQT:=zB QL (E QQH (E QQJ (E QQL (E QQN (E QQP (E QQS a3)))))) QvP
-def QQU:=zP 2967 QQT
-def QQV:=zB ⟨788724719,2967,10,151179527,637545192,QE,32,32,[(u_7,10)]⟩ (E QQU a3)
-def QQW:=zP 463 Qh
-def QQX:=zP 463 QeV
-def QQY:=zP 463 QeW
-def QQZ:=zB ⟨10385895,463,8,9326855,1059040,QR,QY,149796,[(u_i,4),(u_w,4),(u_b,4)]⟩ (E QQW (E QQX (E QQY a3)))
-def QRa:=zP 479 QQZ
-def QRb:=zB ⟨664537575,475,8,25952519,638585056,Qz,0,0,[]⟩ a3
-def QRc:=zP 479 QRb
-def QRd:=zP 478 QdU
-def QRe:=zP 478 QeX
-def QRf:=zB ⟨13315250,1167,6,13304834,10416,QG,0,0,[]⟩ a3
-def QRg:=zM u_L 350 Qnn QRf
-def QRh:=zP 478 QRg
-def QRi:=zB ⟨647653760,414,6,9060608,638593152,QG,0,0,[]⟩ a3
-def QRj:=zP 478 QRi
-def QRk:=zB ⟨u_x,478,8,26104064,638593216,Qz,QU,8788130,[(u_K,6),(u_e,6),(u_L,7),(647653760,7)]⟩ (E QRd (E QRe (E QRh (E QRj a3))))
-def QRl:=zP 479 QRk
-def QRm:=zP 471 Qh
-def QRn:=zP 471 Qrv
-def Qrx:=zB ⟨u_7,471,8,16929031,637544672,Qz,2080,2276,[(u_i,4),(620759397,5)]⟩ (E QRm (E QRn a3))
-def QRo:=zP 479 Qrx
-def QRp:=zP 479 Qh
-def QRq:=zP 479 QeV
-def QRr:=zP 479 QeW
-def QRs:=zP 479 QF
-def QRt:=zM 9584676 269 Qno QF
-def QRu:=zP 479 QRt
-def QRv:=zP 479 QdU
-def QRw:=zP 479 QeX
-def QRx:=zB Qaf (E QRa (E QRc (E QRl (E QRo (E QRp (E QRq (E QRr (E QRs (E QRu (E QRv (E QRw a3))))))))))) QvT
-def QRy:=zM 922975735 3541 Qnv QRx
-def QRz:=zP 3573 QRy
-def QRA:=zB ⟨59978776055,3573,11,4580398343,55398377712,QbV,32,32,[(922975735,11)]⟩ (E QRz a3)
-def QRB:=zP 2525 QP
-def Qry:=zM u_D 2392 (V 33879872727) QP
-def QRC:=zP 2525 Qry
-def QRD:=zM 41886314535 2509 Qnw QeQ
-def QRE:=zP 2525 QRD
-def QRF:=zM u_p 2517 Qnx Qrx
-def QRG:=zP 2525 QRF
-def QRH:=zP 2525 QcI
-def QRI:=zP 2525 QdS
-def QRJ:=zM Qcj 2312 Qny Qh
-def QRK:=zP 2525 QRJ
-def QRL:=zB ⟨u_C,2525,10,4321071111,38219554848,Ql,u_5,2652788627683,[(u_Y,7),(u_D,7),(41886314535,9),(u_p,9),(u_Z,4),(u_H,4),(Qcj,4)]⟩ (E QRB (E QRC (E QRE (E QRG (E QRH (E QRI (E QRK a3)))))))
-def QRM:=zP 3037 QRL
-def QRN:=zP 3037 Qrg
-def QRO:=zB ⟨51266908207,3037,11,4457418759,46809489448,QaO,2080,2080,[(u_C,11),(16361779215,11)]⟩ (E QRM (E QRN a3))
-def QRP:=zM 374956054 413 Qnz QeD
-def QRQ:=zP 2461 QRP
-def QRR:=zB ⟨920346678,2461,9,281755654,638591024,Qe,32,32,[(374956054,9)]⟩ (E QRQ a3)
-def QRS:=zM u_e 2392 QnA QP
-def QRT:=zP 3417 QRS
-def QRU:=zM 1311040 328 QnB Qh
-def QRV:=zP 3417 QRU
-def QRW:=zM u_b 2312 QnC Qh
-def QRX:=zP 3417 QRW
-def QRY:=zM 4457553 1097 QnD QaB
-def QRZ:=zP 3417 QRY
-def QSa:=zM 83886405 337 QnE QaB
-def QSb:=zP 3417 QSa
-def QSc:=zM u_G 1105 QnF QaB
-def QSd:=zP 3417 QSc
-def QSe:=zM 1365 1345 QnG QF
-def QSf:=zP 3417 QSe
-def QSg:=zM 5506368 1352 QnH QF
-def QSh:=zP 3417 QSg
-def QSi:=zM 13634816 3336 QnI QF
-def QSj:=zP 3417 QSi
-def QSk:=zB ⟨u_9,3417,9,298059013,u_P,Qe,Qcm,QnJ,[(u_e,7),(1311040,4),(u_b,4),(4457553,5),(83886405,5),(u_G,5),(1365,5),(5506368,5),(13634816,5)]⟩ (E QRT (E QRV (E QRX (E QRZ (E QSb (E QSd (E QSf (E QSh (E QSj a3)))))))))
-def QSl:=zP 3421 QSk
-def QSm:=zB ⟨903306613,3421,10,298276101,u_P,Qbl,32,32,[(u_9,10)]⟩ (E QSl a3)
-def QSn:=zM 920346678 3469 QnK QeY
-def QSo:=zP 3501 QSn
-def QSp:=zB ⟨58902405174,3501,10,4576722950,54325682224,QE,32,32,[(920346678,10)]⟩ (E QSo a3)
-def QSq:=zM Qbo 3155 QnL QcK
-def QSr:=zP 3443 QSq
-def QSs:=zM Qbp 3347 QnM QcK
-def QSt:=zP 3443 QSs
-def QSu:=zM 40349356069 2417 QnN QcK
-def QSv:=zP 3443 QSu
-def QSw:=zM 56707206400 3378 QnO QcK
-def QSx:=zP 3443 QSw
-def QSy:=zB ⟨27262977625,1635,6,419431425,26843546200,QG,0,0,[]⟩ a3
-def QSz:=zM 52613553265 3171 QnP QSy
-def QSA:=zP 3443 QSz
-def QSB:=zM 22900985877 1393 QnQ QdV
-def QSC:=zP 3443 QSB
-def QSD:=zM 22900987200 1394 QnR QdV
-def QSE:=zP 3443 QSD
-def QSF:=zB QdG (E QSr (E QSt (E QSv (E QSx (E QSA (E QSC (E QSE a3))))))) QvU
-def QSG:=zP 3451 QSF
-def QSH:=zB ⟨57811623285,3451,11,4593243397,53218379888,QcA,32,32,[(57797729653,11)]⟩ (E QSG a3)
-def QSI:=zP 1507 QbF
-def QSJ:=zM u_v 1441 QnT QP
-def QSK:=zP 1507 QSJ
-def QSL:=zB ⟨Qdw,1506,7,4580181248,20501758144,QG,0,0,[]⟩ a3
-def QSM:=zP 1507 QSL
-def QSN:=zM 318767123 1217 QnU QF
-def QSO:=zP 1507 QSN
-def QSP:=zB ⟨u_E,1507,9,4580181255,20501758160,Qz,QU,9574560,[(Qcr,9),(u_v,7),(Qdw,8),(318767123,5)]⟩ (E QSI (E QSK (E QSM (E QSO a3))))
-def QSQ:=zM u_Q 3482 QnV QSP
-def QSR:=zP 3994 QSQ
-def QSS:=zM 238551054 920 QnW QA
-def QST:=zP 3994 QSS
-def QSU:=zP 3994 Qqs
-def QSV:=zM u_y 2840 QnX QP
-def QSW:=zP 3994 QSV
-def QSX:=zB ⟨1056444350,3994,10,417858822,638585528,QE,QU,9320672,[(u_Q,10),(238551054,7),(u_g,7),(u_y,7)]⟩ (E QSR (E QST (E QSU (E QSW a3))))
-def QSY:=zP 3547 Qre
-def QSZ:=zP 3419 Qry
-def QTa:=zM Qdh 3352 QnY QP
-def QTb:=zP 3419 QTa
-def QTc:=zP 3419 QdR
-def QTd:=zP 3419 Qrk
-def QTe:=zM Qdi 1298 QnZ QaB
-def QTf:=zP 3419 QTe
-def QTg:=zB ⟨5453905920,344,4,4312006656,1141899264,511,0,0,[]⟩ a3
-def QTh:=zP 3419 QTg
-def QTi:=zB QaR (E QSZ (E QTb (E QTc (E QTd (E QTf (E QTh a3)))))) QvW
-def QTj:=zP 3547 QTi
-def QTk:=zB ⟨59992968695,3547,11,4593550599,55399418096,QbV,2080,2080,[(QcX,11),(57811406197,11)]⟩ (E QSY (E QTj a3))
-def QTl:=Qbk (t:=u_j) (m:=357827925) (p:=1487) (V 0x1581060120922da28819421275c712616694) QdW (by decide +kernel)
-def QTm:=Qbk (t:=u_j) (m:=374867350) (p:=1487) (V 0x1591070130812da28819420175c701616687) QdW (by decide +kernel)
-def QTn:=Qbk (t:=u_j) (m:=374956054) (p:=1487) (V 0x15910d0130812da28e19420175c71061668d) QdW (by decide +kernel)
-def QTo:=Qbk (t:=u_j) (m:=119304640) (p:=1487) (V 0x2d924718d2131580cd00c09275a6d360e694) QcJ (by decide +kernel)
-def QTp:=Qbk (t:=u_j) (m:=318846163) (p:=1487) (V 0x2d924718d2011580cd00c08c75c6ca610684) QcJ (by decide +kernel)
-def QTq:=Qed Qd (E QTl (E QTm (E QTn (E QTo (E QTp a3))))) Qwl
-abbrev QTr:List (QN (Qk 6) QB):=[Qa 962307613582 687329034502 h9 QB (V 22117504359) Qrr,Qa 962311283584 412453748992 h9 QB (V 0x52768921b38f0954e56470655660e7) Qrr,Qa 1030796145615 206161367303 h9 QB (V 0x2671e718329520f0e604f00211408e6e566760f71368d3e436630e412) Qrs,Qa 1030796145615 618478227719 h9 QB (V 0x26518d2932010e600e1146e766560f7156a63e4412) Qrs,Qa 1605635933655 1447694173447 h9 QB (V 59730718524326) QPJ,Qa 2061592291230 1099518559494 h9 QB (V 0x76764968360f7152e520118d29316600e1145e8490) Qrw,Qa 2062087620510 962475328774 h9 QB (V 0x5284e75655a66846436c170220a1c9) QPW,Qa 2405769033955 2336479121411 h9 QB (V 0x12414605800c08c2a52c71d918d21872975961168d) QpD,Qa 1580939871703 69009671431 h9 QB (V 0x7656876137012e61942821680165e4) Qrw,Qa 2061592291230 1649274373382 h9 QB (V 112522345477928) QQk,Qa 2062095605790 550165397510 h9 QB (V 0x1650d910d0130812e625a28e1942017686dc71061668d5e755058f490519) QQm,Qa 2062095605790 1374799118342 h9 QB (V 33339266458280) QQD,Qa 3093131430765 3023807971589 h9 QB (V 0x1240690270a68867cb7898082a71c518322671865d61b) QpF,Qa 3161867873198 962207072518 h9 QB (V 0x1a91dd2452116256c168d02708f326) QQV,Qa 3230604131311 824784900359 h9 QB (V 0x2e91e51a42a72268e97e57a488982671b10340f) QRA,Qa 3230616449071 137601404935 h9 QB (V 0x8e97e68677a482565a0424573543d5312393) QRO,Qa 3643021462901 2542905853189 h9 QB (V 0x1287294245a61687684405c204a64b3464c80a96a8398528) QRR,Qa 3643035573568 343895659776 h9 QB (V 0x2e91691a861c00a4963102260a62a4128) QSm,Qa 3161108179886 2199034446086 h9 QB (V 0x7678c914344f5d56657c76a680872988b10340f595) QSp,Qa 3699943673205 3646725293317 h9 QB (V 77597782475686) QSH,Qa 3780508388800 2474199745792 h9 QB (V 0x1650e41280690a62c72467596d85d3552) QSX,Qa 3780508388855 275176490247 h9 QB (V 642183336764803110) QTk,Qa 1580554089943 u_j u_j QB (V 112520164173608) QTq]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QTs:N a9 (B 4095) 14 (B 4095):=QQ 4095 6 QB (QD QB) QTr (by decide +kernel) (by decide +kernel)
-abbrev QeZ:List ℕ:=[2015,2031,2039,2043,2045,2046,2047,3039,3055,3063,3067,3069,3070,3071,3551,3567,3575,3579,3581,3582,3583,3807,3823,3831,3835,3837,3838,3839,3935,3951,3959,3963,3965,3966,3967,3999,4015,4023,4027,4029,4030,4031,4063,4079,4087,4091,4093,4094,4095]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Qfa:a1 a9 h9 63989361400 Qea 0 0 14 []=true:=(by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma QdX:(m4 Qea 0 0 14 [] a9 (i8 a9 h9 [] Y)).all (fun s=>QeZ.any (fun m=>s.ws.map J.tt==B m))=true:=(by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma Th:b9 a9 14:=Td Qfa QbU QdX (E QoC (E QoG (E QoI (E QoO (E QoU (E Qpc (E QzW (E Qpn (E Qpo (E Qpr (E Qps (E Qpu (E Qpz (E QpR (E QpU (E QpX (E QpY (E QpZ (E Qqb (E Qqe (E QFi (E Qqg (E Qqi (E Qqj (E Qqo (E Qqp (E Qqq (E Qqt (E Qqy (E QqB (E QqC (E QqD (E QqE (E QqF (E QJw (E QqN (E QqO (E QqP (E QqV (E QqW (E QqX (E QLq (E Qrl (E QNj (E Qrn (E QOw (E QOA (E QOF (E QTs a3)))))))))))))))))))))))))))))))))))))))))))))))))
+abbrev Qki:=(V 24414205080404)
+abbrev Qkj:=(V 0x75f15e46005835a302)
+abbrev QJ:=18446744073709551615
+abbrev QaK:=0x7ffffffffffffffffffffffff
+abbrev Qh:zD:=⟨255652815,471,11,u_b,70574216,QaK,u_p,2513219238177,[(3994575,10),(2929344,7),(238551950,8),(255651855,9),(2622080,4),(221564941,7),(3993615,7)]⟩
+abbrev j_s:=Qbd Qh [127]
+abbrev j_t:=zS j_s 0 1
+abbrev j_u:=zG Qh 10 j_t
+abbrev j_v:=zS j_u 1 1
+abbrev j_w:=zG Qh 9 j_v
+abbrev j_y:=zS j_u 2 1
+abbrev j_z:=zG Qh 9 j_y
+abbrev j_B:=zS j_u 4 1
+abbrev j_C:=zG Qh 9 j_B
+abbrev j_E:=zS j_u 8 1
+abbrev j_F:=zG Qh 9 j_E
+abbrev j_H:=zS j_u 10 1
+abbrev j_I:=zG Qh 9 j_H
+abbrev j_K:=zS j_u 11 1
+abbrev j_L:=zG Qh 9 j_K
+abbrev j_N:=zS j_u 12 1
+abbrev j_O:=zG Qh 9 j_N
+abbrev j_Q:=zS j_u 14 1
+abbrev j_R:=zG Qh 9 j_Q
+abbrev j_T:=zS j_u 22 1
+abbrev j_U:=zG Qh 9 j_T
+abbrev Qkk:=(V 0x45c5d86453444c068b38a506)
+abbrev Qkl:=(V 0x68571161715908110d0132d920128e194)
+abbrev Qat:=9223372036854775807
+abbrev Qkm:=(V 0x15a45c5d865a0423444c068b08838a5066d80c63d6552)
+abbrev Qkn:=(V 0x61c2c520224318400a)
+abbrev Qko:=(V 0x2dd15a4581dd048346297114412)
+abbrev Qib:=(V 440275594309551254)
+abbrev Qic:=(V 439994119332836501)
+abbrev Qid:=(V 0x7181630a00e111e2e3220261280592)
+abbrev Qie:=(V 0x2c520224361c1847a200a496)
+abbrev Qif:=(V 0x6dc7181630a00e211e2e322025e280556592)
+abbrev Qah:=0xfffffffffffffffffffffffff
+abbrev Qig:=(V 0x6d871885e89e14b0880c610900a552592)
+abbrev Qih:=(V 440275595400069130)
+abbrev Qii:=(V 50792822608286)
+abbrev Qij:=(V 0x61c2e32202611a21630a00e100a)
+abbrev Qby:=0xfffffffffffffffffffffffffffffffffffffff
+abbrev Qik:=585610922974906400
+abbrev Qil:=694841082093377698
+abbrev Qim:=(V 474124214658707653)
+abbrev Qin:=(V 330500353392394250)
+abbrev Qio:=(V 71963587399746)
+abbrev Qip:=(V 71963587424328)
+abbrev Qiq:=(V 492987367423758923)
+abbrev Qir:=(V 0x2e31632200a049661c1a200a)
+abbrev Qis:=(V 102344998838401)
+abbrev QS:=1152921504606846975
+abbrev Qit:=(V 0x14445c5d004235a4ce)
+abbrev Qiu:=(V 0x16245c5d006035a4ce)
+abbrev Qiv:=(V 0x41188b105717786612808694)
+abbrev Qiw:=(V 0x6d77166130c500124b187)
+abbrev Qix:=(V 0x5d12dd15d4ce1da04835458c298106412)
+abbrev Qiy:=(V 0x6d170e6100dd11a00e2632a01a2)
+abbrev Qiz:=(V 0x74b8cb2c538c68681820040c700886282)
+abbrev QiA:=(V 102343937106772)
+abbrev QiB:=(V 419166631262527490)
+abbrev QiC:=18014398509481983
+abbrev QiD:=(V 0x2e31632200a031061c1a200a496)
+abbrev QiE:=(V 0x74b8c538c68680021870a884)
+abbrev QiF:=(V 419164982028550154)
+abbrev QiG:=(V 102329160876056)
+abbrev QiH:=(V 0x5d12c515d49018401c)
+abbrev QiI:=(V 0x30e2dd1d919a29c608002)
+abbrev QiJ:=(V 0x4582d915a34604800e)
+abbrev QiK:=(V 0x4582dd75915a3461d904830019a608002)
+abbrev QiL:=(V 0x4588d92da38068580120240c71888d280)
+abbrev QiM:=(V 72032407543880)
+abbrev QiN:=(V 0x6d870c6000d910d00125d291185)
+abbrev QiO:=(V 0x61118d00e64b04815a)
+abbrev Qbz:=0xffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+abbrev QiP:=(V 0x8c574b5d178460a49080168750d)
+abbrev QiQ:=(V 0x8c55d178461c49080169950d)
+abbrev QiR:=(V 0x7456846c160020a24709c0d9)
+abbrev QiS:=(V 0x22dd29c1d919a60830e)
+abbrev QiT:=(V 525628573283811456)
+abbrev QiU:=(V 0x2c51842802027a261c)
+abbrev QiV:=(V 0x8c51444405c27cb04a3464c8802096392)
+abbrev QiW:=(V 0x8c51444415c27cb04a3474c8802096388)
+abbrev QiX:=(V 199601091042157580)
+abbrev QiY:=(V 18653710098965395)
+abbrev QiZ:=(V 93806989728298176)
+abbrev Qja:=(V 93806989761852610)
+abbrev Qjb:=(V 0x14d44e5cc0533544d2)
+abbrev Qjc:=(V 22902074585940)
+abbrev Qjd:=(V 0x3453c13003821cb24b0510c54d7557)
+abbrev Qde:=0x7ffffffffffffffffffffff
+abbrev Qje:=(V 0x75a6c870e6021590c710d0012da25a291199)
+abbrev Qjf:=(V 155753102738694)
+abbrev Qjg:=(V 529811659767420165)
+abbrev Qjh:=(V 0x68520138208065d1dd3450587632df46015e62019e300)
+abbrev Qji:=(V 0x68520138064b346458)
+abbrev Qjj:=(V 0x7456846c16022c521c25918408a0c701c)
+abbrev Qjk:=(V 0x8c97475c878360148281b699519)
+abbrev Qjl:=(V 154584603276570)
+abbrev Qjm:=(V 200713873495790620)
+abbrev Qjn:=(V 24414054122324)
+abbrev Qjo:=(V 567862941871767643)
+abbrev Qjp:=(V 0x8cb14744a5c87c73444c2808396)
+abbrev Qjq:=(V 0x74b68760a2c52011845d150d490)
+abbrev QbA:=72057594037927935
+abbrev Qjr:=(V 0x5d158c48e14b1060082dd29819a)
+abbrev Qjs:=(V 0x5d159048e0022dd29c19a)
+abbrev Qjt:=(V 0x16110305b00f2df29b1d918d46040235a30e)
+abbrev Qju:=(V 156204794181077)
+abbrev Qjv:=(V 0x1612e375f4602616c13c21df35a)
+abbrev Qjw:=(V 0x8e275f5e078460148281c699519)
+abbrev Qjx:=(V 151805676860821)
+abbrev Qjy:=(V 0x89a7085827d96474c181b689503)
+abbrev Qjz:=(V 155753153045763)
+abbrev QjA:=(V 99999965685040334)
+abbrev QjB:=(V 0x8da5c844e81b50938f)
+abbrev QjC:=(V 0x6a121b38f09565f1df0536e02610d4)
+abbrev QjD:=(V 0x76164370f2e31c526129115f10d)
+abbrev QjE:=(V 0x7e37a165d61b4d7495)
+abbrev QjF:=10293807837231331
+abbrev Ql:zD:=⟨8255455,1486,11,u_c,3510488,Qah,9150170671482912,QjF,[(7604061,8),(7866270,8),(6657625,8),(7190235,10),(650,4),(585,4),(3933135,9),(7720989,7),(45771,7)]⟩
+abbrev QbB:=Qbd Ql [127]
+abbrev Qdj:=zS QbB 0 1
+abbrev Qbg:=zG Ql 10 Qdj
+abbrev Qdk:=zS Qbg 0 1
+abbrev Qdl:=zG Ql 9 Qdk
+abbrev Qdm:=zS Qbg 6 1
+abbrev Qdn:=zG Ql 9 Qdm
+abbrev Qdo:=zS Qbg 10 1
+abbrev Qdp:=zG Ql 9 Qdo
+abbrev QjG:=(V 0x5ce50d4cf14d08f05544f395343)
+abbrev Qdq:=(V 0x6946d361724718b08e0cd011)
+abbrev Qdr:=(V 0x5ce2cd44f213395349)
+abbrev Qds:=(V 418294717488046915)
+abbrev Qdt:=(V 0x5ce1544424cf055343)
+abbrev Qdu:=(V 0x5ce1544484cf055349)
+abbrev Qdv:=(V 0x39c51a21b0983444d81c30403ca55b0c6)
+abbrev Qdw:=(V 0x3962150923444d21c30403ca0c6)
+abbrev Qdx:=(V 0x39050421c0964c11d93d055625a0c4)
+abbrev Qdy:=(V 0x38a50421c0963474c11d93dc55625a0c4)
+abbrev Qdz:=(V 77692797593355278)
+abbrev QdA:=(V 0x1140570132881cb18b402345317)
+abbrev QdB:=(V 0x11405301728818b40e311)
+abbrev QdC:=(V 0x1140570162821c519440834b302)
+abbrev QdD:=(V 0x6942173930966541dd35405c6d62453dc0c4)
+abbrev QdE:=(V 0x8947175927da65d4d880868b506)
+abbrev QdF:=0x3fffffffffffffffffffffffffffffffffffff
+abbrev QdG:=(V 0x5045dc4ca49068564b61120118d00e)
+abbrev QdH:=(V 0x5ce1544604cc05235e)
+abbrev QdI:=(V 0x5ce1544604e004e363)
+abbrev QdJ:=(V 0x5ce15a4604cc05835e)
+abbrev QbC:zD:=⟨233016,1542,7,u_g,101416,262143,0,0,[]⟩
+abbrev QdK:=zL QbC []
+abbrev QdL:=(V 0x5db50358f49515908110d0132da20128e183)
+abbrev QdM:=(V 0x45b36130f4152d91df1a129366361b71715a06000e114)
+abbrev QdN:=(V 72238566084704)
+abbrev QdO:=(V 76348449440974)
+abbrev QdP:=(V 0x5db143455519081393)
+abbrev QdQ:=(V 103015919187226)
+abbrev QdR:=(V 0x5db76114351969f081)
+abbrev QaA:zD:=⟨50176122926,2477,11,4440375302,45735747624,Qah,u_z,169778557622435,[(u_N,8),(u_r,9),(50176122880,10),(13086228480,4),(170393610,5),(201375756,5),(738197548,5),(10905190410,5)]⟩
+abbrev Qcs:=zL QaA []
+abbrev QdS:=zS Qcs 0 1
+abbrev QdT:=zG QaA 10 QdS
+abbrev QdU:=(V 145791783827464)
+abbrev QdV:=(V 0x39550321b08f3434cf1da055259)
+abbrev QdW:=(V 0x38f50321b0954c11d925a)
+abbrev QdX:=(V 0x11a05b0182881c9402343318)
+abbrev QdY:=(V 0x11a05b01c2821c319a408349302)
+abbrev QdZ:=(V 0x8da7595d8794613808687506)
+abbrev Qea:=(V 0x8da7595db794613495808687509)
+abbrev Qeb:=(V 155753153070345)
+abbrev Qec:=(V 155753169822980)
+abbrev Qbh:=0xffffffffffffffffffffffff
+abbrev QaB:zD:=⟨528222175,1739,11,426509575,101712600,Qbh,u_p,2722599422179,[(u_s,8),(u_A,8),(119275968,7),(238551936,7),(u_B,4),(201327360,4),(335544340,4)]⟩
+abbrev Qct:=zL QaB []
+abbrev Qed:=zS Qct 0 1
+abbrev Qee:=zG QaB 10 Qed
+abbrev Qef:=(V 0x68364960f7155044ca49020118d00e)
+abbrev Qeg:=(V 0x72066369e89e7dd818114057092)
+abbrev Qeh:=(V 0x7206636a27dd114057096)
+abbrev Qei:=(V 0x5e058848215e1062e2)
+abbrev Qej:=(V 0x5e051a58848215e0981062e221c)
+abbrev Qek:=(V 0x3882203464d21de0403ca5562620c4)
+abbrev Qel:=(V 252821930604531791)
+abbrev Qem:=(V 0x6946c8602215183092)
+abbrev Qen:=(V 0x6946c860221724b1850920c5)
+abbrev Qeo:=(V 0x7da79480865d61768b4d7506)
+abbrev Qep:=(V 0x7da79480265d6176854db495503)
+abbrev Qeq:=(V 0x2022c524361c49618400a)
+abbrev Qer:=(V 37395796201886)
+abbrev Qes:=(V 0x2202e36dc5562620c419e)
+abbrev Qet:=(V 0x2200a02e31636d855225e0c661c4961a200a)
+abbrev Qeu:=(V 0x2200a02e31632610e161c4961a200a)
+abbrev Qev:=(V 440262195102105610)
+abbrev Qew:=(V 494307452735054020)
+abbrev Qex:=(V 0x6d861c22025e1a20a00e200a)
+abbrev Qey:=(V 0x61c2202611a20a00e100a)
+abbrev Qez:=(V (Nat.lor (Nat.shiftLeft 29632802329068161 64) 6379762497151328790))
+abbrev QeA:=(V 0x6e0708602889783106)
+abbrev QeB:=(V 0x3932150963474d51c904a3ca5562430c4)
+abbrev QeC:=(V 0x68621838c0926470536d82463cc0d4)
+abbrev QeD:=(V 0x68621838009264b1dd3450576d82463d20d4)
+abbrev QeE:=(V 0x8cd44e5d07d935a4dc801382504)
+abbrev QeF:=(V 0x74d44c5ce6473464c8687398507)
+abbrev QeG:=(V 0x34638041220129364b611685717114)
+abbrev QeH:=(V 0x68621838c08064774b)
+abbrev QeI:=(V 0x74644c5c06474c168b38c505)
+abbrev QeJ:=(V 0x7466d870c6001470d910d001246291187)
+abbrev QeK:=(V 22421105312596)
+abbrev QeL:=(V 0x18d61100e49064b0484ca15a5dc504)
+abbrev QeM:=(V 0x5c85074ca14708a05644a396344)
+abbrev QeN:=(V 0x5c85064ca15a09805c458380344)
+abbrev QeO:=(V 0x7086476868867c7818114053092)
+abbrev QeP:=(V (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 2310842592780249142 64) 5287268849137536841) 64) 400267245193847053))
+abbrev QeQ:=(V 0x7c578480165d61c69d4d149050d)
+abbrev QeR:=(V 0x7c578480164b60a6874d149050d)
+abbrev QeS:=(V 0x7c578380165d61b69d4d148f50d)
+abbrev QeT:=(V 0x7c378480164960a6874db49c509)
+abbrev QeU:=(V 0x7c378480164960a6874cf49050d)
+abbrev Qcm:=(V 28457902682656)
+abbrev QeV:=(V 0x39851a21b09c3464db1c904a3c055c2430c4)
+abbrev QeW:=(V 0x3922150963464d51c904a3c05562430c4)
+abbrev QeX:=(V 0x40c10629258030e008194482)
+abbrev QeY:=(V 0x40c89e10671200a616088694)
+abbrev QeZ:=(V 0x5cc1464404d004a344)
+abbrev Qfa:=(V 0x5cc15e4524ce060354)
+abbrev Qfb:=(V 0x1464585cc04835a4ce)
+abbrev Qfc:=(V 0x58c4d148e2981dd19a400345302)
+abbrev Qfd:=(V 0x30e19a6020082dd74539021c68408a)
+abbrev Qfe:=(V 220141632677225181)
+abbrev Qff:=(V 0x5ce15a4424d005c344)
+abbrev Qfg:=(V 0x5ce15a4484cc058346)
+abbrev Qfh:=(V 0x40e11a28858201849809c51a)
+abbrev Qfi:=(V 0x38c68674b70a608080)
+abbrev Qfj:=(V 0x58c1062984125510cb25d3d74ce0481da354)
+abbrev Qfk:=(V 0x18d60e01144e2d975a15a392213694097)
+abbrev Qfl:=(V 0x5cc1464584ce04835a)
+abbrev Qfm:=(V 0x18d61149064b4ca5dc380201685504)
+abbrev Qfn:=(V 0x30218560144874768d)
+abbrev Qfo:=(V 0x5c215a4484c0058346)
+abbrev Qfp:=(V 0x30219a60800e4412d974714d)
+abbrev Qfq:=(V 0x8c14d05100e69e75f6636202202e31df19e)
+abbrev Qfr:=(V 0x58c11e2984125510e325d3d74ce0601da354)
+abbrev Qfs:=(V 309672922516162002)
+abbrev Qft:=(V 0x5924d74972981dd199400345301)
+abbrev Qfu:=(V 0x5924972981d919d40c311)
+abbrev Qfv:=(V 0x5924d74952801c518341835d31b)
+abbrev Qbi:=36028797018963967
+abbrev Qfw:=(V 0x48c5d14ce55065a6dc0420c43543d6)
+abbrev Qfx:=37479099070394009632
+abbrev Qfy:=43354080315540650210
+abbrev QaC:zD:=⟨1073741823,2013,13,u_d,724628113,Qbz,Qfx,Qfy,[(1056444350,11),(u_t,10),(664697280,10),(956538489,10),(12323823,10),(755161965,10),(237177,8),(604129536,5),(3640,5),(939527736,7),(14114165,8)]⟩
+abbrev Qcu:=zL QaC []
+abbrev Qfz:=zS Qcu 0 1
+abbrev QfA:=zG QaC 12 Qfz
+abbrev QfB:=(V 0x3805042013464ca3d855c2590da)
+abbrev QfC:=(V 639358939036913676)
+abbrev QfD:=(V 136858252384134)
+abbrev QfE:=(V 0x7d979a81b6476086894c1482503)
+abbrev QfF:=(V 0x8dd74b7d964779a60800230e)
+abbrev QfG:=(V 206353673432871951)
+abbrev QfH:=(V 0x74714944805b35a08f)
+abbrev QfI:=(V 0x8c77cb78680875914d05100c08e)
+abbrev QfJ:=(V 0x7476896082d921b1895c1503482)
+abbrev QfK:=(V 0x8c774b1494487d964b05b35a79a60800f30e)
+abbrev QfL:=(V 0x8df85e7a21470c600a0887596d861c)
+abbrev QfM:=(V 0x8df75f15e4607d905835a79a62000c30e)
+abbrev QfN:=(V 0x8df75f1624607d905c35a79a62001030e)
+abbrev QfO:=(V 0x8df7de7a274764660a14d04c010)
+abbrev QaD:zD:=⟨33806219231,1782,11,u_n,4647371359,Qby,QG,39267485858,[(16357786575,9),(251720655,9),(30064887580,7),(25082033623,10),(218157888,7),(22548665685,7)]⟩
+abbrev Qcv:=zL QaD []
+abbrev QfP:=zS Qcv 0 1
+abbrev QfQ:=zG QaD 10 QfP
+abbrev QfR:=(V 0x6946c86022151830930c7001)
+abbrev QfS:=(V 0x6946c26082152431830960c400a)
+abbrev QfT:=(V 23382909608772)
+abbrev QfU:=(V 23383010259783)
+abbrev QfV:=(V 23382909604675)
+abbrev QfW:=(V 0x50355b58f4db0810d910d05b21b25a28e1d9)
+abbrev QfX:=(V 0x1544535d60483474ca)
+abbrev QfY:=(V 95777589607851216)
+abbrev QfZ:=(V 23383177986886)
+abbrev Qga:=(V 0x5034c148258021b1d919a29838f30f40f)
+abbrev Qgb:=(V 0x5034c248158021b1da199298395343302401)
+abbrev Qgc:=(V 90991277684094156)
+abbrev Qgd:=(V 0x1434425c00553544d2)
+abbrev Qge:=(V 0x1434415c005b3594d8)
+abbrev Qgf:=(V 0x1434425c005b35a4d8)
+abbrev Qgg:=(V 0xd404800e6d564969460f3d23465564ca504490)
+abbrev Qgh:=(V 53813950133397)
+abbrev Qgi:=(V 0x7456c170060214b0c710600825928219a)
+abbrev Qgj:=(V 523943773405999321)
+abbrev Qgk:=(V 0x7454405c264b3464c8685398505)
+abbrev Qgl:=(V 0x7456c16022c525919a0c7008)
+abbrev Qgm:=(V 0x14d05108e01075961c2df1e32201a25d3496)
+abbrev Qgn:=(V 0x8028c530f61b495783)
+abbrev Qgo:=(V 0x69e21838c08065f1df7632e362019e)
+abbrev Qgp:=(V 0x54858e4c20c710d28f)
+abbrev Qgq:=(V 0x7d979a81b61b6a14c1482503)
+abbrev Qgr:=(V 0x7d979a81c61c6a24c1482504)
+abbrev Qgs:=(V 23795645817667)
+abbrev QbD:zD:=⟨766958445,2839,9,u_C,632560232,Qde,u_9,141474,[(698781737,7),(221564941,7),(9853285,7)]⟩
+abbrev Qgt:=zL QbD []
+abbrev Qgu:=0x20820820820820820820
+abbrev Qgv:=0x25965965965965965962
+abbrev QH:zD:=⟨392000983,475,9,QT,290026516,QaK,Qgu,Qgv,[(391905303,7),(5059776,4),(357912576,4),(369188886,4),(91542,4),(318844947,4),(5591061,4),(87381,4),(374956032,4),(318846144,4),(352408896,4),(5858688,4),(5058579,4)]⟩
+abbrev QbE:=Qbd QH [127]
+abbrev Qgw:=zS QbE 0 1
+abbrev Qcw:=zG QH 8 Qgw
+abbrev Qgx:=zS Qcw 33 1
+abbrev Qgy:=zG QH 7 Qgx
+abbrev Qgz:=0x7ffffffffffffffffff
+abbrev Qcx:zD:=⟨392000983,1423,9,390944007,1056976,Qgz,32,33,[(357827925,8)]⟩
+abbrev Qkp:=zL Qcx []
+abbrev Qcn:=0xfffffffffffffffffffffffffffffffffff
+abbrev Qcy:zD:=⟨16777215,1991,10,382215,16395000,Qcn,32,32,[(16244605,10)]⟩
+abbrev Qkq:=zL Qcy []
+abbrev Qcz:zD:=⟨1057226751,3029,10,151179783,906046968,Qcn,32,32,[(1023663997,10)]⟩
+abbrev Qkr:=zL Qcz []
+abbrev QbF:zD:=⟨3994575,909,8,2937735,1056840,281474976710655,2080,2340,[(12480,4),(u_u,4)]⟩
+abbrev QgA:=zL QbF []
+abbrev QgB:=(V 348779056037483288)
+abbrev QgC:=(V 330779010182796049)
+abbrev QgD:=(V 0x4905d14ce54c61c65a6dc00a14b0480c63163543d0)
+abbrev QgE:=0x1ffffffffffffffffffffffffffffffffffffffffffffffffffff
+abbrev QbG:zD:=⟨68702961663,2035,11,u_i,29091693272,QgE,u_z,156374987860195,[(61203521145,8),(62277267130,8),(174762,5),(52613553216,5),(u_O,8),(63250345600,8),(973319866,8),(50164064302,8)]⟩
+abbrev QgF:=zL QbG []
+abbrev Qco:=0x7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_x:j_w.all (zF Qh 9)=true:=by
+ apply Qj [8,3,3,8,12]
+ refine ⟨?_,?_,?_,?_,?_,(show (List.drop 34 j_w).all (zF Qh 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_A:j_z.all (zF Qh 9)=true:=by
+ apply Qj [18,11]
+ refine ⟨?_,?_,(show (List.drop 29 j_z).all (zF Qh 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_D:j_C.all (zF Qh 9)=true:=by
+ apply Qj [19,3]
+ refine ⟨?_,?_,(show (List.drop 22 j_C).all (zF Qh 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_G:j_F.all (zF Qh 9)=true:=by
+ apply Qj [17,15]
+ refine ⟨?_,?_,(show (List.drop 32 j_F).all (zF Qh 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_J:j_I.all (zF Qh 9)=true:=by
+ apply Qj [11,5,14]
+ refine ⟨?_,?_,?_,(show (List.drop 30 j_I).all (zF Qh 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_M:j_L.all (zF Qh 9)=true:=by
+ apply Qj [12,10]
+ refine ⟨?_,?_,(show (List.drop 22 j_L).all (zF Qh 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_P:j_O.all (zF Qh 9)=true:=by
+ apply Qj [15,14]
+ refine ⟨?_,?_,(show (List.drop 29 j_O).all (zF Qh 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_S:j_R.all (zF Qh 9)=true:=by
+ apply Qj [12,6,9]
+ refine ⟨?_,?_,?_,(show (List.drop 27 j_R).all (zF Qh 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_V:j_U.all (zF Qh 9)=true:=by
+ apply Qj [10,2]
+ refine ⟨?_,?_,(show (List.drop 12 j_U).all (zF Qh 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_W:j_u.all (zF Qh 10)=true:=by
+ apply Qj [1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,2,2,1,3,4,1,7]
+ refine ⟨?_,zJ Qh 7 j_v j_x,zJ Qh 7 j_y j_A,?_,zJ Qh 7 j_B j_D,?_,zJ Qh 7 j_E j_G,?_,zJ Qh 7 j_H j_J,zJ Qh 7 j_K j_M,zJ Qh 7 j_N j_P,?_,zJ Qh 7 j_Q j_S,?_,?_,?_,?_,?_,zJ Qh 7 j_T j_V,?_,?_,?_,?_,(show (List.drop 38 j_u).all (zF Qh 10)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_X:j_s.all (zF Qh 11)=true:=by
+ apply Qj [1]
+ refine ⟨zJ Qh 8 j_t j_W,(show (List.drop 1 j_s).all (zF Qh 11)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma j_Y:zH Qh []:=Qar Qh [] j_s j_X
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qks:Qdl.all (zF Ql 9)=true:=by
+ apply Qj [21,8]
+ refine ⟨?_,?_,(show (List.drop 29 Qdl).all (zF Ql 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qkt:Qdn.all (zF Ql 9)=true:=by
+ apply Qj [13,1]
+ refine ⟨?_,?_,(show (List.drop 14 Qdn).all (zF Ql 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qku:Qdp.all (zF Ql 9)=true:=by
+ apply Qj [16,2]
+ refine ⟨?_,?_,(show (List.drop 18 Qdp).all (zF Ql 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qkv:Qbg.all (zF Ql 10)=true:=by
+ apply Qj [1,3,1,1,1,1,2,1,6,1,1,1,3,1]
+ refine ⟨zJ Ql 7 Qdk Qks,?_,?_,?_,zJ Ql 7 Qdm Qkt,?_,?_,zJ Ql 7 Qdo Qku,?_,?_,?_,?_,?_,?_,(show (List.drop 24 Qbg).all (zF Ql 10)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qkw:QbB.all (zF Ql 11)=true:=by
+ apply Qj [1]
+ refine ⟨zJ Ql 8 Qdj Qkv,(show (List.drop 1 QbB).all (zF Ql 11)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qkx:zH Ql []:=Qar Ql [] QbB Qkw
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qky:QdK.all (zF QbC 7)=true:=by
+ apply Qj [1]
+ refine ⟨?_,(show (List.drop 1 QdK).all (zF QbC 7)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qkz:QdT.all (zF QaA 10)=true:=by
+ apply Qj [10,1]
+ refine ⟨?_,?_,(show (List.drop 11 QdT).all (zF QaA 10)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkA:Qcs.all (zF QaA 11)=true:=by
+ apply Qj [1]
+ refine ⟨zJ QaA 8 QdS Qkz,(show (List.drop 1 Qcs).all (zF QaA 11)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkB:Qee.all (zF QaB 10)=true:=by
+ apply Qj [7,8]
+ refine ⟨?_,?_,(show (List.drop 15 Qee).all (zF QaB 10)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkC:Qct.all (zF QaB 11)=true:=by
+ apply Qj [1]
+ refine ⟨zJ QaB 8 Qed QkB,(show (List.drop 1 Qct).all (zF QaB 11)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkD:QfA.all (zF QaC 12)=true:=by
+ apply Qj [2,4]
+ refine ⟨?_,?_,(show (List.drop 6 QfA).all (zF QaC 12)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkE:Qcu.all (zF QaC 13)=true:=by
+ apply Qj [1]
+ refine ⟨zJ QaC 10 Qfz QkD,(show (List.drop 1 Qcu).all (zF QaC 13)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkF:QfQ.all (zF QaD 10)=true:=by
+ apply Qj [7,17]
+ refine ⟨?_,?_,(show (List.drop 24 QfQ).all (zF QaD 10)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkG:Qcv.all (zF QaD 11)=true:=by
+ apply Qj [1]
+ refine ⟨zJ QaD 8 QfP QkF,(show (List.drop 1 Qcv).all (zF QaD 11)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkH:Qgt.all (zF QbD 9)=true:=by
+ apply Qj [1]
+ refine ⟨?_,(show (List.drop 1 Qgt).all (zF QbD 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkI:Qgy.all (zF QH 7)=true:=by
+ apply Qj [14,19]
+ refine ⟨?_,?_,(show (List.drop 33 Qgy).all (zF QH 7)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkJ:Qcw.all (zF QH 8)=true:=by
+ apply Qj [10,6,7,10,1,1,5,21,2]
+ refine ⟨?_,?_,?_,?_,zJ QH 5 Qgx QkI,?_,?_,?_,?_,(show (List.drop 63 Qcw).all (zF QH 8)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkK:QbE.all (zF QH 9)=true:=by
+ apply Qj [1]
+ refine ⟨zJ QH 6 Qgw QkJ,(show (List.drop 1 QbE).all (zF QH 9)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkL:zH QH []:=Qar QH [] QbE QkK
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkM:Qkp.all (zF Qcx 9)=true:=by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkN:Qkq.all (zF Qcy 10)=true:=by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkO:Qkr.all (zF Qcz 10)=true:=by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkP:QgA.all (zF QbF 8)=true:=by
+ apply Qj [1]
+ refine ⟨?_,(show (List.drop 1 QgA).all (zF QbF 8)=true from by decide +kernel)⟩ <;> decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkQ:QgF.all (zF QbG 11)=true:=by
+ apply Qj [1]
+ refine ⟨?_,(show (List.drop 1 QgF).all (zF QbG 11)=true from by decide +kernel)⟩ <;> decide +kernel
+abbrev j_0:List Nat:=[63,4032,QU,QV,u_e,QR,u_f,QW,QX,QY]
+def j_2:=zB ⟨7635468288,472,6,4312530944,3322937344,u_k,0,0,[]⟩ a3
+def j_3:=zM u_D 2392 (V 33879872727) j_2
+def j_4:=zP 344 j_3
+def j_5:=zP 473 j_4
+def j_6:=zB ⟨139298,133,3,131074,8224,15,0,0,[]⟩ a3
+def j_7:=zM u_P 2312 Qki j_6
+def j_8:=zP 264 j_7
+def j_9:=zP 473 j_8
+def j_a:=zB ⟨u_Q,213,6,16912387,38151397408,QZ,0,0,[]⟩ a3
+def j_b:=zM 42530242599 465 Qkj j_a
+def j_c:=zP 473 j_b
+def j_d:=zB ⟨38168166435,209,3,16777219,38151389216,262143,0,0,[]⟩ a3
+def j_e:=zP 473 j_d
+def j_f:=zB ⟨42540466215,473,9,4320919559,38219546656,QJ,u_l,9840994,[(u_D,7),(u_P,4),(42530242599,7),(38168166435,4)]⟩ (E j_5 (E j_9 (E j_c (E j_e a3))))
+def j_g:=Qb (t:=u_b) (m:=3994575) (p:=471) (V 0x8d574f1435c97d464e0424c879260c48680868d507) j_f (by decide +kernel)
+def j_h:=Qb (t:=u_b) (m:=2929344) (p:=471) (V 0x8d574f5c979260c48681368d507) j_4 (by decide +kernel)
+def j_i:=zB ⟨40812306470,397,7,4304027654,36508278816,QZ,0,0,[]⟩ a3
+def j_j:=Qb (t:=u_b) (m:=238551950) (p:=471) (V 0x8d514345b5c97d404235a4c8808399507) j_i (by decide +kernel)
+def j_k:=zP 469 j_a
+def j_l:=zP 469 j_b
+def j_m:=zB ⟨u_v,469,8,4311896071,38218506272,QJ,2080,2145,[(u_Q,7),(42530242599,7)]⟩ (E j_k (E j_l a3))
+def j_n:=Qb (t:=u_b) (m:=255651855) (p:=471) (V 0x8d57d479281374f64e60c68d14304245b) j_m (by decide +kernel)
+def j_o:=Qb (t:=u_b) (m:=2622080) (p:=471) (V 155409421473031) j_8 (by decide +kernel)
+def j_p:=Qb (t:=u_b) (m:=221564941) (p:=471) (V 0x8d574f14345b7d464e04235a79260c) j_a (by decide +kernel)
+def j_q:=Qb (t:=u_b) (m:=3993615) (p:=471) (V 0x8d57d479281374f64e60c68d143042) j_b (by decide +kernel)
+def j_Z:=Qk Qh (E j_g (E j_h (E j_j (E j_n (E j_o (E j_p (E j_q a3))))))) j_Y
+abbrev j_1:List (Qg (Qe 0) j_0):=[Qa 42540625959 4321071111 u_b j_0 (V 0x5633dd0c56d125751f39908168d21349e31819e4e01df) j_Z]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QkR:N a9 (B 2015) 14 (B 2015):=Qf 2015 0 j_0 (Qd j_0) j_1 (by decide +kernel) (by decide +kernel)
+def QaS:=zB ⟨647651328,396,5,9060352,638590976,u_k,0,0,[]⟩ a3
+def QcA:=zM 822086769 1091 Qkk QaS
+def QkS:=zP 1347 QcA
+def QaE:=zB ⟨u_w,1347,8,285213957,603981936,u_q,32,34,[(822086769,6)]⟩ (E QkS a3)
+def QgH:=zM 647651366 397 Qkl QaE
+def QkT:=zP 909 QgH
+def QkU:=zB ⟨783999022,909,9,145408006,638591016,Qat,32,32,[(647651366,9)]⟩ (E QkT a3)
+def QkV:=zM 903089525 1355 Qkm QkU
+def QkW:=zP 1899 QkV
+def QkX:=zP 1379 QaE
+def QcB:=zB ⟨u_E,1379,9,4580181253,53217331312,Qat,32,32,[(u_w,9)]⟩ (E QkX a3)
+def QkY:=zP 1899 QcB
+def Qbk:=zB ⟨754977645,835,7,150995205,603982440,QZ,0,0,[]⟩ a3
+def QkZ:=zM 1006636860 1795 Qkn Qbk
+def Qla:=zP 1803 QkZ
+def QcC:=zB ⟨u_o,1159,5,197634,10416,u_k,0,0,[]⟩ a3
+def Qlb:=zM u_F 2378 Qko QcC
+def Qbl:=zP 330 Qlb
+def Qlc:=zM 886046772 1289 Qib Qbl
+def Qld:=zP 1803 Qlc
+def Qle:=zM 749734656 778 (V 26224399509) Qbl
+def Qlf:=zP 1803 Qle
+def Qlg:=zM 749731884 777 Qic Qbl
+def Qlh:=zP 1803 Qlg
+def QgI:=zB ⟨1022365500,1803,9,417334532,605030968,QJ,u_l,9320673,[(1006636860,8),(886046772,6),(749734656,6),(749731884,6)]⟩ (E Qla (E Qld (E Qlf (E Qlh a3))))
+def Qli:=zM u_G 873 Qid QgI
+def Qlj:=zP 875 Qli
+def QgJ:=zB ⟨49085156205,875,10,4456710405,44628445800,QaK,32,32,[(u_G,10)]⟩ (E Qlj a3)
+def Qlk:=zP 1899 QgJ
+def Qll:=zM 65446874940 1835 Qie QgJ
+def Qlm:=zP 1899 Qll
+def Qln:=zM u_R 1385 Qif QgI
+def Qlo:=zP 1897 Qln
+def QgK:=zB ⟨66537652285,1897,10,4729339909,61808312376,Qah,32,32,[(u_R,10)]⟩ (E Qlo a3)
+def Qlp:=zP 1899 QgK
+def Qlq:=zM 66537656128 1898 Qig QgK
+def Qlr:=zP 1899 Qlq
+def Qls:=zP 1603 QcA
+def QbH:=zB ⟨687868521,579,4,150994945,536873576,262143,0,0,[]⟩ a3
+def Qlt:=zP 1603 QbH
+def Qlu:=zM 939527736 1539 Qih QbH
+def Qlv:=zP 1603 Qlu
+def QaL:=zB ⟨956305017,1603,7,419431425,536873592,QZ,u_9,141473,[(822086769,6),(687868521,5),(939527736,5)]⟩ (E Qls (E Qlt (E Qlv a3)))
+def Qlw:=zP 1899 QaL
+def Qlx:=zM u_S 865 Qii Qbk
+def Qly:=zP 1899 Qlx
+def Qlz:=zM 65431146240 1826 Qij Qbk
+def QlA:=zP 1899 Qlz
+def QlB:=zP 1899 QcA
+def QlC:=zB ⟨66537656189,1899,12,4729341189,61808315000,Qby,Qik,Qil,[(903089525,10),(u_E,10),(49085156205,11),(65446874940,11),(66537652285,11),(66537656128,11),(956305017,8),(u_S,8),(65431146240,8),(822086769,6)]⟩ (E QkW (E QkY (E Qlk (E Qlm (E Qlp (E Qlr (E Qlw (E Qly (E QlA (E QlB a3))))))))))
+def QlD:=zP 2031 QlC
+def QgL:=zR QlD
+def QK:=zB ⟨u_s,835,6,150995205,67109448,u_k,0,0,[]⟩ a3
+def QgM:=zM 9701733 2371 Qim QK
+def QgN:=zP 323 QgM
+def QlE:=zP 1347 QgN
+def QlF:=zM 13634868 1283 Qin QgN
+def QlG:=zP 1347 QlF
+def QlH:=zM 73746 1153 (V 5591335748) j_6
+def QaT:=zP 129 QlH
+def QlI:=zM 9437220 257 Qio QaT
+def QlJ:=zP 1347 QlI
+def QgO:=zM 9439488 258 Qip QaT
+def QlK:=zP 1347 QgO
+def QbI:=zB ⟨419432025,1603,5,419431425,600,u_k,0,0,[]⟩ a3
+def QgP:=zM 12848241 3139 Qiq QbI
+def QlL:=zP 1347 QgP
+def QaF:=zB ⟨13897077,1347,8,12846341,1050736,QZ,u_j,580012129,[(9701733,7),(13634868,7),(9437220,4),(9439488,4),(12848241,6)]⟩ (E QlE (E QlG (E QlJ (E QlK (E QlL a3)))))
+def QlM:=zP 1395 QaF
+def QlN:=zP 339 QgO
+def QcD:=zB ⟨613416996,273,4,8388612,605028384,255,0,0,[]⟩ a3
+def QlO:=zP 339 QcD
+def QlP:=zP 339 QgM
+def QgQ:=zB ⟨630458725,339,8,25428229,605030496,u_q,u_9,137444,[(9439488,4),(613416996,5),(9701733,7)]⟩ (E QlN (E QlO (E QlP a3)))
+def QlQ:=zM 40358903845 369 (V 12400591262) QgQ
+def QlR:=zP 1395 QlQ
+def QlS:=zM 56720624896 1330 Qir QgQ
+def QlT:=zP 1395 QlS
+def QlU:=zB ⟨57811406197,1395,11,4593026309,53218379888,Qah,u_9,141474,[(13897077,9),(40358903845,9),(56720624896,9)]⟩ (E QlM (E QlR (E QlT a3)))
+def QlV:=zP 2039 QlU
+def QgR:=zR QlV
+def Qi:=zB ⟨10117158,389,7,9060358,1056800,262143,0,0,[]⟩ a3
+def QlW:=zM 10117158 393 Qis Qi
+def QlX:=zP 1419 QlW
+def QlY:=zB ⟨14380470,1419,9,13321478,1058992,QS,32,33,[(10117158,8)]⟩ (E QlX a3)
+def QlZ:=zP 1531 QlY
+def QC:=zB ⟨9052194,141,4,9043970,8224,255,0,0,[]⟩ a3
+def Qma:=zM 335626260 277 Qit QC
+def Qmb:=zP 369 Qma
+def Qmc:=zM 21810462720 308 Qiu QC
+def Qmd:=zP 369 Qmc
+def QcE:=zB ⟨22900985877,369,7,4580265989,18320719888,u_H,2080,2210,[(335626260,5),(21810462720,5)]⟩ (E Qmb (E Qmd a3))
+def QgS:=zM 9853285 331 Qiv QcE
+def Qme:=zP 1531 QgS
+def Qmf:=zM 13110450 3203 Qiw QbI
+def Qmg:=zP 1159 Qmf
+def Qmh:=zP 1159 QC
+def Qmi:=zB ⟨13315250,1159,7,13304834,10416,QZ,2080,2209,[(13110450,6),(9052194,5)]⟩ (E Qmg (E Qmh a3))
+def Qmj:=zM 630610240 346 Qix Qmi
+def Qmk:=zP 347 Qmj
+def Qml:=zP 347 QgS
+def Qmm:=zM 56707203072 3376 Qiy QbI
+def Qmn:=zP 1330 Qmm
+def Qau:=zB ⟨56707206400,1330,7,4563617024,52143589376,QZ,32,33,[(56707203072,6)]⟩ (E Qmn a3)
+def QgT:=zM u_x 339 Qiz Qau
+def Qmo:=zP 347 QgT
+def QE:=zP 133 QC
+def Qmp:=zM 9584676 265 QiA QE
+def Qmq:=zP 347 Qmp
+def QbJ:=zB ⟨8652897,67,3,8650753,2144,511,0,0,[]⟩ a3
+def Qmr:=zM 604127268 273 QiB QbJ
+def Qms:=zP 347 Qmr
+def QgU:=zB ⟨630610277,347,9,25579781,605030496,QiC,u_j,630331489,[(630610240,8),(9853285,8),(u_x,8),(9584676,5),(604127268,4)]⟩ (E Qmk (E Qml (E Qmo (E Qmq (E Qms a3)))))
+def Qmt:=zM 40359055397 377 (V 12400591262) QgU
+def Qmu:=zP 1531 Qmt
+def Qmv:=zM 56720837888 1338 QiD QgU
+def Qmw:=zP 1531 Qmv
+def QcF:=zB ⟨587348195,211,7,16912387,570435808,QZ,0,0,[]⟩ a3
+def Qmx:=zP 1235 QcF
+def QgV:=zM 822287473 1107 QiE Qau
+def Qmy:=zP 1235 QgV
+def Qmz:=zM 139298 129 (V 4264197) QaT
+def QmA:=zP 1235 Qmz
+def QmB:=zM 199728 1027 QiF QbJ
+def QmC:=zP 1235 QmB
+def QmD:=zM 553785408 82 QiG QbJ
+def QmE:=zP 1235 QmD
+def QmF:=zM 805503024 1041 QiH QbJ
+def QmG:=zP 1235 QmF
+def QcG:=zB ⟨u_I,1235,9,285414403,570435824,QJ,QG,40359057505,[(587348195,8),(822287473,8),(139298,4),(199728,4),(553785408,4),(805503024,4)]⟩ (E Qmx (E Qmy (E QmA (E QmC (E QmE (E QmG a3))))))
+def QmH:=zP 1531 QcG
+def QmI:=zM 906194358 1427 QiI QcG
+def QmJ:=zP 1531 QmI
+def QmK:=zM 654473664 2438 QiJ QcF
+def QmL:=zP 2439 QmK
+def QmM:=zM 654313959 2435 QiK QcF
+def QmN:=zP 2439 QmM
+def QmO:=zM 654471207 2437 QiL Qau
+def QmP:=zP 2439 QmO
+def QmQ:=zM 83886400 258 QiM QaT
+def QmR:=zP 2439 QmQ
+def QmS:=zM 587345955 2197 QiN QbI
+def QmT:=zP 2439 QmS
+def QmU:=zB ⟨u_h,2439,9,16929031,637544672,QJ,u_j,597039201,[(654473664,8),(654313959,8),(654471207,8),(83886400,4),(587345955,6)]⟩ (E QmL (E QmN (E QmP (E QmR (E QmT a3)))))
+def QmV:=zM u_h 467 QiO QmU
+def QmW:=zP 499 QmV
+def QmX:=zB ⟨42530404839,499,10,4311896327,38218508512,QaK,32,32,[(u_h,10)]⟩ (E QmW a3)
+def QmY:=zP 1531 QmX
+def QmZ:=zB ⟨59993193975,1531,13,4593767687,55399426288,Qbz,u_p,2374639696227,[(14380470,10),(9853285,8),(40359055397,10),(56720837888,10),(u_I,10),(906194358,10),(42530404839,11)]⟩ (E QlZ (E Qme (E Qmu (E Qmw (E QmH (E QmJ (E QmY a3)))))))
+def Qna:=zP 2043 QmZ
+def QgW:=zR Qna
+abbrev QbK:List Nat:=[63,QU,QV,u_e,u_a,QR,u_f,QW,QX,QY]
+abbrev Qnb:List (Qg (Qe 0) QbK):=[Qa u_J 26104071 u_b QbK (V 0x54b3dd0c56d125750739908168d213486318) j_Z]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qnc:N a9 (B 2045) 14 (B 2045):=Qf 2045 0 QbK (Qd QbK) Qnb (by decide +kernel) (by decide +kernel)
+def QgX:=zM u_o 1158 QiP j_4
+def Qnd:=zP 1238 QgX
+def Qne:=zM 839065650 1172 QiQ j_4
+def Qnf:=zP 1238 Qne
+def QgY:=zM 855641331 1234 QiR Qbk
+def Qng:=zP 1238 QgY
+def QbL:=zB ⟨u_I,1238,9,285414403,570435824,QJ,u_9,137378,[(u_o,7),(839065650,7),(855641331,8)]⟩ (E Qnd (E Qnf (E Qng a3)))
+def Qnh:=zP 1534 QbL
+def Qni:=zM 906194358 1430 QiS QbL
+def Qnj:=zP 1534 Qni
+def Qnk:=zM u_w 1361 QiT QaE
+def Qnl:=zP 1393 Qnk
+def QbM:=zB ⟨u_E,1393,9,4580181253,53217331312,Qat,32,32,[(u_w,9)]⟩ (E Qnl a3)
+def Qnm:=zM u_E 1394 QiU QbM
+def Qnn:=zP 1534 Qnm
+def Qno:=zP 1486 QgX
+def Qnp:=zM 13897077 1354 QiV j_i
+def Qnq:=zP 1486 Qnp
+def Qnr:=zM 14159286 1418 QiW j_i
+def Qns:=zP 1486 Qnr
+def Qnt:=zB ⟨13847808,1292,5,12797184,1050624,16383,0,0,[]⟩ a3
+def Qnu:=zM 9850917 332 QiX Qnt
+def Qnv:=zP 1486 Qnu
+def Qnw:=zB ⟨159783,452,5,151559,8224,4095,0,0,[]⟩ a3
+def Qnx:=zM 10223655 456 QiY Qnw
+def Qny:=zP 1486 Qnx
+def Qnz:=zM 45067 705 QiZ QC
+def QnA:=zP 971 Qnz
+def QnB:=zM 57358 897 Qja QC
+def QnC:=zP 971 QnB
+def QnD:=zM 1863680 456 Qjb QC
+def QnE:=zP 971 QnD
+def QnF:=zM 1597440 392 Qjc j_6
+def QnG:=zP 971 QnF
+def QnH:=zB ⟨3994575,971,8,2937095,1057480,QS,u_l,9582819,[(45067,5),(57358,5),(1863680,5),(1597440,4)]⟩ (E QnA (E QnC (E QnE (E QnG a3))))
+def QnI:=zM u_t 2510 Qjd QnH
+def QnJ:=zP 1486 QnI
+def QnK:=zP 1486 j_6
+def QnL:=zB ⟨14646775,1486,10,13587719,1059056,Qde,u_p,2647387154595,[(u_o,7),(13897077,8),(14159286,8),(9850917,6),(10223655,6),(u_t,9),(139298,4)]⟩ (E Qno (E Qnq (E Qns (E Qnv (E Qny (E QnJ (E QnK a3)))))))
+def QnM:=zP 1534 QnL
+def QnN:=zM 637692326 2183 Qje QaL
+def QnO:=zP 2247 QnN
+def QnP:=zM 83886400 66 Qjf j_8
+def QnQ:=zP 2247 QnP
+def QnR:=zM 637689894 2181 Qjg QaS
+def QnS:=zP 2247 QnR
+def Qbm:=zB ⟨u_h,2247,9,16929031,637544672,QJ,u_9,145761,[(637692326,8),(83886400,4),(637689894,6)]⟩ (E QnO (E QnQ (E QnS a3)))
+def QnT:=zM u_v 500 Qjh Qbm
+def QnU:=zP 1534 QnT
+def QnV:=zM u_h 470 Qji Qbm
+def QnW:=zP 478 QnV
+def QgZ:=zB ⟨u_J,478,10,26104071,638593248,QaK,32,32,[(u_h,10)]⟩ (E QnW a3)
+def QnX:=zP 1534 QgZ
+def QnY:=zP 1534 QgY
+def QnZ:=zM 905973174 1426 Qjj Qbk
+def Qoa:=zP 1534 QnZ
+def Qob:=zB ⟨59993193975,1534,13,4593767687,55399426288,Qbz,u_z,165307445033187,[(u_I,10),(906194358,10),(u_E,10),(14646775,11),(u_v,10),(u_J,11),(855641331,8),(905973174,8)]⟩ (E Qnh (E Qnj (E Qnn (E QnM (E QnU (E QnX (E QnY (E Qoa a3))))))))
+def Qoc:=zP 2046 Qob
+def Qha:=zR Qoc
+abbrev QA:List Nat:=[63,4032,QU,QV,u_e,u_a,69810262081,139620524162,279241048324,558482096648,1116964193296]
+def QL:=zB ⟨u_K,417,7,4563402758,19428016144,u_k,0,0,[]⟩ a3
+def Qod:=zM u_m 401 Qjk j_4
+def Qoe:=zP 1425 Qod
+def Qof:=zM 201327360 272 Qjl j_8
+def Qog:=zP 1425 Qof
+def Qoh:=zM 436209306 1171 Qjm QcC
+def Qoi:=zP 1425 Qoh
+def QaG:=zB ⟨503318430,1425,8,402654470,100663960,u_q,u_9,141601,[(u_m,7),(201327360,4),(436209306,6)]⟩ (E Qoe (E Qog (E Qoi a3)))
+def Qoj:=zP 857 j_4
+def Qok:=zM 47994372096 792 (V 32772306069) j_4
+def Qol:=zP 857 Qok
+def Qbn:=zB ⟨u_S,849,6,4445962245,44627394600,QZ,0,0,[]⟩ a3
+def Qom:=zP 857 Qbn
+def Qon:=zM u_P 296 Qjn j_6
+def Qoo:=zP 857 Qon
+def Qop:=zM 44711280681 593 Qjo j_d
+def Qoq:=zP 857 Qop
+def Qhb:=zB ⟨u_G,857,9,4456710149,44628443176,QJ,u_j,630597794,[(u_D,7),(47994372096,7),(u_S,7),(u_P,4),(44711280681,4)]⟩ (E Qoj (E Qol (E Qom (E Qoo (E Qoq a3)))))
+def Qor:=zM 10119590 397 (V 37773670408) j_i
+def Qos:=zP 1421 Qor
+def Qot:=zM 14159286 1417 Qjp j_i
+def Qou:=zP 1421 Qot
+def Qov:=zM 9439488 264 (V 9222152) j_8
+def Qow:=zP 1421 Qov
+def Qox:=zM u_o 1157 Qjq Qbl
+def Qoy:=zP 1421 Qox
+def Qhc:=zB ⟨14380470,1421,9,13321478,1058992,QS,u_l,9328737,[(10119590,8),(14159286,8),(9439488,4),(u_o,6)]⟩ (E Qos (E Qou (E Qow (E Qoy a3))))
+def Qoz:=zP 1859 QaE
+def QoA:=zB ⟨1023414141,1859,9,419431685,603982456,QbA,32,32,[(u_w,9)]⟩ (E Qoz a3)
+def QoB:=zP 399 QgH
+def QcH:=zB ⟨647653798,399,9,9060614,638593184,QbA,32,32,[(647651366,9)]⟩ (E QoB a3)
+def QoC:=zP 1363 QgT
+def QoD:=zP 1363 QgV
+def QoE:=zM 872631604 1299 (V 37673248900) Qau
+def QoF:=zP 1363 QoE
+def QcI:=zP 1091 QgP
+def QoG:=zM 203889 1091 (V 24987108492) QcI
+def QoH:=zP 1363 QoG
+def QoI:=zM 620910912 338 Qjr QcI
+def QoJ:=zP 1363 QoI
+def QoK:=zM 872628276 1297 Qjs QcI
+def QoL:=zP 1363 QoK
+def QoM:=zB ⟨889412981,1363,9,285431045,603981936,QS,QG,38177478753,[(u_x,8),(822287473,8),(872631604,8),(203889,6),(620910912,6),(872628276,6)]⟩ (E QoC (E QoD (E QoF (E QoH (E QoJ (E QoL a3))))))
+abbrev QoN:List (Qg (Qe 6) QA):=[Qa 2405181829155 2336462344195 h9 QA (V 425962095616983948) Qi,Qa 2611350077478 2473910075398 h9 QA (V 0x5e95254e60814693a6365) Qi,Qa 2611340118438 2199023255814 h9 QA (V 0x7296656a688b7c7808105) QL,Qa 2611350235520 137448014080 h9 QA (V 0x2691cb2972110e605111408e6e564b71368d) QaG,Qa 2611350233126 9060358 h9 QA (V 0x76968571161716508110d0132e620128e194) QaE,Qa 2611340271654 2336462356486 h9 QA (V 25389327589) Qi,Qa 3093143224365 275039649797 h9 QA (V 156785222240294) Qhb,Qa 3161108176942 824644911110 h9 QA (V 0x2e91e52a722610340f595) Qhc,Qa 3769739993088 1516392103936 h9 QA (V 0x6a92253a60a865d1dd36905c7632df4601626201a9326010) Qbm,Qa 3573426425088 2473913746688 h9 QA (V 0x5e95284e614b08a048469396368) Qi,Qa 4261647748992 962475328768 h9 QA (V 0x7696a86e572762614b08a0c71090082e92272592a51a8) QoA,Qa 4192911494976 344016815360 h9 QA (V 0x7692e71684645e66671c904a3464c86a921b09c398529) QcH,Qa 3643021462901 3642417480965 h9 QA (V 77602143486886) QoM,Qa 3710866120758 1374402854918 h9 QA (V 51204149903910) Qhc]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QoO:N a9 (B 2047) 14 (B 2047):=Qf 2047 6 QA (Qd QA) QoN (by decide +kernel) (by decide +kernel)
+abbrev QbN:List Nat:=[63,4032,QU,QV,u_e,QR,u_f,QW,QX,QG]
+def QoP:=zB ⟨212211,1222,7,201731,10480,u_q,0,0,[]⟩ a3
+def QoQ:=zM 15267323918 405 Qjt QoP
+def QoR:=Qb (t:=u_c) (m:=7604061) (p:=1486) (V 0x5608a0c43543883ca6526866c07d5809844) QoQ (by decide +kernel)
+def QoS:=zM 15036112910 397 Qju j_i
+def QoT:=Qb (t:=u_c) (m:=7866270) (p:=1486) (V 0x5608a0c43543883ca5075567d6809844) QoS (by decide +kernel)
+def QoU:=zB ⟨704817834,662,7,134381570,570436264,u_H,0,0,[]⟩ a3
+def QoV:=zM 50163875886 2449 Qjv QoU
+def QoW:=Qb (t:=u_c) (m:=6657625) (p:=1486) (V 0x5608a0c41506526866c074c7d58098448cf) QoV (by decide +kernel)
+def QoX:=zM u_K 401 Qjw j_4
+def QoY:=zP 2457 QoX
+def QoZ:=zM 23997186048 1432 (V 32789087382) j_2
+def QaU:=zP 408 QoZ
+def Qpa:=zP 2457 QaU
+def Qpb:=zM u_T 2328 (V 33879872727) QaU
+def Qpc:=zP 2457 Qpb
+def Qpd:=zM 21480079360 264 (V 9315798) j_8
+def Qpe:=zP 2457 Qpd
+def QbO:=zB ⟨58902183990,2457,9,4576509958,54325674032,Qat,u_l,9840802,[(u_K,7),(23997186048,7),(u_T,7),(21480079360,4)]⟩ (E QoY (E Qpa (E Qpc (E Qpe a3))))
+def Qpf:=zM 50175934510 2457 Qjx QbO
+def Qpg:=Qb (t:=u_c) (m:=7190235) (p:=1486) (V 0x5608a0c41505075565cd6526866c074c7d68098448cf) Qpf (by decide +kernel)
+def Qph:=zM 12888047616 264 (V 9311701) j_8
+def Qpi:=Qb (t:=u_c) (m:=650) (p:=1486) (V 88464540342339) Qph (by decide +kernel)
+def Qpj:=zM 13086228480 272 (V 38140753178) j_8
+def Qpk:=Qb (t:=u_c) (m:=585) (p:=1486) (V 114790525605955) Qpj (by decide +kernel)
+def Qpl:=zM u_m 643 Qjy QaU
+def Qpm:=zP 647 Qpl
+def Qhd:=zM u_B 513 Qjz j_8
+def Qpn:=zP 647 Qhd
+def Qpo:=zM 38664290304 300 QjA QC
+def Qpp:=zP 268 Qpo
+def Qpq:=zM 201376512 518 QjB Qpp
+def Qpr:=zP 647 Qpq
+def Qav:=zB ⟨234939278,647,8,134267142,100672136,u_q,u_9,145697,[(u_m,7),(u_B,4),(201376512,5)]⟩ (E Qpm (E Qpn (E Qpr a3)))
+def Qps:=zM 15270993920 412 QjC Qav
+def Qpt:=Qb (t:=u_c) (m:=3933135) (p:=1486) (V 0x3543883c25075416526866c07c1809843) Qps (by decide +kernel)
+def Qpu:=zB ⟨973082298,1667,6,402654210,570428088,u_H,0,0,[]⟩ a3
+def Qpv:=zM 45801971754 2197 QjD Qpu
+def Qpw:=Qb (t:=u_c) (m:=7720989) (p:=1486) (V 0x560c41503543c244e6526c074c7d58448c2) Qpv (by decide +kernel)
+def Qpx:=zM 47994372096 2840 QjE j_2
+def Qpy:=Qb (t:=u_c) (m:=45771) (p:=1486) (V 0x5075415cd6866c074c8098438cf) Qpx (by decide +kernel)
+def QcJ:=Qk Ql (E QoR (E QoT (E QoW (E Qpg (E Qpi (E Qpk (E Qpt (E Qpw (E Qpy a3))))))))) Qkx
+abbrev Qpz:List (Qg (Qe 0) QbN):=[Qa 58902405174 4576722950 u_c QbN (V 0xe201c0900563e340531d39135755f49951726028519a2111d7) QcJ]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QpA:N a9 (B 3039) 14 (B 3039):=Qf 3039 0 QbN (Qd QbN) Qpz (by decide +kernel) (by decide +kernel)
+def QpB:=zM 3727374 649 QjG Qi
+def QpC:=zP 651 QpB
+def QpD:=zM 10119552 2438 Qdq QK
+def QpE:=zP 390 QpD
+def QpF:=zM 3728256 650 Qdr QpE
+def QpG:=zP 651 QpF
+def QpH:=zM 1597440 136 (V 17415880787) QaT
+def QpI:=zP 651 QpH
+def QpJ:=zM 57358 641 Qds QE
+def QpK:=zP 651 QpJ
+def QpL:=zM 3194892 521 Qdt QE
+def QpM:=zP 651 QpL
+def QpN:=zM 3195648 522 Qdu QE
+def QpO:=zP 651 QpN
+def QM:=zB ⟨3728270,651,9,2670854,1057416,QZ,QG,39268276385,[(3727374,8),(3728256,7),(1597440,4),(57358,5),(3194892,5),(3195648,5)]⟩ (E QpC (E QpG (E QpI (E QpK (E QpM (E QpO a3))))))
+def QpP:=zM 486541149 835 Qdv QM
+def QpQ:=zP 3055 QpP
+def Qhe:=zR QpQ
+def QpR:=zM 7604061 835 Qdw QM
+def QpS:=zP 3063 QpR
+def Qhf:=zR QpS
+def QpT:=zM 374956054 409 Qdx QM
+def QpU:=zP 3067 QpT
+def Qhg:=zR QpU
+def QpV:=zM 374867350 409 Qdy QM
+def QpW:=zP 3069 QpV
+def Qhh:=zR QpW
+def Qz:=zB ⟨79059,198,7,70659,8400,u_k,0,0,[]⟩ a3
+def QpX:=zM 1864128 198 Qdz Qz
+def QpY:=zP 3287 QpX
+def QpZ:=zM 9963942 2179 QdA Qz
+def Qqa:=zP 3287 QpZ
+def Qqb:=zM 10119552 2182 QdB Qz
+def Qqc:=zP 3287 Qqb
+def Qqd:=zM 13634868 3075 QdC Qz
+def Qqe:=zP 3287 Qqd
+def Qqf:=zM 920125494 3217 QdD Qav
+def Qqg:=zP 3287 Qqf
+def Qqh:=zM u_F 2130 QdE QaU
+def Qqi:=zP 3287 Qqh
+def Qhi:=zB ⟨937393655,3287,12,298800391,638593264,QdF,QG,40325237028,[(1864128,8),(9963942,8),(10119552,8),(13634868,8),(920125494,9),(u_F,7)]⟩ (E QpY (E Qqa (E Qqc (E Qqe (E Qqg (E Qqi a3))))))
+def Qqj:=zM 937393655 2526 QdG Qhi
+def Qqk:=zP 3070 Qqj
+def Qhj:=zR Qqk
+abbrev QN:List Nat:=[63,4032,QU,QV,u_e,u_a,69810262081,139620524162,279241048324,QX,1134416758816]
+def Qql:=zM u_U 104 QdH QE
+def Qqm:=zP 2168 Qql
+def Qqn:=zM 38664290304 2088 QdI QE
+def Qqo:=zP 2168 Qqn
+def Qqp:=zM 5452615680 112 QdJ QE
+def Qqq:=zP 2168 Qqp
+def QaH:=zB ⟨40359055360,2168,8,4320546816,36038508544,QZ,u_9,145635,[(u_U,5),(38664290304,5),(5452615680,5)]⟩ (E Qqm (E Qqo (E Qqq a3)))
+def Qab:=Qk QbC a3 Qky
+abbrev Qqr:List (Qg (Qe 5) QN):=[Qa 915901775893 554050781189 h9 QN (V 18126852135745502) QL,Qa 893353198933 618475291909 h9 QN (V 0x4014434638844a4e45265e7) Qi,Qa 962078441494 824638439430 h9 QN (V 0x421443543934564e65255e7) Qi,Qa 915907282240 73018901760 h9 QN (V 0x600880e61141e220a26729665e6866e4712) QaG,Qa 986064093206 966636077062 h9 QN (V 0x3263a74654825045c16206a275f7a281c8d9) QaH,Qa 962441774464 412585297152 h9 QN (V 0x2606512719a1d929c30835941c) Qz,Qa 1786706398386 1099511628802 u_g QN (V 0xe51281672412a72e83c7428467) Qab,Qa 2062504427574 275159449606 h9 QN (V 138917068830952) QbO,Qa 986064093184 142002356224 u_g QN (V 0xe612516726029f2e23da41945c) Qab,Qa 1031178028503 285213959 h9 QN (V 0x1809810616419a2182982e661c7677998018878e5) QcB]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qqs:N a9 (B 3071) 14 (B 3071):=Qf 3071 5 QN (Qd QN) Qqr (by decide +kernel) (by decide +kernel)
+abbrev QbP:List Nat:=[63,4032,QU,QV,u_e,QR,u_f,QW,QY,QG]
+abbrev Qqt:List (Qg (Qe 0) QbP):=[Qa 50176122926 4440375302 u_c QbP (V 0xe112101b08f0553e340531d39135755f59f4995172602a319a2111d7) QcJ]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qqu:N a9 (B 3551) 14 (B 3551):=Qf 3551 0 QbP (Qd QbP) Qqt (by decide +kernel) (by decide +kernel)
+def Qqv:=zM u_N 417 (V 30526804227) QL
+def Qqw:=zP 2477 Qqv
+def Qqx:=zM u_r 397 QdL QaF
+def Qqy:=zP 2477 Qqx
+def Qqz:=zM 50176122880 2476 QdM QcG
+def QqA:=zP 2477 Qqz
+def QqB:=zM 13086228480 288 QdN QaT
+def QqC:=zP 2477 QqB
+def QqD:=zM 9584676 269 QdO QC
+def Qhk:=zP 261 QqD
+def QqE:=zM 170393610 137 QdP Qhk
+def QqF:=zP 2477 QqE
+def QqG:=zM 201375756 261 QdQ Qhk
+def QqH:=zP 2477 QqG
+def QqI:=zM 738197548 2305 (V 25150465283) QcD
+def QqJ:=zP 2477 QqI
+def QqK:=zM 10905190410 161 QdR QcD
+def QqL:=zP 2477 QqK
+def QqM:=zB QaA (E Qqw (E Qqy (E QqA (E QqC (E QqF (E QqH (E QqJ (E QqL a3)))))))) QkA
+def QqN:=zM 784001966 2447 QdU QqM
+def QqO:=zP 3567 QqN
+def Qhl:=zR QqO
+def QqP:=zM u_r 405 QdV QM
+def QqQ:=zP 3575 QqP
+def Qhm:=zR QqQ
+def QqR:=zM u_r 409 QdW QM
+def QqS:=zP 3579 QqR
+def Qhn:=zR QqS
+abbrev QbQ:List Nat:=[63,QU,QV,u_e,u_a,QR,u_f,QW,QY,QG]
+abbrev QqT:List (Qg (Qe 0) QbQ):=[Qa 784001966 145408262 u_c QbQ (V (Nat.lor (Nat.shiftLeft 0xc910901b08f0553cb40531d39135754758749951 64) 8234876661907132887)) QcJ]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QqU:N a9 (B 3581) 14 (B 3581):=Qf 3581 0 QbQ (Qd QbQ) QqT (by decide +kernel) (by decide +kernel)
+def QqV:=zM u_s 579 QdX Qz
+def QqW:=zP 1739 QqV
+def QqX:=zM u_A 1539 QdY Qz
+def QqY:=zP 1739 QqX
+def QqZ:=zM 119275968 202 QdZ j_4
+def Qra:=zP 1739 QqZ
+def Qrb:=zM 238551936 650 Qea j_4
+def Qrc:=zP 1739 Qrb
+def Qrd:=zP 1739 Qhd
+def Qre:=zM 201327360 514 Qeb j_8
+def Qrf:=zP 1739 Qre
+def Qrg:=zM 335544340 1025 Qec j_8
+def Qrh:=zP 1739 Qrg
+def Qho:=zB QaB (E QqW (E QqY (E Qra (E Qrc (E Qrd (E Qrf (E Qrh a3))))))) QkC
+def Qri:=zM 511305630 1438 Qef Qho
+def Qrj:=zP 3582 Qri
+def Qhp:=zR Qrj
+abbrev QP:List Nat:=[63,4032,QU,QV,u_e,u_a,QR,70901047426,141802094852,QY,584660944928]
+abbrev Qrk:List (Qg (Qe 4) QP):=[Qa 481040007182 412319481862 h9 QP (V 0x421433543934554e55245e6) Qi,Qa 481271275520 206292697088 h9 QP (V 0x2506412619a1d929b30e40f) Qz,Qa 481036338062 274877907206 h9 QP (V 0x1036646a57267c7808889) QL,Qa 481271219072 68853694720 u_g QP (V 0xe51241662482872c83da41945b) Qab,Qa 481036394510 343597432838 h9 QP (V 90992236070852070) Qi,Qa 481040065422 2670854 h9 QP (V 0x1432c944f5d56646a5766) QcH,Qa 481271219086 481170555142 h9 QP (V 0x3253a64644825035c160868974778981b8d9) QaH,Qa 894057840682 549890031618 u_g QP (V 0xe41271662412a62e43d941d45b) Qab,Qa 1031575961646 137584181254 h9 QP (V 0x10359571b7e48258a68e7) QbO]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qrl:N a9 (B 3583) 14 (B 3583):=Qf 3583 4 QP (Qd QP) Qrk (by decide +kernel) (by decide +kernel)
+def Qrm:=zM u_D 2136 Qeg QL
+def Qrn:=zP 3163 Qrm
+def Qro:=zM u_T 3096 Qeh QL
+def Qrp:=zP 3163 Qro
+def Qrq:=zM 22554084693 1099 Qei QaF
+def Qrr:=zP 3163 Qrq
+def Qrs:=zM 22900901205 1107 Qej QaF
+def Qrt:=zP 3163 Qrs
+def Qru:=zB ⟨57811406197,3163,11,4593026309,53218379888,Qah,u_l,9054435,[(u_D,8),(u_T,8),(22554084693,9),(22900901205,9)]⟩ (E Qrn (E Qrp (E Qrr (E Qrt a3))))
+def Qrv:=zP 3807 Qru
+def Qhq:=zR Qrv
+def Qrw:=zP 3823 Qho
+def Qhr:=zR Qrw
+def Qrx:=zP 3831 Qhi
+def Qhs:=zR Qrx
+def Qry:=zP 3835 QM
+def Qht:=zR Qry
+def Qrz:=zM 22554084693 1129 Qek QM
+def QrA:=zP 3837 Qrz
+def Qhu:=zR QrA
+def QrB:=zM 3728270 654 Qel QM
+def QrC:=zP 3838 QrB
+def Qhv:=zR QrC
+def QrD:=zM 3408717 587 Qem QK
+def QrE:=zP 2651 QrD
+def QrF:=zM 9701733 2123 Qen QK
+def QrG:=zP 2651 QrF
+def QrH:=zM u_s 595 (V 29131547011) QK
+def QrI:=zP 2651 QrH
+def QrJ:=zM u_F 2138 Qeo j_2
+def QrK:=zP 2651 QrJ
+def QrL:=zM 749731884 2585 Qep j_2
+def QrM:=zP 2651 QrL
+def QaV:=zB ⟨766774125,2651,9,161743109,605031016,QJ,u_j,579479714,[(3408717,7),(9701733,7),(u_s,7),(u_F,7),(749731884,7)]⟩ (E QrE (E QrG (E QrI (E QrK (E QrM a3)))))
+def QrN:=zP 3707 QaV
+def QrO:=zM 1022365500 3611 Qeq QaV
+def QrP:=zP 3707 QrO
+def QrQ:=zM u_G 2681 Qer QaV
+def QrR:=zP 3707 QrQ
+def QrS:=zM u_R 3193 Qes QaV
+def QrT:=zP 3707 QrS
+def QrU:=zM 57811406144 3194 Qet QaV
+def QrV:=zP 3707 QrU
+def QrW:=zM 65446874880 3642 Qeu QaV
+def QrX:=zP 3707 QrW
+def QrY:=zP 1891 QK
+def Qhw:=zM u_A 1795 Qev QK
+def QrZ:=zP 1891 Qhw
+def Qsa:=zM 14176747533 865 (V 9129300382) QK
+def Qsb:=zP 1891 Qsa
+def Qsc:=zM 22900899861 1377 Qew QK
+def Qsd:=zP 1891 Qsc
+def Qse:=zM 22900901184 1378 Qex QK
+def Qsf:=zP 1891 Qse
+def Qhx:=zM 30534534912 1826 Qey QK
+def Qsg:=zP 1891 Qhx
+def Qhy:=zB ⟨31625054045,1891,9,4714398981,26910655064,QJ,QG,37086701730,[(u_s,7),(u_A,7),(14176747533,7),(22900899861,7),(22900901184,7),(30534534912,7)]⟩ (E QrY (E QrZ (E Qsb (E Qsd (E Qsf (E Qsg a3))))))
+def Qsh:=zM 31146116957 1643 Qez Qhy
+def Qsi:=zP 3707 Qsh
+def Qsj:=zM 31625054045 1651 QeA Qhy
+def Qsk:=zP 3707 Qsj
+def Qsl:=zB ⟨66537656189,3707,12,4729341189,61808315000,Qby,u_z,151907130288290,[(766774125,10),(1022365500,10),(u_G,10),(u_R,10),(57811406144,10),(65446874880,10),(31146116957,10),(31625054045,10)]⟩ (E QrN (E QrP (E QrR (E QrT (E QrV (E QrX (E Qsi (E Qsk a3))))))))
+def Qsm:=zP 3839 Qsl
+def Qhz:=zR Qsm
+abbrev QbR:List Nat:=[63,4032,QU,QV,u_e,QR,QW,QX,QY,QG]
+abbrev Qsn:List (Qg (Qe 0) QbR):=[Qa 42540625959 4321071111 u_b QbR (V 0x55f3d90cd6c125352339d09168521749e31801819e4e034505d6511e3) j_Z]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qso:N a9 (B 3935) 14 (B 3935):=Qf 3935 0 QbR (Qd QbR) Qsn (by decide +kernel) (by decide +kernel)
+abbrev QbS:List Nat:=[63,4032,QU,QV,u_a,QR,QW,QX,QY,QG]
+abbrev Qsp:List (Qg (Qe 0) QbS):=[Qa 922975735 285431047 u_b QbS (V 0x5593dd0da6d825c50738b08868620a48d31100b6111904c134504a64b1c4) j_Z]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qsq:N a9 (B 3951) 14 (B 3951):=Qf 3951 0 QbS (Qd QbS) Qsp (by decide +kernel) (by decide +kernel)
+def Qsr:=zM 7866270 1795 QeB QM
+def Qss:=zP 3959 Qsr
+def QhA:=zR Qss
+def Qst:=zM 119304640 412 QeC Qav
+def Qsu:=zP 2461 Qst
+def Qsv:=zM 630458725 2329 QeD Qav
+def Qsw:=zP 2461 Qsv
+def Qsx:=zB ⟨40812306432,396,5,4304027648,36508278784,u_k,0,0,[]⟩ a3
+def Qsy:=zM 369188886 1297 QeE Qsx
+def Qsz:=zP 1363 Qsy
+def QsA:=zM 117469632 338 QeF QaS
+def QsB:=zP 1363 QsA
+def QsC:=zB ⟨385971671,1363,8,285299975,100671696,QS,2080,2210,[(369188886,6),(117469632,6)]⟩ (E Qsz (E QsB a3))
+def QsD:=zM u_t 2445 QeG QsC
+def QsE:=zP 2461 QsD
+def QsF:=zM u_h 2453 QeH Qbm
+def QsG:=zP 2461 QsF
+def QsH:=zM 145635 2181 QeI QaS
+def QsI:=zP 2461 QsH
+def QsJ:=zM 587348195 2197 QeJ QaL
+def QsK:=zP 2461 QsJ
+def QsL:=zM u_u 266 QeK j_6
+def QsM:=zP 2461 QsL
+def QcK:=zB ⟨u_J,2461,11,26104071,638593248,QaK,u_p,2718270105762,[(119304640,9),(630458725,9),(u_t,9),(u_h,10),(145635,6),(587348195,8),(u_u,4)]⟩ (E Qsu (E Qsw (E QsE (E QsG (E QsI (E QsK (E QsM a3)))))))
+def QsN:=zM 922975735 3411 QeL QcK
+def QsO:=zP 3963 QsN
+def QhB:=zR QsO
+abbrev QbT:List Nat:=[63,QU,QV,u_e,u_a,QR,QW,QX,QY,QG]
+abbrev QsP:List (Qg (Qe 0) QbT):=[Qa u_J 26104071 u_b QbT (V 0x5473d90cd6c125350b39d0916852174863180184d734505d6511cb) j_Z]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QsQ:N a9 (B 3965) 14 (B 3965):=Qf 3965 0 QbT (Qd QbT) QsP (by decide +kernel) (by decide +kernel)
+def QsR:=zM 5768598 1161 QeM Qi
+def QsS:=zP 1241 QsR
+def QsT:=zM 352322901 1105 QeN Qi
+def QsU:=zP 1241 QsT
+def QsV:=zM 119275968 216 QeO QL
+def QsW:=zP 1241 QsV
+def QsX:=zB ⟨391906775,1241,10,290194695,101712080,QS,u_9,141474,[(5768598,8),(352322901,8),(119275968,8)]⟩ (E QsS (E QsU (E QsW a3)))
+def QsY:=zM 7989150 1806 QeP QsX
+def QsZ:=zP 3966 QsY
+def QhC:=zR QsZ
+abbrev QI:List Nat:=[63,4032,QU,QV,u_e,u_a,QR,141802094852,283604189704,567208379408,1134416758816]
+def Qta:=zM 839065650 3220 QeQ j_2
+def Qtb:=zP 3734 Qta
+def Qtc:=zM u_o 3206 QeR j_2
+def Qtd:=zP 3734 Qtc
+def Qte:=zM 704815146 2708 QeS j_2
+def Qtf:=zP 3734 Qte
+def Qtg:=zM 436209306 1682 QeT j_2
+def Qth:=zP 3734 Qtg
+def Qti:=zM 108186 1670 QeU j_2
+def Qtj:=zP 3734 Qti
+def Qtk:=zM 40970 644 (V 5423501391) j_6
+def Qtl:=zP 3734 Qtk
+def Qac:=zB ⟨973319866,3734,9,402883586,570436280,Qat,QG,40307927202,[(839065650,7),(u_o,7),(704815146,7),(436209306,7),(108186,7),(40970,4)]⟩ (E Qtb (E Qtd (E Qtf (E Qth (E Qtj (E Qtl a3))))))
+def Qtm:=zP 2710 Qac
+def Qtn:=zP 3222 Qac
+abbrev Qto:List (Qg (Qe 5) QI):=[Qa 481040064512 206161100800 h9 QI (V 0x4e08f14d3543954534e55265e4) Qi,Qa 481036395392 68719526144 h9 QI (V 0x4f08e10d6666a57247c9808887) QL,Qa 893353199258 274877907970 u_g QI (V 0xe712616424a2c73e6427441) Qab,Qa 779542331414 554055499782 h9 QI (V 0x600e51141df2202642936626946e7716) QaG,Qa 481036394510 343597432838 h9 QI (V 0x4f08e14d34344f4e65255e4) Qi,Qa 481274888206 137575792646 h9 QI (V 0x5b0950e61261d921326429b65a6946e5715) QaG,Qa 755920012672 206163150080 h9 QI (V 0x4808a1473543964534e55275e4) Qi,Qa 1030800017310 6817030 h9 QI (V (Nat.lor (Nat.shiftLeft 0xa0961671872132812e461369471 64) 7450493753145964774)) QbM,Qa 893353305754 893353296898 h9 QI (V 0x3273a446649050d5cf60a6877497848018c3) QaH,Qa 1993837907642 1924548002818 h9 QI (V 0xd912414725d2a83643dc427468726) Qtm,Qa 1992865066682 824633951234 h9 QI (V 0xe410d1472682913e76646e6727768) Qtn]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qtp:N a9 (B 3967) 14 (B 3967):=Qf 3967 5 QI (Qd QI) Qto (by decide +kernel) (by decide +kernel)
+def Qtq:=zM 42540625959 2461 Qcm QcK
+def Qtr:=zP 3999 Qtq
+def QhD:=zR Qtr
+def Qts:=zM 486541149 1795 QeV QM
+def Qtt:=zP 4015 Qts
+def QhE:=zR Qtt
+def Qtu:=zM 7604061 1795 QeW QM
+def Qtv:=zP 4023 Qtu
+def QhF:=zR Qtv
+abbrev QbU:List Nat:=[63,4032,QV,u_e,u_a,u_f,QW,QX,QY,QG]
+def QbV:=zB ⟨5592405,331,7,4543749,1048656,134217727,0,0,[]⟩ a3
+def Qtw:=zM 5592405 1291 QeX QbV
+def Qtx:=zP 1323 Qtw
+def Qty:=zM 22554170688 1322 QeY QcE
+def Qtz:=zP 1323 Qty
+def QtA:=zM 70737 1027 QeZ QE
+def QtB:=zP 1323 QtA
+def QhG:=zM u_U 296 Qfa QE
+def QtC:=zP 1323 QhG
+def QcL:=zB ⟨22554170709,1323,9,4299511045,18254659664,1125899906842623,u_l,9586785,[(5592405,8),(22554170688,8),(70737,5),(u_U,5)]⟩ (E Qtx (E Qtz (E QtB (E QtC a3))))
+def QtD:=zP 1451 QcL
+def QtE:=zB ⟨24702186967,1451,10,4300035335,20402151632,Qbh,32,32,[(22554170709,10)]⟩ (E QtD a3)
+def QtF:=Qb (t:=u_d) (m:=1056444350) (p:=2013) (V 0x805a1141871d921a29330b35d3854174934dc7897db803895) QtE (by decide +kernel)
+def QtG:=zM u_y 278 Qfb QC
+def QtH:=zP 2323 QtG
+def Qaw:=zB ⟨5059776,198,4,5051392,8384,262143,0,0,[]⟩ a3
+def QtI:=zM 620908581 2321 Qfc Qaw
+def QtJ:=zP 2323 QtI
+def Qbo:=zB ⟨u_x,2323,7,16929029,603981920,QZ,2080,2210,[(u_y,5),(620908581,5)]⟩ (E QtH (E QtJ a3))
+def QtK:=zM 872631604 3091 Qfd Qbo
+def QtL:=zP 3155 QtK
+def QtM:=zM u_x 2131 Qfe Qbo
+def QtN:=zP 3155 QtM
+def QtO:=zM 335626260 1041 Qff QE
+def QtP:=zP 3155 QtO
+def QtQ:=zM u_y 82 Qfg QE
+def QtR:=zP 3155 QtQ
+def QtS:=zM 352408917 1107 Qfh QbV
+def QtT:=zP 3155 QtS
+def QhH:=zB ⟨889412981,3155,9,285431045,603981936,QS,u_j,563234913,[(872631604,8),(u_x,8),(335626260,5),(u_y,5),(352408917,8)]⟩ (E QtL (E QtN (E QtP (E QtR (E QtT a3)))))
+def QtU:=zM 889412981 3347 Qfi QhH
+def QtV:=Qb (t:=u_d) (m:=u_t) (p:=2013) (V 0x811414e1872012932cd30d41760768171274d) QtU (by decide +kernel)
+def QcM:=zB ⟨10119552,394,6,9060608,1058944,u_k,0,0,[]⟩ a3
+def QtW:=zM 1864128 394 (V 18457847250) QcM
+def QtX:=zP 2458 QtW
+def QcN:=zB ⟨6923930,647,7,6915074,8856,QZ,0,0,[]⟩ a3
+def QtY:=zM 630610240 2330 Qfj QcN
+def QtZ:=zP 2458 QtY
+def Qua:=zM 664694784 2456 Qfk Qbo
+def Qub:=zP 2458 Qua
+def Quc:=zM u_y 274 Qfl QE
+def Qud:=zP 2458 Quc
+def QcO:=zB ⟨664697280,2458,9,26104064,638593216,QJ,u_l,9574498,[(1864128,7),(630610240,8),(664694784,8),(u_y,5)]⟩ (E QtX (E QtZ (E Qub (E Qud a3))))
+def Que:=zM u_I 3219 Qfm QcO
+def Quf:=Qb (t:=u_d) (m:=664697280) (p:=2013) (V 0x805a11414e1871d92932cd30d35d417619712) Que (by decide +kernel)
+def Qug:=zM 42540625920 2488 Qcm QcO
+def Quh:=Qb (t:=u_d) (m:=956538489) (p:=2013) (V 0x30b35d38548a4dc5045d060664668074b7897db8038cf) Qug (by decide +kernel)
+def Qui:=zM 22900987221 1331 (V 19735889178) QcL
+def Quj:=Qb (t:=u_d) (m:=12323823) (p:=2013) (V (Nat.lor (Nat.shiftLeft 0x811418720129330b38541760 64) 8539230783095715989)) Qui (by decide +kernel)
+def Quk:=zM 162279 2246 Qfn Qbo
+def Qul:=zP 2262 Quk
+def Qum:=zM 155686 2180 (V 24734078158) QE
+def Qun:=zP 2262 Qum
+def Quo:=zM 83886405 82 Qfo QE
+def Qup:=zP 2262 Quo
+def Quq:=zM 117469639 214 Qfp Qbo
+def Qur:=zP 2262 Quq
+def Qus:=zB ⟨u_h,2262,9,16929031,637544672,QJ,u_l,8800545,[(162279,8),(155686,5),(83886405,5),(117469639,8)]⟩ (E Qul (E Qun (E Qup (E Qur a3))))
+def Qut:=zM u_v 2481 Qfq Qus
+def Quu:=Qb (t:=u_d) (m:=755161965) (p:=2013) (V 0x805a14e30b35d60664668874b7897db8038cf) Qut (by decide +kernel)
+def Quv:=zM 40359055360 2360 Qfr QcN
+def Quw:=Qb (t:=u_d) (m:=237177) (p:=2013) (V 0x30b38548a5045d060668074b7898038cf) Quv (by decide +kernel)
+def Qux:=zM 143395 2177 (V 24898753728) QE
+def Quy:=Qb (t:=u_d) (m:=604129536) (p:=2013) (V 2257990173373277) Qux (by decide +kernel)
+def Quz:=Qb (t:=u_d) (m:=3640) (p:=2013) (V 0x30b38548a504789803) QhG (by decide +kernel)
+def QuA:=zM 7518056448 424 Qfs QcM
+def QuB:=Qb (t:=u_d) (m:=939527736) (p:=2013) (V 0x30b35d38548a4dc5047897db803) QuA (by decide +kernel)
+def QuC:=zM 596377635 2193 Qft Qaw
+def QuD:=zP 2709 QuC
+def QuE:=zM 596520960 2196 Qfu Qaw
+def QuF:=zP 2709 QuE
+def QuG:=zM 698613801 2577 Qfv Qaw
+def QuH:=zP 2709 QuG
+def QhI:=zB ⟨732868651,2709,7,162435075,570433576,Qbi,u_9,141474,[(596377635,5),(596520960,5),(698613801,5)]⟩ (E QuD (E QuF (E QuH a3)))
+def QuI:=zM 903303221 3353 Qfw QhI
+def QuJ:=Qb (t:=u_d) (m:=14114165) (p:=2013) (V 0x811414e30b41748a60668870a74b) QuI (by decide +kernel)
+def QuK:=Qk QaC (E QtF (E QtV (E Quf (E Quh (E Quj (E Quu (E Quw (E Quy (E Quz (E QuB (E QuJ a3))))))))))) QkE
+abbrev QuL:List (Qg (Qe 0) QbU):=[Qa 59993193975 4593767687 u_d QbU (V 0x2cc25e1c619820029274d6df6586817133e334c3854175624d25040e0040) QuK]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QuM:N a9 (B 4027) 14 (B 4027):=Qf 4027 0 QbU (Qd QbU) QuL (by decide +kernel) (by decide +kernel)
+def QuN:=zP 4029 QcK
+def QhJ:=zR QuN
+def QuO:=zM 385877463 1426 QfB QM
+def QuP:=zP 4030 QuO
+def QhK:=zR QuP
+abbrev Qad:List Nat:=[63,4032,QU,QV,u_e,u_a,u_f,141802094852,QX,292330472464,584660944928]
+abbrev QuQ:List (Qg (Qe 4) Qad):=[Qa 481036338517 343597384965 h9 Qad (V 0x4a0881463443884404e65255e4) Qi,Qa 481041843520 206162887936 h9 Qad (V 0x4808a1463543964524e55265e4) Qi,Qa 503584916800 73014445312 h9 Qad (V 0x4a0881066666a57247e289e) QL,Qa 503590421845 485335762181 h9 Qad (V 13492704294) QcL,Qa 756535001125 687211544581 h9 Qad (V 0x2506712419a1dd298302345425) Qz,Qa 756544700453 137464381445 h9 Qad (V 0x570920d41dd21825a3453803d26676a46e5) Qav,Qa 481041843541 4457733 h9 Qad (V 0x208811416519420a2962e6616694712764) QaE,Qa 503590420501 279177330693 h9 Qad (V 0x600e51141de2002642926626946e6716) QaG]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QuR:N a9 (B 4031) 14 (B 4031):=Qf 4031 4 Qad (Qd Qad) QuQ (by decide +kernel) (by decide +kernel)
+abbrev Qq:List Nat:=[u_L,u_M,274878164992,549772328960,u_V,QR,u_f,QW,QX,QY,QG]
+def QuS:=zM u_Q 2133 QfC j_a
+def QuT:=zP 2645 QuS
+def QaW:=zB ⟨46892494891,2645,8,151162883,46741332008,Qat,32,33,[(u_Q,7)]⟩ (E QuT a3)
+def QuU:=zM 721599211 2645 QfD QaW
+def QuV:=zP 2901 QuU
+def QhL:=zM u_m 899 QfE j_2
+def QuW:=zP 903 QhL
+def QuX:=zM 637692326 391 QfF j_a
+def QuY:=zP 903 QuX
+def QuZ:=zM 704815146 661 QfG QcC
+def Qva:=zP 903 QuZ
+def Qvb:=zB ⟨771943342,903,8,134398214,637545128,Qat,u_9,141409,[(u_m,7),(637692326,7),(704815146,6)]⟩ (E QuW (E QuY (E Qva a3)))
+def Qvc:=zM 771943342 2837 QfH Qvb
+def Qvd:=zP 2901 Qvc
+def Qve:=zM u_h 2389 QfI j_m
+def Qvf:=zP 2901 Qve
+def Qvg:=zM u_m 785 QfJ Qbl
+def Qvh:=zP 2901 Qvg
+def Qvi:=zM 771943296 2836 QfK j_a
+def Qvj:=zP 2901 Qvi
+def QhM:=zB ⟨788724719,2901,10,151179527,637545192,Qah,u_j,596777057,[(721599211,9),(771943342,9),(u_h,9),(u_m,6),(771943296,7)]⟩ (E QuV (E Qvd (E Qvf (E Qvh (E Qvj a3)))))
+def Qvk:=Qb (t:=u_n) (m:=16357786575) (p:=1782) (V 0x7c265a3600488c075845e1468433c30c978861a302007) QaW (by decide +kernel)
+def Qvl:=Qb (t:=u_n) (m:=251720655) (p:=1782) (V 0x7c265a34e0488c075844c1468430c978861a30e007) QaW (by decide +kernel)
+def Qvm:=Qb (t:=u_n) (m:=30064887580) (p:=1782) (V 0x8c284e7a08081440d002208a7506cf60e689) Qbn (by decide +kernel)
+def Qvn:=zM 25081939392 1362 QfL Qbn
+def Qvo:=zP 3414 Qvn
+def Qvp:=zM 42530402304 2388 QfM j_a
+def Qvq:=zP 3414 Qvp
+def Qvr:=zM 58888249344 3348 QfN j_a
+def Qvs:=zP 3414 Qvr
+def Qvt:=zB ⟨u_O,3158,6,285414400,55331268800,QS,0,0,[]⟩ a3
+def Qvu:=zP 3414 Qvt
+def Qvv:=zM 20401173696 1094 QfO j_d
+def Qvw:=zP 3414 Qvv
+def QcP:=zB ⟨59978776000,3414,9,4580398336,55398377664,QaK,u_j,629811362,[(25081939392,7),(42530402304,7),(58888249344,7),(u_O,7),(20401173696,4)]⟩ (E Qvo (E Qvq (E Qvs (E Qvu (E Qvw a3)))))
+def Qvx:=Qb (t:=u_n) (m:=25082033623) (p:=1782) (V 0x7c28da78e8a08081c42dc19028864075860c70e690341440301402384) QcP (by decide +kernel)
+def Qvy:=Qb (t:=u_n) (m:=218157888) (p:=1782) (V 0x7da78e80865860c6864db48f509) j_2 (by decide +kernel)
+def Qvz:=Qb (t:=u_n) (m:=22548665685) (p:=1782) (V 0x8c284e7a08081440d002208a7626cc608686) Qbn (by decide +kernel)
+def QvA:=Qk QaD (E Qvk (E Qvl (E Qvm (E Qvx (E Qvy (E Qvz a3)))))) QkG
+abbrev QvB:List (Qg (Qe 6) Qq):=[Qa 3854835384320 1103807119360 u_g Qq (V 0x1690e71282df2532994603d441a) Qab,Qa 3851563040768 2199040819200 h9 Qq (V 0x7296686a789f7e881311e058092) QL,Qa 2822868566021 2753074298885 h9 Qq (V 0x5e95244e715e080052460380364) Qi,Qa 3578865405952 3302846648320 h9 Qq (V 0x5e95264e815e08c05846035a) Qi,Qa 4164618444800 1653571469312 h9 Qq (V 0x8a91267285a78df14d7595d305108e) QbO,Qa 4129713315840 1928440856576 h9 Qq (V 0x6a92283a60a765f1df0536e02693e60d4) Qav,Qa 3931190329357 554204135429 h9 Qq (V 156755106891239) Qhb,Qa 3930099548172 622906572804 h9 Qq (V 0x2691e82a42270e105b1210956e065a715694) QaG,Qa 2907698103552 2753078232320 h9 Qq (V 0x5e95254e716208a056460388365) Qi,Qa 3372706955269 3302846627845 h9 Qq (V 0x5e95244e815e08005846038035a) Qi,Qa 3103116533770 343600037890 h9 Qq (V 0x7696a772662415f09310d0012e121528f183) QaE,Qa 3103116533770 2542623293442 h9 Qq (V 0x5e95275a64a415f09310d0012e121528f183) QaF,Qa 3523232138321 2405466899457 h9 Qq (V 0x5e95285a54a415e0981062e221c) QaF,Qa 4199523577863 279190458375 h9 Qq (V 0x1e92e82671a422665f75f6d360168d35e4413d230038006015e0d4002) QhM,Qa 4232247136293 73040023557 h9 Qq (V 0x1e92e82671a62246636d761168535e3d23800600d4) QhM,Qa 4240973418541 4456894469 u_n Qq (V 0xa96a33a181e21e1247054038802a902861d31b79d1a30e76d73d58522540666513557d71d2) QvA,Qa 3855926165504 3852603228160 h9 Qq (V 0x3a969f51e4687595d88df327613) QaH]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QvC:N a9 (B 4063) 14 (B 4063):=Qf 4063 6 Qq (Qd Qq) QvB (by decide +kernel) (by decide +kernel)
+abbrev Qae:List Nat:=[u_L,u_M,QU,QV,u_a,QR,u_f,QW,QX,QY,QG]
+abbrev QvD:List (Qg (Qe 3) Qae):=[Qa 481120223557 412333637893 h9 Qae (V 0x5e65244e515a048458380346) Qi,Qa 481371882772 343865820420 h9 Qae (V 0x5e65254e415a08804845c38a344) Qi,Qa 481187332681 206309425153 h9 Qae (V 0x12606502429b1c9183418343324) Qz,Qa 481137000838 274877907206 h9 Qae (V 0x7266656a48a57c7801124048) QL,Qa 481204109962 137573171202 u_g Qae (V 0x1660e41252d924128745b3e4401) Qab,Qa 481422214615 285213959 h9 Qae (V 0x7662d915a4585dc6650483464ca6a4380504) QcH,Qa 481271219086 481170555142 h9 Qae (V 0x3a669951981b4657475c88c9324601482783) QaH,Qa 481455769177 69138908161 h9 Qae (V 0x6a621b39809c6651c934604a6e42433c00c4) Qav]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QvE:N a9 (B 4079) 14 (B 4079):=Qf 4079 3 Qae (Qd Qae) QvD (by decide +kernel) (by decide +kernel)
+abbrev QD:List Nat:=[u_L,u_M,274878164992,u_V,2266668990464,QR,u_f,QW,QX,QY,QG]
+def QvF:=zM 3670926 651 QfR QK
+def QvG:=zP 1675 QvF
+def QvH:=zM 7341852 1547 QfS QK
+def QvI:=zP 1675 QvH
+def QvJ:=zM 5242900 1033 QfT j_6
+def QvK:=zP 1675 QvJ
+def QvL:=zM 1573248 138 QfU j_6
+def QvM:=zP 1675 QvL
+def QvN:=zM 3145740 521 QfV j_6
+def QvO:=zP 1675 QvN
+def QQ:=zB ⟨7866270,1675,8,6817030,1049240,QZ,u_j,613566561,[(3670926,7),(7341852,7),(5242900,4),(1573248,4),(3145740,4)]⟩ (E QvG (E QvI (E QvK (E QvM (E QvO a3)))))
+def QvP:=zM u_r 924 QfW QQ
+def QvQ:=zP 988 QvP
+def QvR:=zM 5768576 1410 QfX QC
+def QvS:=zP 1478 QvR
+def QvT:=zM 5857280 1412 QfY QC
+def QvU:=zP 1478 QvT
+def QvV:=zM u_u 322 QfZ j_6
+def QvW:=zP 1478 QvV
+def QhN:=zB ⟨6124992,1478,7,5068032,1056960,u_H,u_9,145570,[(5768576,5),(5857280,5),(u_u,4)]⟩ (E QvS (E QvU (E QvW a3)))
+def QvX:=zM 251719695 980 Qga QhN
+def QvY:=zP 988 QvX
+def QvZ:=zM 255590415 984 Qgb QhN
+def Qwa:=zP 988 QvZ
+def Qwb:=zM 45067 708 Qgc QC
+def Qwc:=zP 988 Qwb
+def Qwd:=zM 3407885 840 Qgd QC
+def Qwe:=zP 988 Qwd
+def Qwf:=zM 184549387 720 Qge QC
+def Qwg:=zP 988 Qwf
+def Qwh:=zM 218103821 848 Qgf QC
+def Qwi:=zP 988 Qwh
+def Qwj:=zB ⟨255651855,988,9,153931783,101720072,Qbi,u_p,2513169422432,[(u_r,9),(251719695,8),(255590415,8),(45067,5),(3407885,5),(184549387,5),(218103821,5)]⟩ (E QvQ (E QvY (E Qwa (E Qwc (E Qwe (E Qwg (E Qwi a3)))))))
+def Qwk:=zM 7722845 1615 Qgg Qwj
+def Qwl:=zP 1611 Qwk
+abbrev Qwm:List (Qg (Qe 6) QD):=[Qa 893354795014 824634261510 h9 QD (V 0x5e75244e616404e466) Qi,Qa 893356924942 549758484486 h9 QD (V 0x5e75954931641030012e620e28f18d) QaF,Qa 893356392460 618477436932 h9 QD (V 0x5e75264e416608e04e45538f343) Qi,Qa 1786808631680 1099512152320 u_g QD (V 0x1670e51282d424829a4533c7419) Qab,Qa 962073473216 412317650944 h9 QD (V 0x12706502629318d412) Qz,Qa u_W 1030794821894 h9 QD (V 0x3a73e54263245485a74820930c710d0012a5187) Qwl,Qa 1856380079672 69136811008 h9 QD (V 0x1650e812706425d2971e57156684573d5416367) Qac,Qa 755919488276 618479486212 h9 QD (V 0x5e75254e416508804845638a344) Qi,Qa 3184724108672 141738722560 h9 QD (V 0x1671140530162e92a01df1a276670e64d61046540835f320) QbL,Qa 2904476091456 2336466666496 h9 QD (V 0x1270690252921de416362312) Qz,Qa u_W 2670854 h9 QD (V 0x7676947156138e58088897871641030012e620e28f18d) QcB,Qa 3184724108672 279177676032 h9 QD (V 0x1671140530162e92a01df1a276570865f62046640e30e) QbL,Qa 3026879000576 2473901953024 h9 QD (V 0x1270690262931df18d41235e) Qz]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Qwn:N a9 (B 4087) 14 (B 4087):=Qf 4087 6 QD (Qd QD) Qwm (by decide +kernel) (by decide +kernel)
+abbrev QF:List Nat:=[u_L,u_M,549772328960,u_V,u_a,QR,u_f,QW,QX,QY,QG]
+def Qwo:=zM 784001920 2458 Qgh QcO
+def Qwp:=zP 3482 Qwo
+def Qwq:=zB ⟨1056698240,3482,10,418104576,638593664,Qbh,32,32,[(784001920,10)]⟩ (E Qwp a3)
+def Qwr:=zM 654313959 466 Qgi QaL
+def Qws:=zP 474 Qwr
+def Qwt:=zM 9437220 264 (V 9197570) j_8
+def Qwu:=zP 474 Qwt
+def Qwv:=zM 587204835 210 Qgj QbH
+def Qww:=zP 474 Qwv
+def Qwx:=zM 620759397 338 Qgk QaS
+def Qwy:=zP 474 Qwx
+def Qwz:=zM 637536678 402 Qgl QbH
+def QwA:=zP 474 Qwz
+def QwB:=zB ⟨664537575,474,9,25952519,638585056,QJ,u_j,613304673,[(654313959,8),(9437220,4),(587204835,5),(620759397,6),(637536678,5)]⟩ (E Qws (E Qwu (E Qww (E Qwy (E QwA a3)))))
+def QwC:=zM 58902405120 3384 Qgm QwB
+def QwD:=zP 3386 QwC
+def QhO:=zB ⟨58902408576,3386,10,4576724224,54325684352,Qah,32,32,[(58902405120,10)]⟩ (E QwD a3)
+abbrev QwE:List (Qg (Qe 5) QF):=[Qa 893354795014 824634261510 h9 QF (V 0x5309314d3543934534e75245e6) Qi,Qa 893355859978 343600037890 h9 QF (V 0x9314d34339544f4e45275e6) Qi,Qa 481036374601 206158467073 h9 QF (V 0x240651261831c928f324343424) Qz,Qa 481036378762 137438986242 u_g QF (V 0xe41251662412872cd3e4401464) Qab,Qa 893356924942 274880577542 h9 QF (V 0x20811031641942132952e748e50d58f5e6) QaF,Qa 481036441177 68719580161 h9 QF (V 0x4a0900c41c920f24434638c3c06656a66e4) Qav,Qa 1993512476710 1992873885702 h9 QF (V 0x208e11415a19a2112972dd3243a642746860168d713759) QhH,Qa u_W 2670854 h9 QF (V 0x110316418d20e28f2e661369471576778780e8898e5) QbM,Qa 1580950717976 344000136192 h9 QF (V 0x3103a644f49c5285db60a6a57497848248c3) QaH,Qa 2131155954866 1031073891330 h9 QF (V 0x1d920124d2932d93683a43e64274654dc5045675dc65d6856e5) Qwq,Qa 1924758913024 1649275977728 h9 QF (V 0x270681261941da28e31735d411) Qz,Qa 2130934389093 549781393669 h9 QF (V 0x1e42022802c536640c4e75926687187e58028868c5) QhO]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QwF:N a9 (B 4091) 14 (B 4091):=Qf 4091 5 QF (Qd QF) QwE (by decide +kernel) (by decide +kernel)
+abbrev QO:List Nat:=[u_L,QU,274894422016,550812778496,u_a,QR,u_f,QW,QX,QY,QG]
+abbrev QwG:List (Qg (Qe 4) QO):=[Qa 756266566997 285213957 h9 QO (V 0x216419a21829c2e7765) QaE,Qa 756384007964 69122131204 h9 QO (V 0x5b09c0e711a1c920a2656676e4) QaG,Qa 481040794705 206162887681 h9 QO (V 0x4009214634439644a4e45265e5) Qi,Qa 755998130501 687211544837 h9 QO (V 0x5808014635a3804484e75245e5) Qi,Qa 756283344278 550024250630 h9 QO (V 3827717863) QaG,Qa 755964575939 137455730691 h9 QO (V 0x580801066676a47257e7818887) QL,Qa 962174910848 549756338432 u_g QO (V 0xe61271652532992c73d441a448) Qab,Qa 1031405570340 893361586436 h9 QO (V 0x570a60d41dd22725a3453a43e664b6a56e7) Qav,Qa 756199457873 206443643905 h9 QO (V 0x4009814634439c44a4e45275e5) Qi,Qa 962191950272 962090238208 h9 QO (V 0x3263a54675065d86136877597868088c7) QaH]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QwH:N a9 (B 4093) 14 (B 4093):=Qf 4093 4 QO (Qd QO) QwG (by decide +kernel) (by decide +kernel)
+abbrev QB:List Nat:=[u_M,274878164992,549772328960,u_V,u_a,QR,u_f,QW,QX,QY,QG]
+def QwI:=zM 749912108 2585 Qgn QaH
+def QwJ:=zP 2649 QwI
+def QwK:=zB ⟨766955565,2649,9,161927173,605028392,Qbi,32,32,[(749912108,9)]⟩ (E QwJ a3)
+def QwL:=zM u_v 2453 Qgo Qbm
+def QwM:=zP 2965 QwL
+def QwN:=zB ⟨51254587439,2965,10,4446146567,46808440872,Qah,32,32,[(u_v,10)]⟩ (E QwM a3)
+abbrev QwO:List (Qg (Qe 5) QB):=[Qa 481036407889 206158500865 h9 QB (V 0x5e45264e514409004a44038c346) Qi,Qa 755919488276 618479486212 h9 QB (V 0x5e45254e714408a05644a388365) Qi,Qa 893355859978 343600037890 h9 QB (V 0x5e45274e614309504f44f3a6) Qi,Qa 481036349635 412316864515 h9 QB (V 0x1240650262a518d426) Qz,Qa 1718089154566 1649267965958 h9 QB (V 0x1240680272821da194428359313) Qz,Qa 481036437016 68719576064 h9 QB (V 0x7246656a68837c980f04a090) QL,Qa u_W 2670854 h9 QB (V 0x2e41832812028e578988780216600f10d08e767615713694) QbM,Qa 1030799074970 1030799066114 h9 QB (V 0x3a44653e63276837496e66155045ca5504960811470cd013) QwK,Qa 1581236001385 137590116353 h9 QB (V 0x1640e81260652e425d2911e476870f6684403d840c346) Qac,Qa 1305720389827 1236967358467 h9 QB (V 0x1240650282a5199428359318) Qz,Qa 1443209699334 1374389551110 h9 QB (V 0x1240680262a81d918d40235a30e) Qz,Qa u_X 274895491335 h9 QB (V 0x7a48e87e58678266017596476d368d00214d0480d408e30e4483463d2) QwN,Qa u_X 824651305223 h9 QB (V 100335396273415655) QgZ,Qa u_X 549773398279 h9 QB (V (Nat.lor (Nat.shiftLeft 0x3646687e51e64e74417688e62e45e738280820 64) 2594198216545715602)) QhO]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QwP:N a9 (B 4094) 14 (B 4094):=Qf 4094 5 QB (Qd QB) QwO (by decide +kernel) (by decide +kernel)
+abbrev Qc:List Nat:=[4398046511167,8796093026240,17592186302464,35184388603904,70369801142272,140805134090240,69810262081,139620524162,279241048324,558482096648,1116964193296,u_p]
+def QwQ:=zM 3728270 903 Qgp QQ
+def QwR:=zP 919 QwQ
+def QhP:=zB ⟨238609294,919,9,136888582,101720712,QbA,32,32,[(3728270,9)]⟩ (E QwR a3)
+def QwS:=zP 1955 QhL
+def QwT:=zP 1955 Qhw
+def QwU:=zM u_N 929 Qgq j_2
+def QwV:=zP 1955 QwU
+def QhQ:=zM u_K 1441 Qgr j_2
+def QwW:=zP 1955 QhQ
+def QwX:=zP 1955 Qhx
+def QwY:=zM 167772170 641 (V 5792707395) j_6
+def QwZ:=zP 1955 QwY
+def Qxa:=zM u_B 769 Qgs j_6
+def Qxb:=zP 1955 Qxa
+def Qxc:=zM 301989906 1153 (V 5792711492) j_6
+def Qxd:=zP 1955 Qxc
+def QhR:=zB ⟨32715573150,1955,9,4697621766,28017951384,Qat,u_z,165310649477282,[(u_m,7),(u_A,7),(u_N,7),(u_K,7),(30534534912,7),(167772170,4),(u_B,4),(301989906,4)]⟩ (E QwS (E QwT (E QwV (E QwW (E QwX (E QwZ (E Qxb (E Qxd a3))))))))
+def QhS:=zP 417 QhQ
+def Qxe:=zP 398 QaS
+def QhT:=zB ⟨647653760,398,7,9060608,638593152,QZ,32,33,[(647651328,6)]⟩ (E Qxe a3)
+def QhU:=zB ⟨647651366,397,7,9060358,638591008,u_q,0,0,[]⟩ a3
+def Qxf:=zB ⟨771754926,899,6,134217990,637536936,u_H,0,0,[]⟩ a3
+def Qxg:=Qb (t:=u_C) (m:=698781737) (p:=2839) (V 0x75265868c6c02d71d221124515504008f) Qxf (by decide +kernel)
+def Qxh:=Qb (t:=u_C) (m:=221564941) (p:=2839) (V 0x8d285878c8001540da00e75560f) Qbn (by decide +kernel)
+def Qxi:=Qb (t:=u_C) (m:=9853285) (p:=2839) (V 0x8d274614c4407d764b04034c79460800e302) j_a (by decide +kernel)
+def Qxj:=Qk QbD (E Qxg (E Qxh (E Qxi a3))) QkH
+def Qxk:=zB ⟨u_w,1363,6,285213957,603981936,u_q,0,0,[]⟩ a3
+def Qxl:=Qb (t:=QT) (m:=391905303) (p:=475) (V 0x1909a11815c1932142922d6601719741) Qxk (by decide +kernel)
+def Qxm:=Qb (t:=QT) (m:=5059776) (p:=475) (V 0x604714a61265375678c7cd8d0) j_d (by decide +kernel)
+def Qxn:=Qb (t:=QT) (m:=357912576) (p:=475) (V 0x1405215661a65a75c78e7cc8d0) j_d (by decide +kernel)
+def Qxo:=Qb (t:=QT) (m:=369188886) (p:=475) (V 0x1905a15c61a64274478d7ce8d0) j_d (by decide +kernel)
+def Qxp:=Qb (t:=QT) (m:=91542) (p:=475) (V 0x704814a60864274478d7ce8d0) j_d (by decide +kernel)
+def Qxq:=Qb (t:=QT) (m:=318844947) (p:=475) (V 0x114461975c78d7cc8d0) j_d (by decide +kernel)
+def Qxr:=Qb (t:=QT) (m:=5591061) (p:=475) (V 0x1205415661264274478c7ce8d0) j_d (by decide +kernel)
+def Qxs:=Qb (t:=QT) (m:=87381) (p:=475) (V 0x604814a60664274478c7ce8d0) j_d (by decide +kernel)
+def Qxt:=Qb (t:=QT) (m:=374956032) (p:=475) (V 0x1a05915c61465375678e7cd8d0) j_d (by decide +kernel)
+def Qxu:=Qb (t:=QT) (m:=318846144) (p:=475) (V 0x704614a61975c78d7cc8d0) j_d (by decide +kernel)
+def Qxv:=Qb (t:=QT) (m:=352408896) (p:=475) (V 0x804614a61a65a75c78e7cc8d0) j_d (by decide +kernel)
+def Qxw:=Qb (t:=QT) (m:=5858688) (p:=475) (V 0x804714a61465375678e7cd8d0) j_d (by decide +kernel)
+def Qxx:=Qb (t:=QT) (m:=5058579) (p:=475) (V 0x14461265375678c7cd8d0) j_d (by decide +kernel)
+def Qxy:=Qk QH (E Qxl (E Qxm (E Qxn (E Qxo (E Qxp (E Qxq (E Qxr (E Qxs (E Qxt (E Qxu (E Qxv (E Qxw (E Qxx a3))))))))))))) QkL
+def Qxz:=Qb (t:=390944007) (m:=357827925) (p:=1423) (V 0x41810629258031a00819448239c) QbV (by decide +kernel)
+def QxA:=Qk Qcx (E Qxz a3) QkM
+def QxB:=Qb (t:=382215) (m:=16244605) (p:=1991) (V (Nat.lor (Nat.shiftLeft (Nat.lor (Nat.shiftLeft 0x7d78d57968948121c52c31842 64) 9376501310973936240) 64) 469558622497604622)) QcP (by decide +kernel)
+def QxC:=Qk Qcy (E QxB a3) QkN
+def QxD:=Qb (t:=151179783) (m:=1023663997) (p:=3029) (V 0x7ca8cb7888868091dc2dd19a29821b64474560270068335030e40e38f) QcP (by decide +kernel)
+def QxE:=Qk Qcz (E QxD a3) QkO
+def QxF:=Qb (t:=2937735) (m:=12480) (p:=909) (V 154378428007693) j_8 (by decide +kernel)
+def QxG:=Qb (t:=2937735) (m:=u_u) (p:=909) (V 37690050002) j_8 (by decide +kernel)
+def QxH:=Qk QbF (E QxF (E QxG a3)) QkP
+def QhV:=zB ⟨31138633565,1635,7,4295087365,26843546200,Qat,0,0,[]⟩ a3
+def QxI:=Qb (t:=u_i) (m:=61203521145) (p:=2035) (V 62775829746187) QhV (by decide +kernel)
+def QxJ:=Qb (t:=u_i) (m:=62277267130) (p:=2035) (V 0x39130d82379f08500120b187) QhV (by decide +kernel)
+def QxK:=Qb (t:=u_i) (m:=174762) (p:=2035) (V 0x5914cf48d28b1c9189405343301) Qaw (by decide +kernel)
+def QxL:=Qb (t:=u_i) (m:=52613553216) (p:=2035) (V 0x5914cc4902a31de1a240b362323) Qaw (by decide +kernel)
+def QxM:=zP 2262 Qaw
+def QxN:=zM 834931776 2130 QgB Qaw
+def QxO:=zP 2262 QxN
+def QxP:=zM 852172800 2196 QgC Qaw
+def QxQ:=zP 2262 QxP
+def QhW:=zB ⟨869219520,2262,7,298783744,570435776,QS,u_9,141474,[(5059776,5),(834931776,5),(852172800,5)]⟩ (E QxM (E QxO (E QxQ a3)))
+def QxR:=Qb (t:=u_i) (m:=u_O) (p:=2035) (V 0x5914cd5cc4902a31df2de1a271e65f76262342235f46331e) QhW (by decide +kernel)
+def QxS:=Qb (t:=u_i) (m:=63250345600) (p:=2035) (V 0x5914cd5cf4902a31df2e11a272165f74962340935f45b321) QhW (by decide +kernel)
+def QhX:=zM 903306560 2394 QgD QhI
+def QxT:=Qb (t:=u_i) (m:=973319866) (p:=2035) (V 0x41144f38d30f70b74968760a2852c32011845895db519483) QhX (by decide +kernel)
+def QxU:=Qb (t:=u_i) (m:=50164064302) (p:=2035) (V 0x41144d38f30f72375f6a162029f2d921b1a15855c1503482) QhX (by decide +kernel)
+def QxV:=Qk QbG (E QxI (E QxJ (E QxK (E QxL (E QxR (E QxS (E QxT (E QxU a3)))))))) QkQ
+abbrev QhY:List (Qg (Qe 13) Qc):=[Qa 962307613582 687329034502 h9 Qc (V 22117504359) QhP,Qa 962311283584 412453748992 h9 Qc (V 0x52768921b38f0954e56470655660e7) QhP,Qa 83563001151943 79164853977351 h9 Qc (V 0x52a5415804c20ab0c710604822e2592981da) QQ,Qa 109951878430762 74766935916546 h9 Qc (V 0x52d5575970aa0c510522e25d29b1d9) QQ,Qa 83563303143001 13194558964737 h9 Qc (V 0x52e55b59c4d80aa04022b1c6) QQ,Qa 1465657591125 1172526073093 h9 Qc (V 0x5265605884c20a40de1060402282621c6) QQ,Qa 3574298840320 2474182182144 h9 Qc (V 0x52855c4ca0a60da12804822925d2971cb) QQ,Qa 215511912677383 211110544277511 h9 Qc (V 0x52a5415824c00ae0d911a05822f25f2a01de) QQ,Qa 92359715110956 74766925086724 h9 Qc (V 0x52c55158f4ce0aa0c510506a22e25d29b1da) QQ,Qa 255107422487744 140737778549760 h9 Qc (V 0x16b0ee12d06f2c72592931df7466d871265e4533d2416362) Qac,Qa 118747852179683 8796118974467 h9 Qc (V 0x16e0ea12d06b2dd26e2971dd7596eb7134583c0412346) Qac,Qa 101156009512504 4398449394688 h9 Qc (V 0x16b0ee12c06a25d2911eb70f66e36c) Qac,Qa 2093796681600 141734036736 h9 Qc (V 0x1670e81260652e12622a01df7626e070865f44f3d040e) Qac,Qa 481155641344 412334444544 h9 Qc (V 0x52455858c4d20a50d910d05222625a28e1e4) QQ,Qa 3699040587125 3302829851909 h9 Qc (V 0x6646a66e97287de8631c624b0400c5) QhR,Qa 457815598039040 316938522198016 h9 Qc (V 0x4703653a62ef1df2205ed) QcM,Qa 427029270888454 281479271677958 h9 Qc (V 518026479494951210) QhS,Qa 101155757791849 8796244185089 h9 Qc (V 0x16a0ee12c06b2ea25d2911ea76e70f66e4403d840c346) Qac,Qa 387440512073728 105827994697728 h9 Qc (V 626126678988314662) QaU,Qa 343459946324352 52776558674176 h9 Qc (V 0x7702eb46c5ed6656a6) QhT,Qa 335763369189376 334251539644416 h9 Qc (V 0x4707658e62e83ac68d82c21042d713894296) Qau,Qa 118748210007608 4398463845376 h9 Qc (V 0x16b0ee12d06a25d2971eb71566e4573d541636d) Qac,Qa 237547947236416 140737773769728 h9 Qc (V 0x16b0ee12c06f25d2911e37466d870c65e3cc362) Qac,Qa 339061899812870 53051436580870 h9 Qc (V 0x8f016a46c5ed7e5826) j_i,Qa 336862885076992 334526421811200 h9 Qc (V 0x4308a512972632c78d01160e3ad813097694) QcE,Qa 467588799792384 282853665408256 h9 Qc (V 0x47076d8ef2eb3a6694428716) Qau,Qa 1512203355520 412590015744 h9 Qc (V 0x52855c58a4ca0a50d910704a22625a2a61e8) QQ,Qa 1535450809750 1241245549830 h9 Qc (V 0x5265605884c20a50df107228262) QQ,Qa 322569229565974 1374394253318 h9 Qc (V 0x7701654685e666a3444c26ad396) QhU,Qa 437011848627671 73014445319 u_C Qc (V 0x4b01a56283260245ef2df76246015e56b2476ca3c80e552a2016843820a4) Qxj,Qa 405032698142720 123145302851584 h9 Qc (V 0x7706ee72c62d1650d910d0132e625a28e194) QaL,Qa 224327635043929 149534000808961 h9 Qc (V 0x66a6ae6ef72b7c382f8891c422b0400980de106) QhR,Qa 296387103163993 1717986919425 h9 Qc (V 0x7706e772862416a2eb) QaL,Qa 387371775557632 35459267035136 h9 Qc (V 644145476617783334) j_4,Qa 323393866432546 281474985623554 h9 Qc (V 0x7306696a58aa7c580112d057093) QhS,Qa 336862885076992 334251543904256 h9 Qc (V 0x4707658e62e93ac68d82c23042d713894297) Qau,Qa 322569229565974 322431789563910 h9 Qc (V 0x4301252a85a632a0011a54823ad093226) QbV,Qa 296318383687192 6047313953792 h9 Qc (V 0x8b07275a87eb6494ca82a683504) QaU,Qa 374315107250183 70368760975367 h9 Qc (V 0x7f066c36a06e8e576a46e16c8666ce3c20da7a460c300) QaW,Qa 339061899812870 52776558673926 h9 Qc (V 0x77016a46c5ed6656a6) QhU,Qa 366412585501972 282849634682116 h9 Qc (V 0x47076e8ea2eb3a6802428884) Qau,Qa 387852931170304 35459386310656 h9 Qc (V 0x8f076e5ed7a761b495826) j_4,Qa 384073507886421 285299973 QT Qc (V 0x43072b5ae12a2ac3246064861a43666484da0421ce3a86ac52b0aa230) Qxy,Qa 327998072162624 343606034688 h9 Qc (V 0x7702e94645e666b1e93464c86ad226392) QhT,Qa 348957508724118 340161414644998 390944007 Qc (V 0x6301ab32c4ad02a6656a6728) QxA,Qa 550244485722119 17596498595847 382215 Qc (V 0x5f056e4ef5ad52a4ac2e52591df2af20118d1660da06012a00e4643d835e42c) QxC,Qa 391907295100935 70368761741319 h9 Qc (V 0x7f066d36a06e8e675444215a8656d33ee0ed7a4612300012) QaW,Qa 528184442880000 387444705329152 h9 Qc (V 0x5b012f2ae42d5650df2593d34e60601da354) QcN,Qa 391907295100935 274895470599 h9 Qc (V 0x7f06653640668ee76545815a86d6d33d20d47aa626300002) QaW,Qa 377614447636535 1099797057543 151179783 Qc (V 0x2b02e91e52261a426872e6ee12a0ea42c3ec) QxE,Qa 339611657756686 58136679989254 2937735 Qc (V 0x1b02671e522602a32c4ad) QxH,Qa 389502607556608 70643630473216 u_g Qc (V 0x1700e91262ed25729446e3dd41a) Qab,Qa 388402823299072 35459522625536 h9 Qc (V 0x8f076e5ed7a861c496826) j_4,Qa 494117029150720 1516391890944 h9 Qc (V 0x7706e572662816e0d911a0262ef25f2a01a2) QaL,Qa 497328305733637 281822885838853 h9 Qc (V 0x47076f8ee2ea3a469e81820042671889e282) Qau,Qa 507939458648031 507910366954759 u_i Qc (V 0x4703e73653244283a68ef2eb16a76e) QxV]
+abbrev QhZ (j:Nat):=QhY.any (fun c=>Qas j&&&c.m==c.val)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QxW:N a9 (B 4095) 14 (B 4095):=Qf 4095 13 Qc (Qd Qc) QhY (by decide +kernel) (by
+  change (List.range 8192).all QhZ=true
+  apply Qj [128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128,128]
+  refine ⟨?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,?_,(show (List.drop 8192 (List.range 8192)).all QhZ=true from by decide +kernel)⟩ <;> decide +kernel)
+abbrev QcQ:List ℕ:=[2015,2031,2039,2043,2045,2046,2047,3039,3055,3063,3067,3069,3070,3071,3551,3567,3575,3579,3581,3582,3583,3807,3823,3831,3835,3837,3838,3839,3935,3951,3959,3963,3965,3966,3967,3999,4015,4023,4027,4029,4030,4031,4063,4079,4087,4091,4093,4094,4095]
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QcR:a1 a9 h9 63989361400 Qco 0 0 14 []=true:=(by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma QbW:(m4 Qco 0 0 14 [] a9 (i8 a9 h9 [] Y)).all (fun s=>QcQ.any (fun m=>s.ws.map J.tt==B m))=true:=(by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma Th:b9 a9 14:=Td QcR QaZ QbW (E QkR (E QgL (E QgR (E QgW (E Qnc (E Qha (E QoO (E QpA (E Qhe (E Qhf (E Qhg (E Qhh (E Qhj (E Qqs (E Qqu (E Qhl (E Qhm (E Qhn (E QqU (E Qhp (E Qrl (E Qhq (E Qhr (E Qhs (E Qht (E Qhu (E Qhv (E Qhz (E Qso (E Qsq (E QhA (E QhB (E QsQ (E QhC (E Qtp (E QhD (E QhE (E QhF (E QuM (E QhJ (E QhK (E QuR (E QvC (E QvE (E Qwn (E QwF (E QwH (E QwP (E QxW a3)))))))))))))))))))))))))))))))))))))))))))))))))
 abbrev K3:List (Nat×Nat):=[]
 abbrev x8:Nat:=4730115335
 lemma Bl:x8≠0/\x8≠a9:=by decide +kernel
