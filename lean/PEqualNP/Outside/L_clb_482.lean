@@ -276,7 +276,7 @@ private theorem auction {m} (A : Edges m) :
     dsimp [t] at hlo hle
     omega
 
-/- A bank is an actual circuit prefix. A signal is specified by the
+/- A bank is an actual initial segment of a circuit. A signal is specified by the
    predicate on inputs for which its wire reads true. -/
 
 abbrev Inp (n : ℕ) := Fin n → Bool
