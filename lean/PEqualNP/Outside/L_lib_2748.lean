@@ -608,7 +608,7 @@ theorem suff {n m} {c : Fin n → Vec m} {rhs : Vec m} {B : Word n}
   let a : Fin 0 → Fin n := Fin.elim0
   have eq (X : Word n) : syn c X = rhs ↔ syn c (diff X flip) = syn c (reps c) := by
     rw [syn_diff,switch,show syn c flip = rhs + syn c (reps c) by dsimp only [flip]; rw [syn_diff,hB],
-      _root_.add_left_comm,self_add,add_zero]
+      add_left_comm,self_add,add_zero]
   refine ⟨flip,a,a,port,supplyAt c,fun _ => 0,fun _ => 0,0,by simp,by simp,?_⟩
   intro X
   rw [eq,count_rule hc,← forced]
